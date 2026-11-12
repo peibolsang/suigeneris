@@ -1,0 +1,56 @@
+{
+  "slug": "tartanes-de-casas-barbour-baracuta-y-otras",
+  "cover": {
+    "file": "coer.png",
+    "alt": "Ilustración generada con IA de chaquetas abiertas y muestras de forros de cuadros sobre una mesa.",
+    "referenceKey": "cover",
+    "source": "AI Generated",
+    "sha256": "00c36133dea6657de3b3fcf657fceba9127aeae1d5f54b1c13e9a98e7b131aba"
+  },
+  "images": [
+    {
+      "file": "tartans.avif",
+      "section": "__intro__",
+      "alt": "Ilustración de dos figuras con prendas de tartán de distintos colores.",
+      "paragraph": 2,
+      "referenceKey": "tartans",
+      "source": "Discover Britain",
+      "sha256": "511c1aee30afcd32581daf21be7b24e3caef54e7d927d517196f0c19be584195",
+      "reason": "Permite observar ilustración de dos figuras con prendas de tartán de distintos colores junto al pasaje «Introducción»."
+    },
+    {
+      "file": "moretartans.jpg",
+      "section": "Un dibujo que aparece al abrir la chaqueta",
+      "alt": "Tres tejidos de cuadros en azul, tonos claros y rojo.",
+      "paragraph": 2,
+      "referenceKey": "moretartans",
+      "source": "Wikipedia",
+      "sha256": "fe966a7b243922bb6ffd2e43f5c1bcbba56df4f96080801837ef8be73ebb4ebe",
+      "reason": "Permite observar tres tejidos de cuadros en azul, tonos claros y rojo junto al pasaje «Un dibujo que aparece al abrir la chaqueta»."
+    },
+    {
+      "file": "barbour.webp",
+      "section": "El tartán propio de Barbour es relativamente reciente",
+      "alt": "Muestra de tartán de tonos marrones sobre un paisaje.",
+      "paragraph": 1,
+      "referenceKey": "barbour",
+      "source": "Barbour.com",
+      "sha256": "86b2e361d8a9bf7e4463d7ab9bf4df8673b4ab88c798ba17a120eea2ff651071",
+      "reason": "Permite observar muestra de tartán de tonos marrones sobre un paisaje junto al pasaje «El tartán propio de Barbour es relativamente reciente»."
+    },
+    {
+      "file": "baracuta.jpeg",
+      "section": "Baracuta y el tartán adoptado como alma del harrington",
+      "alt": "Cazadora clara abierta que deja visible un forro de cuadros rojos.",
+      "paragraph": 3,
+      "referenceKey": "baracuta",
+      "source": "Public Domain",
+      "sha256": "71ad10b19630e40884003c6dd18251091560cfdca6d2c42ec2afcfeee4492d79",
+      "reason": "Permite observar cazadora clara abierta que deja visible un forro de cuadros rojos junto al pasaje «Baracuta y el tartán adoptado como alma del harrington»."
+    }
+  ],
+  "excluded": [],
+  "version": 1,
+  "referencesSha256": "b88324876509182da7a60c0d9c93d4cc5813922a8b357cd011e28177642591ae",
+  "unusedReferences": []
+}

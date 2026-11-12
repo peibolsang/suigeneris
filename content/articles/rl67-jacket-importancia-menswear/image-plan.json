@@ -1,0 +1,15 @@
+{
+  "slug": "rl67-jacket-importancia-menswear",
+  "cover": {
+    "file": "cover.avif",
+    "alt": "Hombre con chaqueta de tweed, camisa azul, vaqueros y botas junto a una entrada.",
+    "referenceKey": "cover",
+    "source": "Ralph Lauren",
+    "sha256": "72b774ead1a5ce9391b4c4da2765168b06805c652fa2fc7125bf513604e54350"
+  },
+  "images": [],
+  "excluded": [],
+  "version": 1,
+  "referencesSha256": "5246c78a659f62205fa235cadcac139eba6744b8d86fcda00863df052794e228",
+  "unusedReferences": []
+}

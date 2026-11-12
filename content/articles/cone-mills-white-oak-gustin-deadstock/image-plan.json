@@ -1,0 +1,46 @@
+{
+  "slug": "cone-mills-white-oak-gustin-deadstock",
+  "cover": {
+    "file": "cover.webp",
+    "alt": "Etiqueta White Oak Cone Denim sobre tejido índigo.",
+    "referenceKey": "cover",
+    "source": "Denimhunters",
+    "sha256": "92d13d0de07cd1c4399f82aa5fa9517d00f243652ce91461b6e5542f07acb4e8"
+  },
+  "images": [
+    {
+      "file": "building.jpg",
+      "section": "__intro__",
+      "alt": "Fachada de ladrillo con los rótulos Cone Mills Corporation y White Oak Plant.",
+      "paragraph": 1,
+      "referenceKey": "building",
+      "source": "Heddels.com",
+      "sha256": "a3a3d5cf340980baafd851f10682bdad90fe587aa419f257790720af6655b027",
+      "reason": "Permite observar fachada de ladrillo con los rótulos Cone Mills Corporation y White Oak Plant junto al pasaje «Introducción»."
+    },
+    {
+      "file": "machines.webp",
+      "section": "__intro__",
+      "alt": "Pasillo de una nave con filas de telares.",
+      "paragraph": 2,
+      "referenceKey": "machines",
+      "source": "A Continuous Lean",
+      "sha256": "cb2bd5237fbbd056083a22579dd15190730c8647902487cf0e91d3672845d173",
+      "reason": "Permite observar pasillo de una nave con filas de telares junto al pasaje «Introducción»."
+    },
+    {
+      "file": "plant.jpg",
+      "section": "__intro__",
+      "alt": "Ilustración panorámica del complejo White Oak Mills en Greensboro.",
+      "paragraph": 5,
+      "referenceKey": "plant",
+      "source": "Wikipedia",
+      "sha256": "d2cf8d1eed26ee53291e39289aaf403270e40f6f787e79734e2bc089b8ef5bf5",
+      "reason": "Permite observar ilustración panorámica del complejo White Oak Mills en Greensboro junto al pasaje «Introducción»."
+    }
+  ],
+  "excluded": [],
+  "version": 1,
+  "referencesSha256": "ef088b67d076e6b215d6d84af6e45dd342379971fafa25e05e8bb8ce54ceb1de",
+  "unusedReferences": []
+}

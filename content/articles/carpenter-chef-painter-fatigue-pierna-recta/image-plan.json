@@ -1,0 +1,56 @@
+{
+  "slug": "carpenter-chef-painter-fatigue-pierna-recta",
+  "cover": {
+    "file": "cover.png",
+    "alt": "Ilustración generada con IA de cuatro pantalones de trabajo expuestos juntos.",
+    "referenceKey": "cover",
+    "source": "AI generate",
+    "sha256": "1d6d54191fa21c4595e6a5a33f2b322f794e63d1f82d7e572f41c761a211b551"
+  },
+  "images": [
+    {
+      "file": "carpenter.avif",
+      "section": "Carpenter, una base para cargar y agacharse",
+      "alt": "Pantalón beige con paneles de refuerzo y bolsillos laterales, llevado con botas.",
+      "paragraph": 1,
+      "referenceKey": "carpenter",
+      "source": "Carhartt WIP",
+      "sha256": "6c8651baf67106dd6e08b67ac44036d9f7423eb9c001883ebf3b605791c9978f",
+      "reason": "Permite observar pantalón beige con paneles de refuerzo y bolsillos laterales, llevado con botas junto al pasaje «Carpenter, una base para cargar y agacharse»."
+    },
+    {
+      "file": "chef.webp",
+      "section": "Chef, una cintura cómoda admite más de un tejido",
+      "alt": "Pantalón verde de bolsillos aplicados combinado con una sobrecamisa del mismo tono.",
+      "paragraph": 1,
+      "referenceKey": "chef",
+      "source": "Service Works",
+      "sha256": "c9c2a79631154d5ba9fd8f76bda9fe4ec84340e732c1be52da9d6fc0f9c554ca",
+      "reason": "Permite observar pantalón verde de bolsillos aplicados combinado con una sobrecamisa del mismo tono junto al pasaje «Chef, una cintura cómoda admite más de un tejido»."
+    },
+    {
+      "file": "painter.webp",
+      "section": "Painter, bolsillos de herramienta sobre algodón blanco",
+      "alt": "Pantalón blanco con manchas de pintura y bolsillos de herramienta.",
+      "paragraph": 1,
+      "referenceKey": "painter",
+      "source": "Stan Ray",
+      "sha256": "01297b57826e5e3a7dd8be212a6b337717542a4b9ab3a16ed858b6356e5d088c",
+      "reason": "Permite observar pantalón blanco con manchas de pintura y bolsillos de herramienta junto al pasaje «Painter, bolsillos de herramienta sobre algodón blanco»."
+    },
+    {
+      "file": "fatigue.png",
+      "section": "Fatigue, grandes parches en un frente plano",
+      "alt": "Vistas delantera y trasera de un pantalón verde con anotaciones sobre sus bolsillos y pierna.",
+      "paragraph": 1,
+      "referenceKey": "fatigue",
+      "source": "Heddels.com",
+      "sha256": "08a1d622f8e063e8aff043a747f846197b09741c92e148a37796514f3d24d41f",
+      "reason": "Permite observar vistas delantera y trasera de un pantalón verde con anotaciones sobre sus bolsillos y pierna junto al pasaje «Fatigue, grandes parches en un frente plano»."
+    }
+  ],
+  "excluded": [],
+  "version": 1,
+  "referencesSha256": "ffb8add5115745d0e504f1cd5956c79137fde6668a253b7ed34339ae44d3fcd4",
+  "unusedReferences": []
+}

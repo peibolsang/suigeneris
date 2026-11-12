@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "images": [
+    {
+      "originalName": "cover.webp",
+      "sha256": "d4411877fbcf3f1932a7e657ece89aafbd913024f364d3e4ceff90b0691607e3",
+      "pathname": "suigeneris/articles/dirty-dozen-relojes-militares-y-menswear/d4411877fbcf3f1932a7e657ece89aafbd913024f364d3e4ceff90b0691607e3.webp",
+      "contentType": "image/webp",
+      "bytes": 340210,
+      "width": 1500,
+      "height": 1500,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/dirty-dozen-relojes-militares-y-menswear/d4411877fbcf3f1932a7e657ece89aafbd913024f364d3e4ceff90b0691607e3.webp"
+    },
+    {
+      "originalName": "dirty.webp",
+      "sha256": "187dda600a638418744776a3d28e862b7b8ecb8566379234546db7d87ee554ae",
+      "pathname": "suigeneris/articles/dirty-dozen-relojes-militares-y-menswear/187dda600a638418744776a3d28e862b7b8ecb8566379234546db7d87ee554ae.webp",
+      "contentType": "image/webp",
+      "bytes": 148620,
+      "width": 1080,
+      "height": 1350,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/dirty-dozen-relojes-militares-y-menswear/187dda600a638418744776a3d28e862b7b8ecb8566379234546db7d87ee554ae.webp"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "images": [
+    {
+      "originalName": "Twill.gif",
+      "sha256": "6fb757a292e6973440b796e8ac40f6468c928fb2a11602241fa37ec059beef8f",
+      "pathname": "suigeneris/articles/algodon-sarga-denim-canvas-duck-chambray/6fb757a292e6973440b796e8ac40f6468c928fb2a11602241fa37ec059beef8f.gif",
+      "contentType": "image/gif",
+      "bytes": 374524,
+      "width": 709,
+      "height": 496,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/algodon-sarga-denim-canvas-duck-chambray/6fb757a292e6973440b796e8ac40f6468c928fb2a11602241fa37ec059beef8f.gif"
+    },
+    {
+      "originalName": "chambray.jpg",
+      "sha256": "99ed8319ff3c6a906574c239276fd34ae872f22e8a619f52ab4f9cfa8d7992b0",
+      "pathname": "suigeneris/articles/algodon-sarga-denim-canvas-duck-chambray/99ed8319ff3c6a906574c239276fd34ae872f22e8a619f52ab4f9cfa8d7992b0.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 40945,
+      "width": 300,
+      "height": 354,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/algodon-sarga-denim-canvas-duck-chambray/99ed8319ff3c6a906574c239276fd34ae872f22e8a619f52ab4f9cfa8d7992b0.jpg"
+    },
+    {
+      "originalName": "coverimage.webp",
+      "sha256": "0157033939213c45d25bdba730276e339cb7c0dd57910a042ac91618f1aeed08",
+      "pathname": "suigeneris/articles/algodon-sarga-denim-canvas-duck-chambray/0157033939213c45d25bdba730276e339cb7c0dd57910a042ac91618f1aeed08.webp",
+      "contentType": "image/webp",
+      "bytes": 86196,
+      "width": 1200,
+      "height": 800,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/algodon-sarga-denim-canvas-duck-chambray/0157033939213c45d25bdba730276e339cb7c0dd57910a042ac91618f1aeed08.webp"
+    },
+    {
+      "originalName": "denim.webp",
+      "sha256": "6d1972d1956cda2fe19033c3d5d5a0cf1b9d342563241a7998e5c322be0ae954",
+      "pathname": "suigeneris/articles/algodon-sarga-denim-canvas-duck-chambray/6d1972d1956cda2fe19033c3d5d5a0cf1b9d342563241a7998e5c322be0ae954.webp",
+      "contentType": "image/webp",
+      "bytes": 518516,
+      "width": 1300,
+      "height": 807,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/algodon-sarga-denim-canvas-duck-chambray/6d1972d1956cda2fe19033c3d5d5a0cf1b9d342563241a7998e5c322be0ae954.webp"
+    },
+    {
+      "originalName": "duckcanvas.jpg",
+      "sha256": "6c4ccf0f0c221428d4b745cd1f948335e489a607346fbadf8b46c19ec9c5730e",
+      "pathname": "suigeneris/articles/algodon-sarga-denim-canvas-duck-chambray/6c4ccf0f0c221428d4b745cd1f948335e489a607346fbadf8b46c19ec9c5730e.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 232042,
+      "width": 725,
+      "height": 725,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/algodon-sarga-denim-canvas-duck-chambray/6c4ccf0f0c221428d4b745cd1f948335e489a607346fbadf8b46c19ec9c5730e.jpg"
+    },
+    {
+      "originalName": "cover.png",
+      "sha256": "3b9718eb059c18a0d1542dd2aeacf05f058ce1b6ced260d8608ca6b72c5b9ff6",
+      "pathname": "suigeneris/articles/algodon-sarga-denim-canvas-duck-chambray/3b9718eb059c18a0d1542dd2aeacf05f058ce1b6ced260d8608ca6b72c5b9ff6.png",
+      "contentType": "image/png",
+      "bytes": 3313595,
+      "width": 1774,
+      "height": 887,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/algodon-sarga-denim-canvas-duck-chambray/3b9718eb059c18a0d1542dd2aeacf05f058ce1b6ced260d8608ca6b72c5b9ff6.png"
+    },
+    {
+      "originalName": "twill.avif",
+      "sha256": "27fa5099b42de05eca597f8b402f0d96db92b50e2f1222ab899f8498d30f4334",
+      "pathname": "suigeneris/articles/algodon-sarga-denim-canvas-duck-chambray/27fa5099b42de05eca597f8b402f0d96db92b50e2f1222ab899f8498d30f4334.avif",
+      "contentType": "image/avif",
+      "bytes": 143283,
+      "width": 1920,
+      "height": 1920,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/algodon-sarga-denim-canvas-duck-chambray/27fa5099b42de05eca597f8b402f0d96db92b50e2f1222ab899f8498d30f4334.avif"
+    },
+    {
+      "originalName": "denim.webp",
+      "sha256": "6c5c7236e4b9f5dd28ee5718d344b6255c4e4ba2aaab6304b06e90aba6fc429e",
+      "pathname": "suigeneris/articles/algodon-sarga-denim-canvas-duck-chambray/6c5c7236e4b9f5dd28ee5718d344b6255c4e4ba2aaab6304b06e90aba6fc429e.webp",
+      "contentType": "image/webp",
+      "bytes": 107360,
+      "width": 1045,
+      "height": 699,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/algodon-sarga-denim-canvas-duck-chambray/6c5c7236e4b9f5dd28ee5718d344b6255c4e4ba2aaab6304b06e90aba6fc429e.webp"
+    },
+    {
+      "originalName": "chambray.webp",
+      "sha256": "50941d5b763f170507df04f34e732202e57421803cd5618df075313831156aa9",
+      "pathname": "suigeneris/articles/algodon-sarga-denim-canvas-duck-chambray/50941d5b763f170507df04f34e732202e57421803cd5618df075313831156aa9.webp",
+      "contentType": "image/webp",
+      "bytes": 83304,
+      "width": 1045,
+      "height": 699,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/algodon-sarga-denim-canvas-duck-chambray/50941d5b763f170507df04f34e732202e57421803cd5618df075313831156aa9.webp"
+    },
+    {
+      "originalName": "duck.jpg",
+      "sha256": "768cf5878e1677e303118f9517c32368cd2aa45d8475c445ed5b72e53c945452",
+      "pathname": "suigeneris/articles/algodon-sarga-denim-canvas-duck-chambray/768cf5878e1677e303118f9517c32368cd2aa45d8475c445ed5b72e53c945452.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 48525,
+      "width": 500,
+      "height": 380,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/algodon-sarga-denim-canvas-duck-chambray/768cf5878e1677e303118f9517c32368cd2aa45d8475c445ed5b72e53c945452.jpg"
+    }
+  ]
+}

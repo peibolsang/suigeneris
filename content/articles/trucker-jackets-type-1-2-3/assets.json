@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "images": [
+    {
+      "originalName": "cover.webp",
+      "sha256": "469037356a337ef0f29f9cfff1e691d8ff6b808e2d9698d9a62539ffc533c2c8",
+      "pathname": "suigeneris/articles/trucker-jackets-type-1-2-3/469037356a337ef0f29f9cfff1e691d8ff6b808e2d9698d9a62539ffc533c2c8.webp",
+      "contentType": "image/webp",
+      "bytes": 60406,
+      "width": 1045,
+      "height": 699,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/trucker-jackets-type-1-2-3/469037356a337ef0f29f9cfff1e691d8ff6b808e2d9698d9a62539ffc533c2c8.webp"
+    },
+    {
+      "originalName": "type1.jpg",
+      "sha256": "525b4706702f6c36c7a76edd28e7169dcff1944775eea8a04062570dfaf32df5",
+      "pathname": "suigeneris/articles/trucker-jackets-type-1-2-3/525b4706702f6c36c7a76edd28e7169dcff1944775eea8a04062570dfaf32df5.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 1469071,
+      "width": 2370,
+      "height": 3082,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/trucker-jackets-type-1-2-3/525b4706702f6c36c7a76edd28e7169dcff1944775eea8a04062570dfaf32df5.jpg"
+    },
+    {
+      "originalName": "type2.webp",
+      "sha256": "f219500a43ca9b5517bef3a3d23a313f8fb81fa4abf3e4867fd740cd05891d01",
+      "pathname": "suigeneris/articles/trucker-jackets-type-1-2-3/f219500a43ca9b5517bef3a3d23a313f8fb81fa4abf3e4867fd740cd05891d01.webp",
+      "contentType": "image/webp",
+      "bytes": 312322,
+      "width": 1728,
+      "height": 2160,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/trucker-jackets-type-1-2-3/f219500a43ca9b5517bef3a3d23a313f8fb81fa4abf3e4867fd740cd05891d01.webp"
+    },
+    {
+      "originalName": "type3.jpg",
+      "sha256": "8eb1112d6ff10e5bdded20b5620f20255e43ffaf288ecaa787f62d09a832e64d",
+      "pathname": "suigeneris/articles/trucker-jackets-type-1-2-3/8eb1112d6ff10e5bdded20b5620f20255e43ffaf288ecaa787f62d09a832e64d.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 461864,
+      "width": 1728,
+      "height": 2304,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/trucker-jackets-type-1-2-3/8eb1112d6ff10e5bdded20b5620f20255e43ffaf288ecaa787f62d09a832e64d.jpg"
+    }
+  ]
+}

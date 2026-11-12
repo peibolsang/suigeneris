@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "images": [
+    {
+      "originalName": "cover.webp",
+      "sha256": "54c016c28062d3c10ab5c39d8d62221a886de4093e9e8cf75fd7aca959621bac",
+      "pathname": "suigeneris/articles/denim-japones-y-mito-americano/54c016c28062d3c10ab5c39d8d62221a886de4093e9e8cf75fd7aca959621bac.webp",
+      "contentType": "image/webp",
+      "bytes": 188340,
+      "width": 1045,
+      "height": 699,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/denim-japones-y-mito-americano/54c016c28062d3c10ab5c39d8d62221a886de4093e9e8cf75fd7aca959621bac.webp"
+    },
+    {
+      "originalName": "pants.webp",
+      "sha256": "5d99d5658415f96485a162df044d65efe77f93833acee61992811d8b97c20d22",
+      "pathname": "suigeneris/articles/denim-japones-y-mito-americano/5d99d5658415f96485a162df044d65efe77f93833acee61992811d8b97c20d22.webp",
+      "contentType": "image/webp",
+      "bytes": 135896,
+      "width": 1280,
+      "height": 853,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/denim-japones-y-mito-americano/5d99d5658415f96485a162df044d65efe77f93833acee61992811d8b97c20d22.webp"
+    },
+    {
+      "originalName": "toyoda.avif",
+      "sha256": "2d904b27349da7967047155a2f0956ad483a56ecb804d145351e41398f7c382e",
+      "pathname": "suigeneris/articles/denim-japones-y-mito-americano/2d904b27349da7967047155a2f0956ad483a56ecb804d145351e41398f7c382e.avif",
+      "contentType": "image/avif",
+      "bytes": 28337,
+      "width": 625,
+      "height": 417,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/denim-japones-y-mito-americano/2d904b27349da7967047155a2f0956ad483a56ecb804d145351e41398f7c382e.avif"
+    },
+    {
+      "originalName": "studiodartisan.avif",
+      "sha256": "8717ef844ad8731b059277657cc1391116d4168ca602ae58dfd5b8a508c2ec45",
+      "pathname": "suigeneris/articles/denim-japones-y-mito-americano/8717ef844ad8731b059277657cc1391116d4168ca602ae58dfd5b8a508c2ec45.avif",
+      "contentType": "image/avif",
+      "bytes": 90621,
+      "width": 600,
+      "height": 522,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/denim-japones-y-mito-americano/8717ef844ad8731b059277657cc1391116d4168ca602ae58dfd5b8a508c2ec45.avif"
+    },
+    {
+      "originalName": "onidenim.jpg",
+      "sha256": "bea5797d2d07a9f3c37ffcbabe9a1d6bff59c8eb374b948cb4af7e0c63a761a8",
+      "pathname": "suigeneris/articles/denim-japones-y-mito-americano/bea5797d2d07a9f3c37ffcbabe9a1d6bff59c8eb374b948cb4af7e0c63a761a8.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 233648,
+      "width": 2035,
+      "height": 1900,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/denim-japones-y-mito-americano/bea5797d2d07a9f3c37ffcbabe9a1d6bff59c8eb374b948cb4af7e0c63a761a8.jpg"
+    }
+  ]
+}

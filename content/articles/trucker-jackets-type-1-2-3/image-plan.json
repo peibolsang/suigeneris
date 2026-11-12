@@ -1,0 +1,46 @@
+{
+  "slug": "trucker-jackets-type-1-2-3",
+  "cover": {
+    "file": "cover.webp",
+    "alt": "Tres chaquetas de denim con uno o dos bolsillos de pecho y distintas costuras delanteras.",
+    "referenceKey": "cover",
+    "source": "Heddels.com",
+    "sha256": "469037356a337ef0f29f9cfff1e691d8ff6b808e2d9698d9a62539ffc533c2c8"
+  },
+  "images": [
+    {
+      "file": "type1.jpg",
+      "section": "Type I, la chaqueta de trabajo todavía marcada por el ajuste",
+      "alt": "Chaqueta corta de denim con un bolsillo de pecho y pliegues delanteros.",
+      "paragraph": 2,
+      "referenceKey": "type1",
+      "source": "Reddit",
+      "sha256": "525b4706702f6c36c7a76edd28e7169dcff1944775eea8a04062570dfaf32df5",
+      "reason": "Permite observar chaqueta corta de denim con un bolsillo de pecho y pliegues delanteros junto al pasaje «Type I, la chaqueta de trabajo todavía marcada por el ajuste»."
+    },
+    {
+      "file": "type2.webp",
+      "section": "Type II, la transición hacia una chaqueta más equilibrada",
+      "alt": "Chaqueta de denim con dos bolsillos de pecho con tapeta y pliegues junto al cierre.",
+      "paragraph": 2,
+      "referenceKey": "type2",
+      "source": "Son of a Stag",
+      "sha256": "f219500a43ca9b5517bef3a3d23a313f8fb81fa4abf3e4867fd740cd05891d01",
+      "reason": "Permite observar chaqueta de denim con dos bolsillos de pecho con tapeta y pliegues junto al cierre junto al pasaje «Type II, la transición hacia una chaqueta más equilibrada»."
+    },
+    {
+      "file": "type3.jpg",
+      "section": "Type III, la línea que sí fija la Trucker moderna",
+      "alt": "Chaqueta de denim oscuro con costuras oblicuas desde los bolsillos hacia la cintura.",
+      "paragraph": 1,
+      "referenceKey": "type3",
+      "source": "3sixteen",
+      "sha256": "8eb1112d6ff10e5bdded20b5620f20255e43ffaf288ecaa787f62d09a832e64d",
+      "reason": "Permite observar chaqueta de denim oscuro con costuras oblicuas desde los bolsillos hacia la cintura junto al pasaje «Type III, la línea que sí fija la Trucker moderna»."
+    }
+  ],
+  "excluded": [],
+  "version": 1,
+  "referencesSha256": "48206aa17e9290deaf0d13f69b6a935546a97a3e60f00e6c4136ee9f3aca1a74",
+  "unusedReferences": []
+}

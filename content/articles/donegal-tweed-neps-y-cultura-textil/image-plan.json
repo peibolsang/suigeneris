@@ -1,0 +1,46 @@
+{
+  "slug": "donegal-tweed-neps-y-cultura-textil",
+  "cover": {
+    "file": "cover.webp",
+    "alt": "Fotografía en blanco y negro de una persona trabajando en un telar.",
+    "referenceKey": "cover",
+    "source": "Owell & Browne",
+    "sha256": "98332dab621ea5e91cbe49a867785102ac1f8366a032a8a073982a333f034681"
+  },
+  "images": [
+    {
+      "file": "fabric.JPG",
+      "section": "__intro__",
+      "alt": "Detalle de un tejido en espiga gris con pequeñas motas de colores.",
+      "paragraph": 3,
+      "referenceKey": "fabric",
+      "source": "Wikipedia",
+      "sha256": "3d4252ef8fc61435ac6c75ec4cf2d9e2b0b33055f59b870270a7af072e12ddbf",
+      "reason": "Permite observar detalle de un tejido en espiga gris con pequeñas motas de colores junto al pasaje «Introducción»."
+    },
+    {
+      "file": "label.JPG",
+      "section": "Donde termina la técnica y empieza el mito",
+      "alt": "Etiqueta Donegal Tweed con la indicación Woven in Ireland.",
+      "paragraph": 1,
+      "referenceKey": "label",
+      "source": "Wikipedia",
+      "sha256": "2cb2df45e3b6e9d9ca1903c4b5d03eff165eb2c066c90b02b6d2b0ec61c5d7d0",
+      "reason": "Permite observar etiqueta Donegal Tweed con la indicación Woven in Ireland junto al pasaje «Donde termina la técnica y empieza el mito»."
+    },
+    {
+      "file": "overcoat.jpg",
+      "section": "Una tela que trabaja bien con la luz y el desgaste",
+      "alt": "Abrigo oscuro de superficie moteada, llevado sobre un jersey.",
+      "paragraph": 3,
+      "referenceKey": "overcoat",
+      "source": "Permanent Style (Simon Crompton)",
+      "sha256": "1cb72f6c8eab64512c3969d07bb23c8f1da9ccec3aa697eb036e839806824233",
+      "reason": "Permite observar abrigo oscuro de superficie moteada, llevado sobre un jersey junto al pasaje «Una tela que trabaja bien con la luz y el desgaste»."
+    }
+  ],
+  "excluded": [],
+  "version": 1,
+  "referencesSha256": "c59eb38c588330dbcdda32a3bd74445a01dbe908b62f59cd06c932a0d0e975a6",
+  "unusedReferences": []
+}

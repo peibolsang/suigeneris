@@ -1,0 +1,56 @@
+{
+  "slug": "ivy-ocbd-y-loafers",
+  "cover": {
+    "file": "cover.png",
+    "alt": "Ilustración generada con IA de blazer azul, corbata y pantalón beige en un campus.",
+    "referenceKey": "cover",
+    "source": "AI generated",
+    "sha256": "9cbcbd8d28ea1d30fc89ecae664220bebc10fad0505962b058b9faf8bc594d11"
+  },
+  "images": [
+    {
+      "file": "yale.jpg",
+      "section": "__intro__",
+      "alt": "Grabado de edificios universitarios, árboles y paseantes.",
+      "paragraph": 2,
+      "referenceKey": "yale",
+      "source": "Public Domain",
+      "sha256": "7c2fd1b693f76bcbf875f28c78860d313fb6d2a0d4a9c0d2363df2e22114414a",
+      "reason": "Permite observar grabado de edificios universitarios, árboles y paseantes junto al pasaje «Introducción»."
+    },
+    {
+      "file": "history.jpg",
+      "section": "__intro__",
+      "alt": "Cuatro jóvenes con prendas informales y americanas caminando por un campus.",
+      "paragraph": 4,
+      "referenceKey": "history",
+      "source": "Heddels.com",
+      "sha256": "134a35b5c08515fdeb7184fd894c172bc6fe09960af01d31c4d16e2445d38280",
+      "reason": "Permite observar cuatro jóvenes con prendas informales y americanas caminando por un campus junto al pasaje «Introducción»."
+    },
+    {
+      "file": "ocbd.jpg",
+      "section": "Las piezas que sostienen el sistema",
+      "alt": "Camisa blanca con cuello abotonado y mangas remangadas sobre un pantalón claro.",
+      "paragraph": 1,
+      "referenceKey": "ocbd",
+      "source": "Permanent Style",
+      "sha256": "40bd6d8e7cb9564dcf27a7ab8cb60af7e2c2f3c1e1babf750b3b8f280cb9b2e6",
+      "reason": "Permite observar camisa blanca con cuello abotonado y mangas remangadas sobre un pantalón claro junto al pasaje «Las piezas que sostienen el sistema»."
+    },
+    {
+      "file": "style.jpg",
+      "section": "Qué ocurre al cambiar una pieza",
+      "alt": "Cuatro personas combinando americanas, corbatas, gorras y pantalones de tonos claros.",
+      "paragraph": 3,
+      "referenceKey": "style",
+      "source": "Pinterest via The VOU",
+      "sha256": "b13892e1ad6930238e071d9ed216220e52a7984aa6a1fdf667b38b98acd2e968",
+      "reason": "Permite observar cuatro personas combinando americanas, corbatas, gorras y pantalones de tonos claros junto al pasaje «Qué ocurre al cambiar una pieza»."
+    }
+  ],
+  "excluded": [],
+  "version": 1,
+  "referencesSha256": "f92135fe79f50c4b120f18c821e9730a6d7f1dbfe44bb21c5a5ef38be39ad0ef",
+  "unusedReferences": []
+}

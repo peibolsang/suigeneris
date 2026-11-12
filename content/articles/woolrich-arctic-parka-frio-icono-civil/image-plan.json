@@ -1,0 +1,36 @@
+{
+  "slug": "woolrich-arctic-parka-frio-icono-civil",
+  "cover": {
+    "file": "cover.webp",
+    "alt": "Hombre con parka marrón y capucha de pelo en un paisaje nevado.",
+    "referenceKey": "cover",
+    "source": "L'egoiste",
+    "sha256": "8631414ab6f9e3ebf11db76d4295a48e80821e329533ef1d9d08e8523158db82"
+  },
+  "images": [
+    {
+      "file": "woolrich.avif",
+      "section": "Primero una fecha de lanzamiento, después una obra",
+      "alt": "Persona con parka clara y gorro de pelo ante estructuras cubiertas de nieve.",
+      "paragraph": 3,
+      "referenceKey": "woolrich",
+      "source": "woolrich.com",
+      "sha256": "ade7f20d7c00618ebeac0f2551c949cb22784a913dc12ac25a72a575f9a47f27",
+      "reason": "Permite observar persona con parka clara y gorro de pelo ante estructuras cubiertas de nieve junto al pasaje «Primero una fecha de lanzamiento, después una obra»."
+    },
+    {
+      "file": "parka.jpg",
+      "section": "La capucha organiza la parte superior",
+      "alt": "Parka azul oscura con capucha de ribete claro, tapeta y bolsillos con tapeta.",
+      "paragraph": 1,
+      "referenceKey": "parka",
+      "source": "fashiontechnews.zozo.com",
+      "sha256": "83a820e81a1f967127fd93edcb4e773c3d2ce5fd03bb3ce22167143685635878",
+      "reason": "Permite observar parka azul oscura con capucha de ribete claro, tapeta y bolsillos con tapeta junto al pasaje «La capucha organiza la parte superior»."
+    }
+  ],
+  "excluded": [],
+  "version": 1,
+  "referencesSha256": "e9efd46811c5d47c55fb5b7cd8d5cb95e1e744014d11a005b181ede2e0048c61",
+  "unusedReferences": []
+}

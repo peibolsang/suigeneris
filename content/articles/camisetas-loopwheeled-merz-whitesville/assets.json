@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "images": [
+    {
+      "originalName": "cover.avif",
+      "sha256": "1f711201b01a20e1fa71c4a3bf76945d16db36ccffbfb38f77b8fee184fd1174",
+      "pathname": "suigeneris/articles/camisetas-loopwheeled-merz-whitesville/1f711201b01a20e1fa71c4a3bf76945d16db36ccffbfb38f77b8fee184fd1174.avif",
+      "contentType": "image/avif",
+      "bytes": 132190,
+      "width": 980,
+      "height": 1386,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/camisetas-loopwheeled-merz-whitesville/1f711201b01a20e1fa71c4a3bf76945d16db36ccffbfb38f77b8fee184fd1174.avif"
+    },
+    {
+      "originalName": "machine.jpg",
+      "sha256": "2c836d194a2f7dec241863ca38f81e9e5ec2bbcb4a74828cf87ab61fe58eda40",
+      "pathname": "suigeneris/articles/camisetas-loopwheeled-merz-whitesville/2c836d194a2f7dec241863ca38f81e9e5ec2bbcb4a74828cf87ab61fe58eda40.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 130343,
+      "width": 1045,
+      "height": 699,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/camisetas-loopwheeled-merz-whitesville/2c836d194a2f7dec241863ca38f81e9e5ec2bbcb4a74828cf87ab61fe58eda40.jpg"
+    },
+    {
+      "originalName": "loopwheel.webp",
+      "sha256": "0fd8f727297872a91fd04c14e274c66fefcbeb2e4c3da77c4717d3fe3a2ff628",
+      "pathname": "suigeneris/articles/camisetas-loopwheeled-merz-whitesville/0fd8f727297872a91fd04c14e274c66fefcbeb2e4c3da77c4717d3fe3a2ff628.webp",
+      "contentType": "image/webp",
+      "bytes": 300450,
+      "width": 1600,
+      "height": 1280,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/camisetas-loopwheeled-merz-whitesville/0fd8f727297872a91fd04c14e274c66fefcbeb2e4c3da77c4717d3fe3a2ff628.webp"
+    },
+    {
+      "originalName": "whitesville.jpg",
+      "sha256": "82daea496ccc360381af0d969da6b99fc86c7bdd9ff65e9f836f8a66939827a1",
+      "pathname": "suigeneris/articles/camisetas-loopwheeled-merz-whitesville/82daea496ccc360381af0d969da6b99fc86c7bdd9ff65e9f836f8a66939827a1.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 81668,
+      "width": 1200,
+      "height": 1200,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/camisetas-loopwheeled-merz-whitesville/82daea496ccc360381af0d969da6b99fc86c7bdd9ff65e9f836f8a66939827a1.jpg"
+    }
+  ]
+}

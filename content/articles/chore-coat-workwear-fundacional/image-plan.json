@@ -1,0 +1,46 @@
+{
+  "slug": "chore-coat-workwear-fundacional",
+  "cover": {
+    "file": "cover.png",
+    "alt": "Ilustración generada con IA de un hombre con chaqueta azul de trabajo junto a un banco de taller.",
+    "referenceKey": "cover",
+    "source": "AI generated",
+    "sha256": "3469db7886c1d980f8ff773c7c427eac60f035ef95d93a92f9a74e1290be05b6"
+  },
+  "images": [
+    {
+      "file": "history.jpg.webp",
+      "section": "__intro__",
+      "alt": "Fotografía en blanco y negro de un grupo de trabajadores con chaquetas abotonadas.",
+      "paragraph": 2,
+      "referenceKey": "history",
+      "source": "House of Celeste",
+      "sha256": "5c30614d2d892bb59e050856db133abbbfe598e51b09ae8e37cc35adff1d6423",
+      "reason": "Permite observar fotografía en blanco y negro de un grupo de trabajadores con chaquetas abotonadas junto al pasaje «Introducción»."
+    },
+    {
+      "file": "chore.jpg",
+      "section": "Lo que hace bien la chore coat",
+      "alt": "Chaqueta azul con cuello abierto y tres bolsillos aplicados.",
+      "paragraph": 2,
+      "referenceKey": "chore",
+      "source": "Heddels.com",
+      "sha256": "fafb7f7a01346f342f402e5a2dad9d8f699b0fe31317f52349a3dd30078645f2",
+      "reason": "Permite observar chaqueta azul con cuello abierto y tres bolsillos aplicados junto al pasaje «Lo que hace bien la chore coat»."
+    },
+    {
+      "file": "harry.jpeg",
+      "section": "Por qué sigue funcionando hoy",
+      "alt": "Chaqueta azul con cremallera combinada con pantalón oscuro y zapatos.",
+      "paragraph": 2,
+      "referenceKey": "harry",
+      "source": "nssmag.com",
+      "sha256": "be523f3112f0d93d263f513b0ee879d9ef3cbd53bfa8c1c06b16671428935682",
+      "reason": "Permite observar chaqueta azul con cremallera combinada con pantalón oscuro y zapatos junto al pasaje «Por qué sigue funcionando hoy»."
+    }
+  ],
+  "excluded": [],
+  "version": 1,
+  "referencesSha256": "510e6cf80da7600dc4a246c57cfad6660952d1c36ea28907b12ea76b2383adf2",
+  "unusedReferences": []
+}

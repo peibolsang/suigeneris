@@ -1,0 +1,56 @@
+{
+  "slug": "denim-japones-y-mito-americano",
+  "cover": {
+    "file": "cover.webp",
+    "alt": "Vaqueros oscuros plegados con etiquetas de distintas marcas japonesas.",
+    "referenceKey": "cover",
+    "source": "Heddels.com",
+    "sha256": "54c016c28062d3c10ab5c39d8d62221a886de4093e9e8cf75fd7aca959621bac"
+  },
+  "images": [
+    {
+      "file": "pants.webp",
+      "section": "El giro japonés",
+      "alt": "Vaqueros colgados sobre una calle con un cartel Jeans St.",
+      "paragraph": 1,
+      "referenceKey": "pants",
+      "source": "Okayama Prefecture Official Tourism Guide",
+      "sha256": "5d99d5658415f96485a162df044d65efe77f93833acee61992811d8b97c20d22",
+      "reason": "Permite observar vaqueros colgados sobre una calle con un cartel Jeans St junto al pasaje «El giro japonés»."
+    },
+    {
+      "file": "toyoda.avif",
+      "section": "El giro japonés",
+      "alt": "Telar con el nombre Toyoda y tejido azul en proceso.",
+      "paragraph": 2,
+      "referenceKey": "toyoda",
+      "source": "Redcast Heritage",
+      "sha256": "2d904b27349da7967047155a2f0956ad483a56ecb804d145351e41398f7c382e",
+      "reason": "Permite observar telar con el nombre Toyoda y tejido azul en proceso junto al pasaje «El giro japonés»."
+    },
+    {
+      "file": "studiodartisan.avif",
+      "section": "El giro japonés",
+      "alt": "Etiqueta Studio D’Artisan cosida en el interior de unos vaqueros.",
+      "paragraph": 3,
+      "referenceKey": "studiodartisan",
+      "source": "publid domain",
+      "sha256": "8717ef844ad8731b059277657cc1391116d4168ca602ae58dfd5b8a508c2ec45",
+      "reason": "Permite observar etiqueta Studio D’Artisan cosida en el interior de unos vaqueros junto al pasaje «El giro japonés»."
+    },
+    {
+      "file": "onidenim.jpg",
+      "section": "Por qué sigue importando",
+      "alt": "Pantalón de superficie irregular con etiquetas ONI y Redcast Heritage.",
+      "paragraph": 1,
+      "referenceKey": "onidenim",
+      "source": "Redcast Heritage",
+      "sha256": "bea5797d2d07a9f3c37ffcbabe9a1d6bff59c8eb374b948cb4af7e0c63a761a8",
+      "reason": "Permite observar pantalón de superficie irregular con etiquetas ONI y Redcast Heritage junto al pasaje «Por qué sigue importando»."
+    }
+  ],
+  "excluded": [],
+  "version": 1,
+  "referencesSha256": "70a831f2ca94627a8ade10d7a9e2811d06ffeb5cbf8e4838ac04fb2b16609509",
+  "unusedReferences": []
+}

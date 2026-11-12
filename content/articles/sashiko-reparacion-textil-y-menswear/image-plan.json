@@ -1,0 +1,54 @@
+{
+  "slug": "sashiko-reparacion-textil-y-menswear",
+  "cover": {
+    "file": "cover.jpg",
+    "alt": "Detalle de un pantalón vaquero con parches y filas de puntadas claras.",
+    "referenceKey": "cover",
+    "source": "Heddels.com",
+    "sha256": "e9b6fb8f970d65072992a495bd90c74c3f139f1c3632e1153f415396154ae633"
+  },
+  "images": [
+    {
+      "file": "sashiko.jpg",
+      "section": "Una costura puede reforzar y decorar a la vez",
+      "alt": "Puntadas claras y verdes formando un motivo geométrico sobre tela azul.",
+      "paragraph": 1,
+      "referenceKey": "sashiko",
+      "source": "Pinterest",
+      "sha256": "3fcf31991ceccc51da928c5ea47c74d2d4bbc65106ebeb13d775bd42df9d83ee",
+      "reason": "Permite observar puntadas claras y verdes formando un motivo geométrico sobre tela azul junto al pasaje «Una costura puede reforzar y decorar a la vez»."
+    },
+    {
+      "file": "shirt.jpg",
+      "section": "De la cultura del remiendo a la moda",
+      "alt": "Camisa azul oscura con superficie de relieve regular y dos bolsillos con tapeta.",
+      "paragraph": 2,
+      "referenceKey": "shirt",
+      "source": "corlection.com",
+      "sha256": "1af1df82b658866e67886d083804c9a8eb2cccc42aa0a64276e7f16b3fcddd17",
+      "reason": "Permite observar camisa azul oscura con superficie de relieve regular y dos bolsillos con tapeta junto al pasaje «De la cultura del remiendo a la moda»."
+    },
+    {
+      "file": "gals.webp",
+      "section": "Un caso contemporáneo: Sashiko Gals",
+      "alt": "Zapatillas y muñecos cubiertos con piezas de tela y puntadas visibles.",
+      "paragraph": 2,
+      "referenceKey": "gals",
+      "source": "KUON Tokyo",
+      "sha256": "48a3c85bc27fd616003dce7ad57aafb36a91fce981c8c61347cc17252c583601",
+      "reason": "Permite observar zapatillas y muñecos cubiertos con piezas de tela y puntadas visibles junto al pasaje «Un caso contemporáneo: Sashiko Gals»."
+    }
+  ],
+  "excluded": [
+    {
+      "file": "ori.webp",
+      "reason": "La fotografía muestra una prenda clara de superficie texturada, sin una reparación o puntada visible que aclare el argumento. Se evita presentarla como prueba de sashiko; se conserva subido y acreditado en el plan.",
+      "referenceKey": "ori",
+      "source": "Pinterest",
+      "sha256": "426f45affb2c710e12c8ccee602a0dfa04493bdf941a5df3e15e05255c171a5c"
+    }
+  ],
+  "version": 1,
+  "referencesSha256": "a6c9444e33e36c52bcc153a46bc1c0dde43468586124fc76c8a9324b045ef257",
+  "unusedReferences": []
+}

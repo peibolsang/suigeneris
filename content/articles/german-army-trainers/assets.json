@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "images": [
+    {
+      "originalName": "cover.jpg",
+      "sha256": "0fcc4d90f9ff9e72a0372ea7ba4a796793bc3b4bd56b72ebfe0c975f779a2e0f",
+      "pathname": "suigeneris/articles/german-army-trainers/0fcc4d90f9ff9e72a0372ea7ba4a796793bc3b4bd56b72ebfe0c975f779a2e0f.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 116163,
+      "width": 959,
+      "height": 639,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/german-army-trainers/0fcc4d90f9ff9e72a0372ea7ba4a796793bc3b4bd56b72ebfe0c975f779a2e0f.jpg"
+    },
+    {
+      "originalName": "germanarmy.webp",
+      "sha256": "021452cb2424031b6d02547c3859f73b486d1f3406405bbfdf80028c5d854ccb",
+      "pathname": "suigeneris/articles/german-army-trainers/021452cb2424031b6d02547c3859f73b486d1f3406405bbfdf80028c5d854ccb.webp",
+      "contentType": "image/webp",
+      "bytes": 94024,
+      "width": 1024,
+      "height": 683,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/german-army-trainers/021452cb2424031b6d02547c3859f73b486d1f3406405bbfdf80028c5d854ccb.webp"
+    },
+    {
+      "originalName": "gat.webp",
+      "sha256": "308d34efc27b9786f5dce81aa20735aa823f69a81913c9514dab0cfb31e7918a",
+      "pathname": "suigeneris/articles/german-army-trainers/308d34efc27b9786f5dce81aa20735aa823f69a81913c9514dab0cfb31e7918a.webp",
+      "contentType": "image/webp",
+      "bytes": 47214,
+      "width": 1045,
+      "height": 699,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/german-army-trainers/308d34efc27b9786f5dce81aa20735aa823f69a81913c9514dab0cfb31e7918a.webp"
+    }
+  ]
+}

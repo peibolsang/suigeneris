@@ -1,5 +1,11 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## Article workspaces
+
+Each article lives in `content/articles/<slug>/`, with its body in `post.mdx` and its properties in `metadata.json`. Article images live in Vercel Blob; the repository stores their public URLs.
+
+See [the article and image workflow](docs/article-workspaces.md) for the metadata contract, image upload command, and examples. After editing article properties, regenerate the catalog with `npm run content:generate`; development and production builds also do this automatically.
+
 ## Getting Started
 
 First, run the development server:

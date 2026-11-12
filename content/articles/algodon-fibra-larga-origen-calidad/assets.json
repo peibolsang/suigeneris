@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "images": [
+    {
+      "originalName": "foxfibre.webp",
+      "sha256": "58a997e21fa828fdb0b891ea16f6f9850e379968125551231dca14bcf33c5404",
+      "pathname": "suigeneris/articles/algodon-fibra-larga-origen-calidad/58a997e21fa828fdb0b891ea16f6f9850e379968125551231dca14bcf33c5404.webp",
+      "contentType": "image/webp",
+      "bytes": 245234,
+      "width": 1440,
+      "height": 810,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/algodon-fibra-larga-origen-calidad/58a997e21fa828fdb0b891ea16f6f9850e379968125551231dca14bcf33c5404.webp"
+    },
+    {
+      "originalName": "organic.webp",
+      "sha256": "7be4de372d244ade29b66c9929f4bbfeafa659b91895a9b37978ebb4b13401df",
+      "pathname": "suigeneris/articles/algodon-fibra-larga-origen-calidad/7be4de372d244ade29b66c9929f4bbfeafa659b91895a9b37978ebb4b13401df.webp",
+      "contentType": "image/webp",
+      "bytes": 124684,
+      "width": 1280,
+      "height": 960,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/algodon-fibra-larga-origen-calidad/7be4de372d244ade29b66c9929f4bbfeafa659b91895a9b37978ebb4b13401df.webp"
+    },
+    {
+      "originalName": "pima.jpg",
+      "sha256": "9b41df7b0ff0cd136e4b0efae3b339b81ab763658523bf88e5bac2d2acb10495",
+      "pathname": "suigeneris/articles/algodon-fibra-larga-origen-calidad/9b41df7b0ff0cd136e4b0efae3b339b81ab763658523bf88e5bac2d2acb10495.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 410421,
+      "width": 1024,
+      "height": 602,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/algodon-fibra-larga-origen-calidad/9b41df7b0ff0cd136e4b0efae3b339b81ab763658523bf88e5bac2d2acb10495.jpg"
+    },
+    {
+      "originalName": "processing.webp",
+      "sha256": "a357d2736fbc925bebb3aa5d37b53750a802039fee96c2b961acdb2ac0d2e8e1",
+      "pathname": "suigeneris/articles/algodon-fibra-larga-origen-calidad/a357d2736fbc925bebb3aa5d37b53750a802039fee96c2b961acdb2ac0d2e8e1.webp",
+      "contentType": "image/webp",
+      "bytes": 250670,
+      "width": 1536,
+      "height": 1024,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/algodon-fibra-larga-origen-calidad/a357d2736fbc925bebb3aa5d37b53750a802039fee96c2b961acdb2ac0d2e8e1.webp"
+    },
+    {
+      "originalName": "cover.png",
+      "sha256": "68e1beeec3d3b7589f55610b9b362a49255bb38ac3f51f46019359afb5b6a673",
+      "pathname": "suigeneris/articles/algodon-fibra-larga-origen-calidad/68e1beeec3d3b7589f55610b9b362a49255bb38ac3f51f46019359afb5b6a673.png",
+      "contentType": "image/png",
+      "bytes": 2619868,
+      "width": 2048,
+      "height": 768,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/algodon-fibra-larga-origen-calidad/68e1beeec3d3b7589f55610b9b362a49255bb38ac3f51f46019359afb5b6a673.png"
+    },
+    {
+      "originalName": "cotton.jpg",
+      "sha256": "aacf6b72e03f3d6cb21f3d8534f9e4a9059f50368e8789dad3bcb4e3983979c7",
+      "pathname": "suigeneris/articles/algodon-fibra-larga-origen-calidad/aacf6b72e03f3d6cb21f3d8534f9e4a9059f50368e8789dad3bcb4e3983979c7.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 60760,
+      "width": 1200,
+      "height": 802,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/algodon-fibra-larga-origen-calidad/aacf6b72e03f3d6cb21f3d8534f9e4a9059f50368e8789dad3bcb4e3983979c7.jpg"
+    },
+    {
+      "originalName": "pima.webp",
+      "sha256": "605a21e3e428a8d54b97af0676fa653f00c1ad9779076b4711aa453443c00dec",
+      "pathname": "suigeneris/articles/algodon-fibra-larga-origen-calidad/605a21e3e428a8d54b97af0676fa653f00c1ad9779076b4711aa453443c00dec.webp",
+      "contentType": "image/webp",
+      "bytes": 101982,
+      "width": 1024,
+      "height": 576,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/algodon-fibra-larga-origen-calidad/605a21e3e428a8d54b97af0676fa653f00c1ad9779076b4711aa453443c00dec.webp"
+    },
+    {
+      "originalName": "foxfibre.jpg",
+      "sha256": "68f887ae560b6eb05046444cb0bc873f9ad5408634476ceb7c33c6a568db053a",
+      "pathname": "suigeneris/articles/algodon-fibra-larga-origen-calidad/68f887ae560b6eb05046444cb0bc873f9ad5408634476ceb7c33c6a568db053a.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 90478,
+      "width": 600,
+      "height": 400,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/algodon-fibra-larga-origen-calidad/68f887ae560b6eb05046444cb0bc873f9ad5408634476ceb7c33c6a568db053a.jpg"
+    },
+    {
+      "originalName": "processing.png",
+      "sha256": "da7ec86d7005ac99ea5b03063a52736a026e9e413935af7bbcf9ac43babd5b66",
+      "pathname": "suigeneris/articles/algodon-fibra-larga-origen-calidad/da7ec86d7005ac99ea5b03063a52736a026e9e413935af7bbcf9ac43babd5b66.png",
+      "contentType": "image/png",
+      "bytes": 2492870,
+      "width": 1536,
+      "height": 1024,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/algodon-fibra-larga-origen-calidad/da7ec86d7005ac99ea5b03063a52736a026e9e413935af7bbcf9ac43babd5b66.png"
+    }
+  ]
+}

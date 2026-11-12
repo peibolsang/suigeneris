@@ -32,6 +32,15 @@
   --font-display: var(--font-display-stack);
 }
 
+/* Header tokens from the Berme kit (website profile, export 2026-09-27).
+   Keep the consumed values here so builds do not depend on the ignored kit/. */
+[data-theme="dark"] {
+  --berme-color-canvas: #0f172a;
+  --berme-color-canvas-deep: #020617;
+  --berme-color-ink: #f4f4f5;
+  --berme-color-reading-ink: #e2e8f0;
+}
+
 * {
   box-sizing: border-box;
 }

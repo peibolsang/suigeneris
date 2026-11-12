@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "images": [
+    {
+      "originalName": "cover.png.webp",
+      "sha256": "db72afb706ea899f84d9e1c3d33f2c374a72d444f0a9b4b76437fe262390a070",
+      "pathname": "suigeneris/articles/m65-legado-civil/db72afb706ea899f84d9e1c3d33f2c374a72d444f0a9b4b76437fe262390a070.webp",
+      "contentType": "image/webp",
+      "bytes": 692296,
+      "width": 1045,
+      "height": 699,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/m65-legado-civil/db72afb706ea899f84d9e1c3d33f2c374a72d444f0a9b4b76437fe262390a070.webp"
+    },
+    {
+      "originalName": "parts.webp",
+      "sha256": "1d0dfcae077690274f5057c9973a0e64859378b642abd9170d12c3157420284d",
+      "pathname": "suigeneris/articles/m65-legado-civil/1d0dfcae077690274f5057c9973a0e64859378b642abd9170d12c3157420284d.webp",
+      "contentType": "image/webp",
+      "bytes": 307130,
+      "width": 1045,
+      "height": 699,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/m65-legado-civil/1d0dfcae077690274f5057c9973a0e64859378b642abd9170d12c3157420284d.webp"
+    },
+    {
+      "originalName": "m65.webp",
+      "sha256": "562296b264348cac84a4024bea1ca71f8a77b18e835607368203da8f67c62f20",
+      "pathname": "suigeneris/articles/m65-legado-civil/562296b264348cac84a4024bea1ca71f8a77b18e835607368203da8f67c62f20.webp",
+      "contentType": "image/webp",
+      "bytes": 436858,
+      "width": 1045,
+      "height": 699,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/m65-legado-civil/562296b264348cac84a4024bea1ca71f8a77b18e835607368203da8f67c62f20.webp"
+    },
+    {
+      "originalName": "another.jpeg",
+      "sha256": "2ce1ddf66200307cb09003d106bb77d693cb654e644237243ef61a2f2c958059",
+      "pathname": "suigeneris/articles/m65-legado-civil/2ce1ddf66200307cb09003d106bb77d693cb654e644237243ef61a2f2c958059.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 550524,
+      "width": 1710,
+      "height": 2560,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/m65-legado-civil/2ce1ddf66200307cb09003d106bb77d693cb654e644237243ef61a2f2c958059.jpg"
+    }
+  ]
+}

@@ -6,7 +6,9 @@ import * as React from "react";
 
 type NavigationMenuProps = React.ComponentPropsWithoutRef<
   typeof NavigationMenuPrimitive.Root
->;
+> & {
+  viewportProps?: React.ComponentPropsWithoutRef<typeof NavigationMenuPrimitive.Viewport>;
+};
 
 type NavigationMenuListProps = React.ComponentPropsWithoutRef<
   typeof NavigationMenuPrimitive.List
@@ -35,14 +37,14 @@ function joinClasses(...classes: Array<string | false | null | undefined>) {
 const NavigationMenu = React.forwardRef<
   React.ElementRef<typeof NavigationMenuPrimitive.Root>,
   NavigationMenuProps
->(({ className, children, ...props }, ref) => (
+>(({ className, children, viewportProps, ...props }, ref) => (
   <NavigationMenuPrimitive.Root
     ref={ref}
     className={joinClasses("relative z-20 flex max-w-max items-center justify-center", className)}
     {...props}
   >
     {children}
-    <NavigationMenuViewport />
+    <NavigationMenuViewport {...viewportProps} />
   </NavigationMenuPrimitive.Root>
 ));
 NavigationMenu.displayName = NavigationMenuPrimitive.Root.displayName;

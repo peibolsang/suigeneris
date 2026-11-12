@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "images": [
+    {
+      "originalName": "cover.webp",
+      "sha256": "98332dab621ea5e91cbe49a867785102ac1f8366a032a8a073982a333f034681",
+      "pathname": "suigeneris/articles/donegal-tweed-neps-y-cultura-textil/98332dab621ea5e91cbe49a867785102ac1f8366a032a8a073982a333f034681.webp",
+      "contentType": "image/webp",
+      "bytes": 358960,
+      "width": 1813,
+      "height": 1327,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/donegal-tweed-neps-y-cultura-textil/98332dab621ea5e91cbe49a867785102ac1f8366a032a8a073982a333f034681.webp"
+    },
+    {
+      "originalName": "fabric.JPG",
+      "sha256": "3d4252ef8fc61435ac6c75ec4cf2d9e2b0b33055f59b870270a7af072e12ddbf",
+      "pathname": "suigeneris/articles/donegal-tweed-neps-y-cultura-textil/3d4252ef8fc61435ac6c75ec4cf2d9e2b0b33055f59b870270a7af072e12ddbf.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 2838967,
+      "width": 3840,
+      "height": 2560,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/donegal-tweed-neps-y-cultura-textil/3d4252ef8fc61435ac6c75ec4cf2d9e2b0b33055f59b870270a7af072e12ddbf.jpg"
+    },
+    {
+      "originalName": "label.JPG",
+      "sha256": "2cb2df45e3b6e9d9ca1903c4b5d03eff165eb2c066c90b02b6d2b0ec61c5d7d0",
+      "pathname": "suigeneris/articles/donegal-tweed-neps-y-cultura-textil/2cb2df45e3b6e9d9ca1903c4b5d03eff165eb2c066c90b02b6d2b0ec61c5d7d0.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 43090,
+      "width": 500,
+      "height": 333,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/donegal-tweed-neps-y-cultura-textil/2cb2df45e3b6e9d9ca1903c4b5d03eff165eb2c066c90b02b6d2b0ec61c5d7d0.jpg"
+    },
+    {
+      "originalName": "overcoat.jpg",
+      "sha256": "1cb72f6c8eab64512c3969d07bb23c8f1da9ccec3aa697eb036e839806824233",
+      "pathname": "suigeneris/articles/donegal-tweed-neps-y-cultura-textil/1cb72f6c8eab64512c3969d07bb23c8f1da9ccec3aa697eb036e839806824233.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 249496,
+      "width": 1333,
+      "height": 2000,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/donegal-tweed-neps-y-cultura-textil/1cb72f6c8eab64512c3969d07bb23c8f1da9ccec3aa697eb036e839806824233.jpg"
+    }
+  ]
+}

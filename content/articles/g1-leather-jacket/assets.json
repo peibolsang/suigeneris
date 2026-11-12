@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "images": [
+    {
+      "originalName": "cover.jpg",
+      "sha256": "aa811414eca5e5d8ba4c5ea0e9373433835b4d1117a7ff9b6d459df0abc626bd",
+      "pathname": "suigeneris/articles/g1-leather-jacket/aa811414eca5e5d8ba4c5ea0e9373433835b4d1117a7ff9b6d459df0abc626bd.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 344814,
+      "width": 1800,
+      "height": 1476,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/g1-leather-jacket/aa811414eca5e5d8ba4c5ea0e9373433835b4d1117a7ff9b6d459df0abc626bd.jpg"
+    },
+    {
+      "originalName": "aviators.jpg",
+      "sha256": "e7d9d83c26c1f88806563ba5de4b3c9e5c5b1d806fd47ae66b820da2d179b99d",
+      "pathname": "suigeneris/articles/g1-leather-jacket/e7d9d83c26c1f88806563ba5de4b3c9e5c5b1d806fd47ae66b820da2d179b99d.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 44763,
+      "width": 500,
+      "height": 407,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/g1-leather-jacket/e7d9d83c26c1f88806563ba5de4b3c9e5c5b1d806fd47ae66b820da2d179b99d.jpg"
+    },
+    {
+      "originalName": "g1.webp",
+      "sha256": "499ff57253dcee55f2fcc22e8fe55c533caa590f36cdca96ed99104a1b3c49a2",
+      "pathname": "suigeneris/articles/g1-leather-jacket/499ff57253dcee55f2fcc22e8fe55c533caa590f36cdca96ed99104a1b3c49a2.webp",
+      "contentType": "image/webp",
+      "bytes": 133132,
+      "width": 1280,
+      "height": 1280,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/g1-leather-jacket/499ff57253dcee55f2fcc22e8fe55c533caa590f36cdca96ed99104a1b3c49a2.webp"
+    },
+    {
+      "originalName": "buzz.jpeg",
+      "sha256": "64f9f428bd0caf1d8410306159e737dfaff6123c1a5d596bbf93714a21b506cd",
+      "pathname": "suigeneris/articles/g1-leather-jacket/64f9f428bd0caf1d8410306159e737dfaff6123c1a5d596bbf93714a21b506cd.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 15148,
+      "width": 447,
+      "height": 447,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/g1-leather-jacket/64f9f428bd0caf1d8410306159e737dfaff6123c1a5d596bbf93714a21b506cd.jpg"
+    }
+  ]
+}

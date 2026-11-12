@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "images": [
+    {
+      "originalName": "cover.png",
+      "sha256": "9cbcbd8d28ea1d30fc89ecae664220bebc10fad0505962b058b9faf8bc594d11",
+      "pathname": "suigeneris/articles/ivy-ocbd-y-loafers/9cbcbd8d28ea1d30fc89ecae664220bebc10fad0505962b058b9faf8bc594d11.png",
+      "contentType": "image/png",
+      "bytes": 2462870,
+      "width": 1536,
+      "height": 1024,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/ivy-ocbd-y-loafers/9cbcbd8d28ea1d30fc89ecae664220bebc10fad0505962b058b9faf8bc594d11.png"
+    },
+    {
+      "originalName": "yale.jpg",
+      "sha256": "7c2fd1b693f76bcbf875f28c78860d313fb6d2a0d4a9c0d2363df2e22114414a",
+      "pathname": "suigeneris/articles/ivy-ocbd-y-loafers/7c2fd1b693f76bcbf875f28c78860d313fb6d2a0d4a9c0d2363df2e22114414a.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 234988,
+      "width": 1045,
+      "height": 542,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/ivy-ocbd-y-loafers/7c2fd1b693f76bcbf875f28c78860d313fb6d2a0d4a9c0d2363df2e22114414a.jpg"
+    },
+    {
+      "originalName": "history.jpg",
+      "sha256": "134a35b5c08515fdeb7184fd894c172bc6fe09960af01d31c4d16e2445d38280",
+      "pathname": "suigeneris/articles/ivy-ocbd-y-loafers/134a35b5c08515fdeb7184fd894c172bc6fe09960af01d31c4d16e2445d38280.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 219787,
+      "width": 1045,
+      "height": 699,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/ivy-ocbd-y-loafers/134a35b5c08515fdeb7184fd894c172bc6fe09960af01d31c4d16e2445d38280.jpg"
+    },
+    {
+      "originalName": "ocbd.jpg",
+      "sha256": "40bd6d8e7cb9564dcf27a7ab8cb60af7e2c2f3c1e1babf750b3b8f280cb9b2e6",
+      "pathname": "suigeneris/articles/ivy-ocbd-y-loafers/40bd6d8e7cb9564dcf27a7ab8cb60af7e2c2f3c1e1babf750b3b8f280cb9b2e6.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 92297,
+      "width": 800,
+      "height": 1189,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/ivy-ocbd-y-loafers/40bd6d8e7cb9564dcf27a7ab8cb60af7e2c2f3c1e1babf750b3b8f280cb9b2e6.jpg"
+    },
+    {
+      "originalName": "style.jpg",
+      "sha256": "b13892e1ad6930238e071d9ed216220e52a7984aa6a1fdf667b38b98acd2e968",
+      "pathname": "suigeneris/articles/ivy-ocbd-y-loafers/b13892e1ad6930238e071d9ed216220e52a7984aa6a1fdf667b38b98acd2e968.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 175500,
+      "width": 768,
+      "height": 1152,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/ivy-ocbd-y-loafers/b13892e1ad6930238e071d9ed216220e52a7984aa6a1fdf667b38b98acd2e968.jpg"
+    }
+  ]
+}

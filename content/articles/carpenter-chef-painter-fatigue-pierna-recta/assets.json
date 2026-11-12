@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "images": [
+    {
+      "originalName": "cover.png",
+      "sha256": "1d6d54191fa21c4595e6a5a33f2b322f794e63d1f82d7e572f41c761a211b551",
+      "pathname": "suigeneris/articles/carpenter-chef-painter-fatigue-pierna-recta/1d6d54191fa21c4595e6a5a33f2b322f794e63d1f82d7e572f41c761a211b551.png",
+      "contentType": "image/png",
+      "bytes": 3116753,
+      "width": 1774,
+      "height": 887,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/carpenter-chef-painter-fatigue-pierna-recta/1d6d54191fa21c4595e6a5a33f2b322f794e63d1f82d7e572f41c761a211b551.png"
+    },
+    {
+      "originalName": "carpenter.avif",
+      "sha256": "6c8651baf67106dd6e08b67ac44036d9f7423eb9c001883ebf3b605791c9978f",
+      "pathname": "suigeneris/articles/carpenter-chef-painter-fatigue-pierna-recta/6c8651baf67106dd6e08b67ac44036d9f7423eb9c001883ebf3b605791c9978f.avif",
+      "contentType": "image/avif",
+      "bytes": 79978,
+      "width": 1080,
+      "height": 1621,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/carpenter-chef-painter-fatigue-pierna-recta/6c8651baf67106dd6e08b67ac44036d9f7423eb9c001883ebf3b605791c9978f.avif"
+    },
+    {
+      "originalName": "chef.webp",
+      "sha256": "c9c2a79631154d5ba9fd8f76bda9fe4ec84340e732c1be52da9d6fc0f9c554ca",
+      "pathname": "suigeneris/articles/carpenter-chef-painter-fatigue-pierna-recta/c9c2a79631154d5ba9fd8f76bda9fe4ec84340e732c1be52da9d6fc0f9c554ca.webp",
+      "contentType": "image/webp",
+      "bytes": 108436,
+      "width": 1080,
+      "height": 1620,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/carpenter-chef-painter-fatigue-pierna-recta/c9c2a79631154d5ba9fd8f76bda9fe4ec84340e732c1be52da9d6fc0f9c554ca.webp"
+    },
+    {
+      "originalName": "painter.webp",
+      "sha256": "01297b57826e5e3a7dd8be212a6b337717542a4b9ab3a16ed858b6356e5d088c",
+      "pathname": "suigeneris/articles/carpenter-chef-painter-fatigue-pierna-recta/01297b57826e5e3a7dd8be212a6b337717542a4b9ab3a16ed858b6356e5d088c.webp",
+      "contentType": "image/webp",
+      "bytes": 548174,
+      "width": 4501,
+      "height": 5626,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/carpenter-chef-painter-fatigue-pierna-recta/01297b57826e5e3a7dd8be212a6b337717542a4b9ab3a16ed858b6356e5d088c.webp"
+    },
+    {
+      "originalName": "fatigue.png",
+      "sha256": "08a1d622f8e063e8aff043a747f846197b09741c92e148a37796514f3d24d41f",
+      "pathname": "suigeneris/articles/carpenter-chef-painter-fatigue-pierna-recta/08a1d622f8e063e8aff043a747f846197b09741c92e148a37796514f3d24d41f.png",
+      "contentType": "image/png",
+      "bytes": 705277,
+      "width": 1045,
+      "height": 699,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/carpenter-chef-painter-fatigue-pierna-recta/08a1d622f8e063e8aff043a747f846197b09741c92e148a37796514f3d24d41f.png"
+    }
+  ]
+}

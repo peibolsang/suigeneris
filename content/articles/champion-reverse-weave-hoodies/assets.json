@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "images": [
+    {
+      "originalName": "cover.webp",
+      "sha256": "0f5a273954ae30b166c4e426a8c942cb0f0ce842b3f2eabcca0e8d8b394b01be",
+      "pathname": "suigeneris/articles/champion-reverse-weave-hoodies/0f5a273954ae30b166c4e426a8c942cb0f0ce842b3f2eabcca0e8d8b394b01be.webp",
+      "contentType": "image/webp",
+      "bytes": 70366,
+      "width": 672,
+      "height": 433,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/champion-reverse-weave-hoodies/0f5a273954ae30b166c4e426a8c942cb0f0ce842b3f2eabcca0e8d8b394b01be.webp"
+    },
+    {
+      "originalName": "history.jpeg",
+      "sha256": "6902f80c742b9682765da9c2830e903b7bb5670109ca5adca8479995d3ffc62f",
+      "pathname": "suigeneris/articles/champion-reverse-weave-hoodies/6902f80c742b9682765da9c2830e903b7bb5670109ca5adca8479995d3ffc62f.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 28461,
+      "width": 400,
+      "height": 500,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/champion-reverse-weave-hoodies/6902f80c742b9682765da9c2830e903b7bb5670109ca5adca8479995d3ffc62f.jpg"
+    },
+    {
+      "originalName": "1919.jpg",
+      "sha256": "1fd2cac546f6ddbd1b22db1785a82cd59c79f17c9c176049725a9d8c13c96b96",
+      "pathname": "suigeneris/articles/champion-reverse-weave-hoodies/1fd2cac546f6ddbd1b22db1785a82cd59c79f17c9c176049725a9d8c13c96b96.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 85383,
+      "width": 750,
+      "height": 430,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/champion-reverse-weave-hoodies/1fd2cac546f6ddbd1b22db1785a82cd59c79f17c9c176049725a9d8c13c96b96.jpg"
+    },
+    {
+      "originalName": "closeup.webp",
+      "sha256": "97424f8b55a84bae42be1aff901b40478c0fc7197ffeb93697a23adce3a0c6e9",
+      "pathname": "suigeneris/articles/champion-reverse-weave-hoodies/97424f8b55a84bae42be1aff901b40478c0fc7197ffeb93697a23adce3a0c6e9.webp",
+      "contentType": "image/webp",
+      "bytes": 155510,
+      "width": 1045,
+      "height": 699,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/champion-reverse-weave-hoodies/97424f8b55a84bae42be1aff901b40478c0fc7197ffeb93697a23adce3a0c6e9.webp"
+    }
+  ]
+}

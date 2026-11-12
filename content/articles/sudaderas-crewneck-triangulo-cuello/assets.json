@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "images": [
+    {
+      "originalName": "cover.jpeg",
+      "sha256": "eb3006163166f53531ab6024366010c6fdb81b46eb14887e300003d3ce032545",
+      "pathname": "suigeneris/articles/sudaderas-crewneck-triangulo-cuello/eb3006163166f53531ab6024366010c6fdb81b46eb14887e300003d3ce032545.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 79432,
+      "width": 760,
+      "height": 946,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/sudaderas-crewneck-triangulo-cuello/eb3006163166f53531ab6024366010c6fdb81b46eb14887e300003d3ce032545.jpg"
+    },
+    {
+      "originalName": "buzz.jpg",
+      "sha256": "d0935dc76b9b80c79853cf65dd0faa7c5707a9bbebc57348d96f1276acd06e46",
+      "pathname": "suigeneris/articles/sudaderas-crewneck-triangulo-cuello/d0935dc76b9b80c79853cf65dd0faa7c5707a9bbebc57348d96f1276acd06e46.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 634687,
+      "width": 1025,
+      "height": 680,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/sudaderas-crewneck-triangulo-cuello/d0935dc76b9b80c79853cf65dd0faa7c5707a9bbebc57348d96f1276acd06e46.jpg"
+    },
+    {
+      "originalName": "poszetka.webp",
+      "sha256": "6e000d8c66de87cfab2afd7a22833c3af245be6712cf3fd79062df28fb26b696",
+      "pathname": "suigeneris/articles/sudaderas-crewneck-triangulo-cuello/6e000d8c66de87cfab2afd7a22833c3af245be6712cf3fd79062df28fb26b696.webp",
+      "contentType": "image/webp",
+      "bytes": 193742,
+      "width": 667,
+      "height": 1000,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/sudaderas-crewneck-triangulo-cuello/6e000d8c66de87cfab2afd7a22833c3af245be6712cf3fd79062df28fb26b696.webp"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "images": [
+    {
+      "originalName": "cover.jpg",
+      "sha256": "e9b6fb8f970d65072992a495bd90c74c3f139f1c3632e1153f415396154ae633",
+      "pathname": "suigeneris/articles/sashiko-reparacion-textil-y-menswear/e9b6fb8f970d65072992a495bd90c74c3f139f1c3632e1153f415396154ae633.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 227944,
+      "width": 1045,
+      "height": 699,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/sashiko-reparacion-textil-y-menswear/e9b6fb8f970d65072992a495bd90c74c3f139f1c3632e1153f415396154ae633.jpg"
+    },
+    {
+      "originalName": "sashiko.jpg",
+      "sha256": "3fcf31991ceccc51da928c5ea47c74d2d4bbc65106ebeb13d775bd42df9d83ee",
+      "pathname": "suigeneris/articles/sashiko-reparacion-textil-y-menswear/3fcf31991ceccc51da928c5ea47c74d2d4bbc65106ebeb13d775bd42df9d83ee.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 237145,
+      "width": 693,
+      "height": 953,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/sashiko-reparacion-textil-y-menswear/3fcf31991ceccc51da928c5ea47c74d2d4bbc65106ebeb13d775bd42df9d83ee.jpg"
+    },
+    {
+      "originalName": "shirt.jpg",
+      "sha256": "1af1df82b658866e67886d083804c9a8eb2cccc42aa0a64276e7f16b3fcddd17",
+      "pathname": "suigeneris/articles/sashiko-reparacion-textil-y-menswear/1af1df82b658866e67886d083804c9a8eb2cccc42aa0a64276e7f16b3fcddd17.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 663458,
+      "width": 1920,
+      "height": 1280,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/sashiko-reparacion-textil-y-menswear/1af1df82b658866e67886d083804c9a8eb2cccc42aa0a64276e7f16b3fcddd17.jpg"
+    },
+    {
+      "originalName": "gals.webp",
+      "sha256": "48a3c85bc27fd616003dce7ad57aafb36a91fce981c8c61347cc17252c583601",
+      "pathname": "suigeneris/articles/sashiko-reparacion-textil-y-menswear/48a3c85bc27fd616003dce7ad57aafb36a91fce981c8c61347cc17252c583601.webp",
+      "contentType": "image/webp",
+      "bytes": 380036,
+      "width": 2048,
+      "height": 1368,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/sashiko-reparacion-textil-y-menswear/48a3c85bc27fd616003dce7ad57aafb36a91fce981c8c61347cc17252c583601.webp"
+    },
+    {
+      "originalName": "ori.webp",
+      "sha256": "426f45affb2c710e12c8ccee602a0dfa04493bdf941a5df3e15e05255c171a5c",
+      "pathname": "suigeneris/articles/sashiko-reparacion-textil-y-menswear/426f45affb2c710e12c8ccee602a0dfa04493bdf941a5df3e15e05255c171a5c.webp",
+      "contentType": "image/webp",
+      "bytes": 128610,
+      "width": 1045,
+      "height": 699,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/sashiko-reparacion-textil-y-menswear/426f45affb2c710e12c8ccee602a0dfa04493bdf941a5df3e15e05255c171a5c.webp"
+    }
+  ]
+}

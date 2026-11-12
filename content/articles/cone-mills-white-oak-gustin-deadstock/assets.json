@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "images": [
+    {
+      "originalName": "cover.webp",
+      "sha256": "92d13d0de07cd1c4399f82aa5fa9517d00f243652ce91461b6e5542f07acb4e8",
+      "pathname": "suigeneris/articles/cone-mills-white-oak-gustin-deadstock/92d13d0de07cd1c4399f82aa5fa9517d00f243652ce91461b6e5542f07acb4e8.webp",
+      "contentType": "image/webp",
+      "bytes": 106376,
+      "width": 770,
+      "height": 515,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/cone-mills-white-oak-gustin-deadstock/92d13d0de07cd1c4399f82aa5fa9517d00f243652ce91461b6e5542f07acb4e8.webp"
+    },
+    {
+      "originalName": "building.jpg",
+      "sha256": "a3a3d5cf340980baafd851f10682bdad90fe587aa419f257790720af6655b027",
+      "pathname": "suigeneris/articles/cone-mills-white-oak-gustin-deadstock/a3a3d5cf340980baafd851f10682bdad90fe587aa419f257790720af6655b027.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 238089,
+      "width": 1045,
+      "height": 699,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/cone-mills-white-oak-gustin-deadstock/a3a3d5cf340980baafd851f10682bdad90fe587aa419f257790720af6655b027.jpg"
+    },
+    {
+      "originalName": "machines.webp",
+      "sha256": "cb2bd5237fbbd056083a22579dd15190730c8647902487cf0e91d3672845d173",
+      "pathname": "suigeneris/articles/cone-mills-white-oak-gustin-deadstock/cb2bd5237fbbd056083a22579dd15190730c8647902487cf0e91d3672845d173.webp",
+      "contentType": "image/webp",
+      "bytes": 116408,
+      "width": 1024,
+      "height": 683,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/cone-mills-white-oak-gustin-deadstock/cb2bd5237fbbd056083a22579dd15190730c8647902487cf0e91d3672845d173.webp"
+    },
+    {
+      "originalName": "plant.jpg",
+      "sha256": "d2cf8d1eed26ee53291e39289aaf403270e40f6f787e79734e2bc089b8ef5bf5",
+      "pathname": "suigeneris/articles/cone-mills-white-oak-gustin-deadstock/d2cf8d1eed26ee53291e39289aaf403270e40f6f787e79734e2bc089b8ef5bf5.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 89063,
+      "width": 589,
+      "height": 376,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/cone-mills-white-oak-gustin-deadstock/d2cf8d1eed26ee53291e39289aaf403270e40f6f787e79734e2bc089b8ef5bf5.jpg"
+    }
+  ]
+}

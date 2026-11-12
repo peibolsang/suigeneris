@@ -39,3 +39,23 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+/kit/
+
+# Article workspaces contain text and remote image URLs only.
+/content/articles/**/*.avif
+/content/articles/**/*.bmp
+/content/articles/**/*.gif
+/content/articles/**/*.heic
+/content/articles/**/*.heif
+/content/articles/**/*.ico
+/content/articles/**/*.jpg
+/content/articles/**/*.jpeg
+/content/articles/**/*.png
+/content/articles/**/*.svg
+/content/articles/**/*.tif
+/content/articles/**/*.tiff
+/content/articles/**/*.webp
+/content/articles/**/assets.json.*.tmp
+
+# Local staging for article images; never commit originals.
+/temp/

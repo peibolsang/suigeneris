@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "images": [
+    {
+      "originalName": "be780db6-4c1e-4055-926c-d168865ea5bd.png",
+      "sha256": "e8d791449c2c52df20f133e276bf4fd7ad4901c79cec52a231116882591d7ad9",
+      "pathname": "suigeneris/articles/n1-deck-jacket-y-version-rll/e8d791449c2c52df20f133e276bf4fd7ad4901c79cec52a231116882591d7ad9.png",
+      "contentType": "image/png",
+      "bytes": 2203079,
+      "width": 1774,
+      "height": 887,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/n1-deck-jacket-y-version-rll/e8d791449c2c52df20f133e276bf4fd7ad4901c79cec52a231116882591d7ad9.png"
+    },
+    {
+      "originalName": "history.webp",
+      "sha256": "960465492ffb30be2cc74c7c1148a013632d731ba8ed0fdb6b1be5056bc340ed",
+      "pathname": "suigeneris/articles/n1-deck-jacket-y-version-rll/960465492ffb30be2cc74c7c1148a013632d731ba8ed0fdb6b1be5056bc340ed.webp",
+      "contentType": "image/webp",
+      "bytes": 78868,
+      "width": 1045,
+      "height": 699,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/n1-deck-jacket-y-version-rll/960465492ffb30be2cc74c7c1148a013632d731ba8ed0fdb6b1be5056bc340ed.webp"
+    },
+    {
+      "originalName": "alpaca.jpg",
+      "sha256": "1ead700c8558537eb752a3aea66334c5cc13ad250ccef1250c67f5c1fc29f9a9",
+      "pathname": "suigeneris/articles/n1-deck-jacket-y-version-rll/1ead700c8558537eb752a3aea66334c5cc13ad250ccef1250c67f5c1fc29f9a9.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 153153,
+      "width": 680,
+      "height": 1025,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/n1-deck-jacket-y-version-rll/1ead700c8558537eb752a3aea66334c5cc13ad250ccef1250c67f5c1fc29f9a9.jpg"
+    },
+    {
+      "originalName": "paul.jpg",
+      "sha256": "eeb5b7c59f8fa31be65f9dce7f64a8b8603678bf9d6c4cf73fb30327ff3f8f61",
+      "pathname": "suigeneris/articles/n1-deck-jacket-y-version-rll/eeb5b7c59f8fa31be65f9dce7f64a8b8603678bf9d6c4cf73fb30327ff3f8f61.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 132799,
+      "width": 900,
+      "height": 502,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/n1-deck-jacket-y-version-rll/eeb5b7c59f8fa31be65f9dce7f64a8b8603678bf9d6c4cf73fb30327ff3f8f61.jpg"
+    },
+    {
+      "originalName": "another.webp",
+      "sha256": "bd9c85acca85575e5d053394a0455b2bf63393294e089220a6ea4b0b9e15ecf5",
+      "pathname": "suigeneris/articles/n1-deck-jacket-y-version-rll/bd9c85acca85575e5d053394a0455b2bf63393294e089220a6ea4b0b9e15ecf5.webp",
+      "contentType": "image/webp",
+      "bytes": 97952,
+      "width": 700,
+      "height": 966,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/n1-deck-jacket-y-version-rll/bd9c85acca85575e5d053394a0455b2bf63393294e089220a6ea4b0b9e15ecf5.webp"
+    }
+  ]
+}

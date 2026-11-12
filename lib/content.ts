@@ -1,7 +1,6 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import { cache } from "react";
-import matter from "gray-matter";
 import { compileMDX } from "next-mdx-remote/rsc";
 import remarkGfm from "remark-gfm";
 import { mdxComponents } from "@/components/mdx/mdx-components";
@@ -155,9 +154,7 @@ const articlesByStoryType = Object.fromEntries(
 ) as Record<StoryType, ArticleCatalogEntry[]>;
 
 async function readArticleBodySource(sourcePath: string) {
-  const source = await fs.readFile(path.join(process.cwd(), sourcePath), "utf8");
-
-  return matter(source).content;
+  return fs.readFile(path.join(process.cwd(), sourcePath), "utf8");
 }
 
 export const getAllArticles = cache(async (): Promise<ArticleCatalogEntry[]> => articleCatalog);

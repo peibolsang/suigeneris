@@ -1,0 +1,26 @@
+{
+  "slug": "dirty-dozen-relojes-militares-y-menswear",
+  "cover": {
+    "file": "cover.webp",
+    "alt": "Ilustración publicitaria de un reloj con correa textil, una muñeca y aviones.",
+    "referenceKey": "cover",
+    "source": "praesidus.com",
+    "sha256": "d4411877fbcf3f1932a7e657ece89aafbd913024f364d3e4ceff90b0691607e3"
+  },
+  "images": [
+    {
+      "file": "dirty.webp",
+      "section": "Los doce nombres y una cronología menos cómoda",
+      "alt": "Doce relojes de esfera negra y pequeño segundero alineados en una cuadrícula.",
+      "paragraph": 1,
+      "referenceKey": "dirty",
+      "source": "Grana Watch co.",
+      "sha256": "187dda600a638418744776a3d28e862b7b8ecb8566379234546db7d87ee554ae",
+      "reason": "Permite observar doce relojes de esfera negra y pequeño segundero alineados en una cuadrícula junto al pasaje «Los doce nombres y una cronología menos cómoda»."
+    }
+  ],
+  "excluded": [],
+  "version": 1,
+  "referencesSha256": "cc5334eaf8b9d1ec9435134d7a9938817e7f3d46e3ce89baecafba533937cf6c",
+  "unusedReferences": []
+}

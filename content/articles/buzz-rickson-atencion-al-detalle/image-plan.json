@@ -1,0 +1,54 @@
+{
+  "slug": "buzz-rickson-atencion-al-detalle",
+  "cover": {
+    "file": "cover.webp",
+    "alt": "Fotografía en blanco y negro de tres personas junto a un vehículo, dos de ellas con cazadoras de vuelo.",
+    "referenceKey": "cover",
+    "source": "IMDB",
+    "sha256": "56e481d91c5bd911c1b19b5461bb551845568e2f608e803ec9e9b6bd976b39a1"
+  },
+  "images": [
+    {
+      "file": "jacket.webp",
+      "section": "El punto se ve cuando la chaqueta se mueve",
+      "alt": "Cazadora de vuelo verde con abertura frontal que deja ver su construcción interior.",
+      "paragraph": 1,
+      "referenceKey": "jacket",
+      "source": "Heddels.com",
+      "sha256": "66d78fc63f40e9a368e17d806f77e31a0a4b1ec385c1045cede6473f3ceb11a8",
+      "reason": "Permite observar cazadora de vuelo verde con abertura frontal que deja ver su construcción interior junto al pasaje «El punto se ve cuando la chaqueta se mueve»."
+    },
+    {
+      "file": "william.jpg",
+      "section": "La MA-1 negra empezó como ficción",
+      "alt": "Retrato en blanco y negro de un hombre con gafas.",
+      "paragraph": 1,
+      "referenceKey": "william",
+      "source": "Wikipedia",
+      "sha256": "7c8394ee47ddc733147d9acf661c95e9f2be2dbea46a6dc3434f00d1d6325f86",
+      "reason": "Permite observar retrato en blanco y negro de un hombre con gafas junto al pasaje «La MA-1 negra empezó como ficción»."
+    },
+    {
+      "file": "jeans.jpg",
+      "section": "Cuánto archivo necesita una prenda cotidiana",
+      "alt": "Vaqueros oscuros de pierna recta con el bajo vuelto.",
+      "paragraph": 1,
+      "referenceKey": "jeans",
+      "source": "Self Edge (selfedge.com)",
+      "sha256": "504ec6087efa190fa482b8e9e350d1ba231c90e338893d2f0882ab41406fbd2c",
+      "reason": "Permite observar vaqueros oscuros de pierna recta con el bajo vuelto junto al pasaje «Cuánto archivo necesita una prenda cotidiana»."
+    }
+  ],
+  "excluded": [
+    {
+      "file": "buzz.webp",
+      "reason": "El logotipo repite la identidad de marca ya presente en el texto y aporta menos que las fotografías de prendas; se conserva subido y acreditado en el plan.",
+      "referenceKey": "buzz",
+      "source": "public domain",
+      "sha256": "ccac742bd97b56c27d8ac78ef0dbbf9458c889998b06524526843a15776162a4"
+    }
+  ],
+  "version": 1,
+  "referencesSha256": "6a72fb319d57338b5a16fc5fd8ef9ae032ed4bb74cd1bb17aea296385520c1b8",
+  "unusedReferences": []
+}

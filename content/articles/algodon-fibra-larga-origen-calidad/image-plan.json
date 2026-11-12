@@ -1,0 +1,56 @@
+{
+  "slug": "algodon-fibra-larga-origen-calidad",
+  "cover": {
+    "file": "cover.png",
+    "alt": "Ilustración generada con IA de un campo de algodón al atardecer.",
+    "referenceKey": "cover",
+    "source": "AI generated",
+    "sha256": "68e1beeec3d3b7589f55610b9b362a49255bb38ac3f51f46019359afb5b6a673"
+  },
+  "images": [
+    {
+      "file": "cotton.jpg",
+      "section": "La primera jerarquía está en la longitud de la fibra",
+      "alt": "Cápsula abierta de algodón blanco vista en primer plano.",
+      "paragraph": 1,
+      "referenceKey": "cotton",
+      "source": "Public domain / Rawpixel",
+      "sha256": "aacf6b72e03f3d6cb21f3d8534f9e4a9059f50368e8789dad3bcb4e3983979c7",
+      "reason": "Permite observar cápsula abierta de algodón blanco vista en primer plano junto al pasaje «La primera jerarquía está en la longitud de la fibra»."
+    },
+    {
+      "file": "pima.webp",
+      "section": "Pima no es un sinónimo elegante de algodón bueno",
+      "alt": "Cápsulas abiertas de algodón blanco sobre plantas secas.",
+      "paragraph": 1,
+      "referenceKey": "pima",
+      "source": "Authenticity50",
+      "sha256": "605a21e3e428a8d54b97af0676fa653f00c1ad9779076b4711aa453443c00dec",
+      "reason": "Permite observar cápsulas abiertas de algodón blanco sobre plantas secas junto al pasaje «Pima no es un sinónimo elegante de algodón bueno»."
+    },
+    {
+      "file": "foxfibre.jpg",
+      "section": "Foxfibre® y el color que nace en la planta",
+      "alt": "Campo de algodón con fibra de tonos marrones.",
+      "paragraph": 4,
+      "referenceKey": "foxfibre",
+      "source": "Okayamadenim.com",
+      "sha256": "68f887ae560b6eb05046444cb0bc873f9ad5408634476ceb7c33c6a568db053a",
+      "reason": "Permite observar campo de algodón con fibra de tonos marrones junto al pasaje «Foxfibre® y el color que nace en la planta»."
+    },
+    {
+      "file": "processing.png",
+      "section": "__intro__",
+      "alt": "Ilustración generada con IA de maquinaria y fibra de algodón en una instalación industrial.",
+      "paragraph": 2,
+      "referenceKey": "processing",
+      "source": "AI generated",
+      "sha256": "da7ec86d7005ac99ea5b03063a52736a026e9e413935af7bbcf9ac43babd5b66",
+      "reason": "Permite observar ilustración generada con IA de maquinaria y fibra de algodón en una instalación industrial junto al pasaje «Introducción»."
+    }
+  ],
+  "excluded": [],
+  "version": 1,
+  "referencesSha256": "27bbfe00e5e008ce27d087bb2949c0a95741cb10a3f05af22198ebd5194aa5e7",
+  "unusedReferences": []
+}

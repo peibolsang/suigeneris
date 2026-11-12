@@ -1,0 +1,46 @@
+{
+  "slug": "wrangler-13mwz-icono-vaquero",
+  "cover": {
+    "file": "cover.jpg",
+    "alt": "Fotografía en blanco y negro de cuatro hombres con vaqueros y herramientas.",
+    "referenceKey": "cover",
+    "source": "Harry's Boots",
+    "sha256": "ec30503ead70f80ced1fd4d4cc7da2103db055af3e78b3ebc2c1fa7c929a057b"
+  },
+  "images": [
+    {
+      "file": "m13mwz.jpg",
+      "section": "Un pantalón dibujado desde la silla de montar",
+      "alt": "Vistas delantera y trasera de unos vaqueros azules de pierna recta.",
+      "paragraph": 2,
+      "referenceKey": "m13mwz",
+      "source": "Heddels.com",
+      "sha256": "565a4c27c019f959feb6a71cfd01ce6ecad66b76e0fe3af81d20441b0818d215",
+      "reason": "Permite observar vistas delantera y trasera de unos vaqueros azules de pierna recta junto al pasaje «Un pantalón dibujado desde la silla de montar»."
+    },
+    {
+      "file": "wrangler.jpeg",
+      "section": "Quiénes lo llevaron de verdad",
+      "alt": "Anuncio ilustrado de Wrangler y Blue Bell con jinetes de rodeo.",
+      "paragraph": 2,
+      "referenceKey": "wrangler",
+      "source": "Cowboys and Indians Magazine",
+      "sha256": "41dd7c3408966f0aeb0e218a62e0f5efacc280f67fd088f52b3acab97a442f2d",
+      "reason": "Permite observar anuncio ilustrado de Wrangler y Blue Bell con jinetes de rodeo junto al pasaje «Quiénes lo llevaron de verdad»."
+    },
+    {
+      "file": "label.jpg",
+      "section": "Por qué sigue siendo un icono",
+      "alt": "Etiqueta amarilla Cowboy Cut y Pro Rodeo sobre unos vaqueros Wrangler.",
+      "paragraph": 1,
+      "referenceKey": "label",
+      "source": "Heddels.com",
+      "sha256": "147ab9051343957cc0b42e86c858df8da3802f0f9c08bb37dfbeecf3b6f23e8a",
+      "reason": "Permite observar etiqueta amarilla Cowboy Cut y Pro Rodeo sobre unos vaqueros Wrangler junto al pasaje «Por qué sigue siendo un icono»."
+    }
+  ],
+  "excluded": [],
+  "version": 1,
+  "referencesSha256": "406e61ff79b98c62ae1c97aa1ce7217e1486ed7c54b68d4503de49954c1afcfc",
+  "unusedReferences": []
+}

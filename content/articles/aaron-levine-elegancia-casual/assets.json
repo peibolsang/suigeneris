@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "images": [
+    {
+      "originalName": "4d05376d4f963258974c66ac02f72ee1.jpg",
+      "sha256": "0b6245c3c38057ed977cafc9a1ed30809ada93905485bee362d250ecdc5a1c67",
+      "pathname": "suigeneris/articles/aaron-levine-elegancia-casual/0b6245c3c38057ed977cafc9a1ed30809ada93905485bee362d250ecdc5a1c67.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 114475,
+      "width": 884,
+      "height": 1152,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/aaron-levine-elegancia-casual/0b6245c3c38057ed977cafc9a1ed30809ada93905485bee362d250ecdc5a1c67.jpg"
+    },
+    {
+      "originalName": "e34e952ade4e6db58d96b42aad06de3b.jpg",
+      "sha256": "5b12be429f58dabf617ba5cfc2fa0b700bfa76e859fc131cd9e442e4bfb7794e",
+      "pathname": "suigeneris/articles/aaron-levine-elegancia-casual/5b12be429f58dabf617ba5cfc2fa0b700bfa76e859fc131cd9e442e4bfb7794e.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 201390,
+      "width": 1080,
+      "height": 1283,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/aaron-levine-elegancia-casual/5b12be429f58dabf617ba5cfc2fa0b700bfa76e859fc131cd9e442e4bfb7794e.jpg"
+    },
+    {
+      "originalName": "p3.avif",
+      "sha256": "e09896983033f969cba7e2a5420c7111003309e18d01fec3c72581d877e98a36",
+      "pathname": "suigeneris/articles/aaron-levine-elegancia-casual/e09896983033f969cba7e2a5420c7111003309e18d01fec3c72581d877e98a36.avif",
+      "contentType": "image/avif",
+      "bytes": 134646,
+      "width": 980,
+      "height": 1469,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/aaron-levine-elegancia-casual/e09896983033f969cba7e2a5420c7111003309e18d01fec3c72581d877e98a36.avif"
+    },
+    {
+      "originalName": "cover.webp",
+      "sha256": "23de7876a17a7ed7dc647d2ab94082d51bbade579b046d64bc3275efcd2f20c3",
+      "pathname": "suigeneris/articles/aaron-levine-elegancia-casual/23de7876a17a7ed7dc647d2ab94082d51bbade579b046d64bc3275efcd2f20c3.webp",
+      "contentType": "image/webp",
+      "bytes": 614902,
+      "width": 2160,
+      "height": 2700,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/aaron-levine-elegancia-casual/23de7876a17a7ed7dc647d2ab94082d51bbade579b046d64bc3275efcd2f20c3.webp"
+    },
+    {
+      "originalName": "p1.jpg",
+      "sha256": "5b043f2b2af05d7db74ed5d48c77d9b8c6bf0832479bcb1ce91558935d1cf2b2",
+      "pathname": "suigeneris/articles/aaron-levine-elegancia-casual/5b043f2b2af05d7db74ed5d48c77d9b8c6bf0832479bcb1ce91558935d1cf2b2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 164372,
+      "width": 1000,
+      "height": 1250,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/aaron-levine-elegancia-casual/5b043f2b2af05d7db74ed5d48c77d9b8c6bf0832479bcb1ce91558935d1cf2b2.jpg"
+    },
+    {
+      "originalName": "p4.jpg",
+      "sha256": "d19b1bffaf819a2de742b2d9173dc05c75ca40ac8259b07ab794a144f3ca47f4",
+      "pathname": "suigeneris/articles/aaron-levine-elegancia-casual/d19b1bffaf819a2de742b2d9173dc05c75ca40ac8259b07ab794a144f3ca47f4.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 186306,
+      "width": 677,
+      "height": 1030,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/aaron-levine-elegancia-casual/d19b1bffaf819a2de742b2d9173dc05c75ca40ac8259b07ab794a144f3ca47f4.jpg"
+    }
+  ]
+}

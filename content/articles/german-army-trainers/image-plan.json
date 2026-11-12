@@ -1,0 +1,38 @@
+{
+  "slug": "german-army-trainers",
+  "cover": {
+    "file": "cover.jpg",
+    "alt": "Zapatillas blancas y grises con suela de goma color miel.",
+    "referenceKey": "cover",
+    "source": "The Wall Street Journal",
+    "sha256": "0fcc4d90f9ff9e72a0372ea7ba4a796793bc3b4bd56b72ebfe0c975f779a2e0f"
+  },
+  "images": [
+    {
+      "file": "germanarmy.webp",
+      "section": "El origen exige separar diseño y suministro",
+      "alt": "Grupo de soldados con uniformes verdes en el exterior.",
+      "paragraph": 3,
+      "referenceKey": "germanarmy",
+      "source": "The Modest Man",
+      "sha256": "021452cb2424031b6d02547c3859f73b486d1f3406405bbfdf80028c5d854ccb",
+      "reason": "Permite observar grupo de soldados con uniformes verdes en el exterior junto al pasaje «El origen exige separar diseño y suministro»."
+    },
+    {
+      "file": "gat.webp",
+      "section": "Los materiales cambian la escala aparente",
+      "alt": "Par de zapatillas de perfil bajo con refuerzos grises y suelas color miel.",
+      "paragraph": 1,
+      "referenceKey": "gat",
+      "source": "Heddels.com",
+      "sha256": "308d34efc27b9786f5dce81aa20735aa823f69a81913c9514dab0cfb31e7918a",
+      "reason": "Permite observar par de zapatillas de perfil bajo con refuerzos grises y suelas color miel junto al pasaje «Los materiales cambian la escala aparente»."
+    }
+  ],
+  "excluded": [],
+  "version": 1,
+  "referencesSha256": "0d0badaef296157199b24ecd4973620b224b4ec6df7a74ad0b1a3971797291b7",
+  "unusedReferences": [
+    "adidas"
+  ]
+}

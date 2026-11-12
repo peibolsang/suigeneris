@@ -1,0 +1,10 @@
+# Imágenes del artículo
+
+Créditos transcritos de references.txt; no constituyen una verificación de licencia. La portada tiene su crédito al final del artículo.
+
+- **cover.webp** — Portada. Portada indicada por el usuario. Crédito: Wei's Western Wear. SHA-256: 26714a705a11b837b905bd303a81dc97216ca49ad97b7ac2feaf22724aa80fa3.
+- **filson.webp** — Rip Wheeler y la autoridad de ir siempre medio enfadado, párrafo 2. Permite observar personaje con sombrero marrón, gafas oscuras y chaqueta negra junto al pasaje «Rip Wheeler y la autoridad de ir siempre medio enfadado». Crédito: Filson Europe. SHA-256: 5825246bd180bbddd4daffe57a1987d0cf6d05a565ae81d82ebf384fa7224bf7.
+- **wax.jpg** — Kayce Dutton y la mejor chaqueta de transición de toda la serie, párrafo 2. Permite observar personaje con sombrero oscuro y cazadora corta marrón junto al pasaje «Kayce Dutton y la mejor chaqueta de transición de toda la serie». Crédito: Public domain. SHA-256: d52a8b88a65e3f893b9eba373cda927f6f6bcf872f418e7bc6b925cd9eb2e34e.
+- **john.webp** — John Dutton no viste como un ranchero más, párrafo 3. Permite observar personaje con sombrero negro, chaqueta marrón y vaqueros caminando junto a una cerca junto al pasaje «John Dutton no viste como un ranchero más». Crédito: Vogue. SHA-256: e0670da225815b3c85ab1350f1ca5f0561aad90ebe5c0b0321e6e447402908fb.
+- **yellowdenim.webp** — Los iconos que se escapan si solo miras a Rip y Kayce, párrafo 4. Permite observar personaje con sombrero claro, pañuelo estampado y chaqueta amarilla junto al pasaje «Los iconos que se escapan si solo miras a Rip y Kayce». Crédito: Public domain. SHA-256: 1cdad3198784b9cc8b309e1e7795869437a549919c299f3eb7ff044aecca8652.
+- **jackets.jpg** — La etiqueta en pantalla y la ropa de la tienda, párrafo 1. Permite observar cuatro personajes con distintos sombreros y chaquetas de tonos oscuros y marrones junto al pasaje «La etiqueta en pantalla y la ropa de la tienda». Crédito: Iconic Altenatives. SHA-256: 2b72a3c2cc9d3d58ab4afa09be8d52b32b5ab698d63cd192ab5b7303d198f910.

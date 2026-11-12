@@ -1,0 +1,66 @@
+{
+  "slug": "yellowstone-serie-menswear",
+  "cover": {
+    "file": "cover.webp",
+    "alt": "Grupo de personajes con sombreros, vaqueros y chaquetas en la entrada de una casa de rancho.",
+    "referenceKey": "cover",
+    "source": "Wei's Western Wear",
+    "sha256": "26714a705a11b837b905bd303a81dc97216ca49ad97b7ac2feaf22724aa80fa3"
+  },
+  "images": [
+    {
+      "file": "filson.webp",
+      "section": "Rip Wheeler y la autoridad de ir siempre medio enfadado",
+      "alt": "Personaje con sombrero marrón, gafas oscuras y chaqueta negra.",
+      "paragraph": 2,
+      "referenceKey": "filson",
+      "source": "Filson Europe",
+      "sha256": "5825246bd180bbddd4daffe57a1987d0cf6d05a565ae81d82ebf384fa7224bf7",
+      "reason": "Permite observar personaje con sombrero marrón, gafas oscuras y chaqueta negra junto al pasaje «Rip Wheeler y la autoridad de ir siempre medio enfadado»."
+    },
+    {
+      "file": "wax.jpg",
+      "section": "Kayce Dutton y la mejor chaqueta de transición de toda la serie",
+      "alt": "Personaje con sombrero oscuro y cazadora corta marrón.",
+      "paragraph": 2,
+      "referenceKey": "wax",
+      "source": "Public domain",
+      "sha256": "d52a8b88a65e3f893b9eba373cda927f6f6bcf872f418e7bc6b925cd9eb2e34e",
+      "reason": "Permite observar personaje con sombrero oscuro y cazadora corta marrón junto al pasaje «Kayce Dutton y la mejor chaqueta de transición de toda la serie»."
+    },
+    {
+      "file": "john.webp",
+      "section": "John Dutton no viste como un ranchero más",
+      "alt": "Personaje con sombrero negro, chaqueta marrón y vaqueros caminando junto a una cerca.",
+      "paragraph": 3,
+      "referenceKey": "john",
+      "source": "Vogue",
+      "sha256": "e0670da225815b3c85ab1350f1ca5f0561aad90ebe5c0b0321e6e447402908fb",
+      "reason": "Permite observar personaje con sombrero negro, chaqueta marrón y vaqueros caminando junto a una cerca junto al pasaje «John Dutton no viste como un ranchero más»."
+    },
+    {
+      "file": "yellowdenim.webp",
+      "section": "Los iconos que se escapan si solo miras a Rip y Kayce",
+      "alt": "Personaje con sombrero claro, pañuelo estampado y chaqueta amarilla.",
+      "paragraph": 4,
+      "referenceKey": "yellowdenim",
+      "source": "Public domain",
+      "sha256": "1cdad3198784b9cc8b309e1e7795869437a549919c299f3eb7ff044aecca8652",
+      "reason": "Permite observar personaje con sombrero claro, pañuelo estampado y chaqueta amarilla junto al pasaje «Los iconos que se escapan si solo miras a Rip y Kayce»."
+    },
+    {
+      "file": "jackets.jpg",
+      "section": "La etiqueta en pantalla y la ropa de la tienda",
+      "alt": "Cuatro personajes con distintos sombreros y chaquetas de tonos oscuros y marrones.",
+      "paragraph": 1,
+      "referenceKey": "jackets",
+      "source": "Iconic Altenatives",
+      "sha256": "2b72a3c2cc9d3d58ab4afa09be8d52b32b5ab698d63cd192ab5b7303d198f910",
+      "reason": "Permite observar cuatro personajes con distintos sombreros y chaquetas de tonos oscuros y marrones junto al pasaje «La etiqueta en pantalla y la ropa de la tienda»."
+    }
+  ],
+  "excluded": [],
+  "version": 1,
+  "referencesSha256": "dec8e791dc12010e8969cf7e763ab69acc5146c2d091c207b8b3c254559a4958",
+  "unusedReferences": []
+}

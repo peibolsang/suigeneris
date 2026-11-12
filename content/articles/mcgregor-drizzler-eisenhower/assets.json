@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "images": [
+    {
+      "originalName": "cover.webp",
+      "sha256": "76cc5c344cf8f8d0f8460270f0341d1803a88a5e312e516a669f8aed23922af5",
+      "pathname": "suigeneris/articles/mcgregor-drizzler-eisenhower/76cc5c344cf8f8d0f8460270f0341d1803a88a5e312e516a669f8aed23922af5.webp",
+      "contentType": "image/webp",
+      "bytes": 147268,
+      "width": 1344,
+      "height": 1789,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/mcgregor-drizzler-eisenhower/76cc5c344cf8f8d0f8460270f0341d1803a88a5e312e516a669f8aed23922af5.webp"
+    },
+    {
+      "originalName": "crest.webp",
+      "sha256": "5b4854d4ac0439e2b043a783ed41f5a0450b99a5f53ab71e422f8f240de109f1",
+      "pathname": "suigeneris/articles/mcgregor-drizzler-eisenhower/5b4854d4ac0439e2b043a783ed41f5a0450b99a5f53ab71e422f8f240de109f1.webp",
+      "contentType": "image/webp",
+      "bytes": 200952,
+      "width": 1344,
+      "height": 902,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/mcgregor-drizzler-eisenhower/5b4854d4ac0439e2b043a783ed41f5a0450b99a5f53ab71e422f8f240de109f1.webp"
+    },
+    {
+      "originalName": "history.webp",
+      "sha256": "a7656c2eed2ebc00eb003efcd45a66590d3a6c2ccb7c203a2d2c00897740474a",
+      "pathname": "suigeneris/articles/mcgregor-drizzler-eisenhower/a7656c2eed2ebc00eb003efcd45a66590d3a6c2ccb7c203a2d2c00897740474a.webp",
+      "contentType": "image/webp",
+      "bytes": 253762,
+      "width": 1344,
+      "height": 894,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/mcgregor-drizzler-eisenhower/a7656c2eed2ebc00eb003efcd45a66590d3a6c2ccb7c203a2d2c00897740474a.webp"
+    },
+    {
+      "originalName": "jamesdean.webp",
+      "sha256": "2b639ed55ef7c04a2bdd6ce8781daac408321abf1101a83c17e197c547e7e008",
+      "pathname": "suigeneris/articles/mcgregor-drizzler-eisenhower/2b639ed55ef7c04a2bdd6ce8781daac408321abf1101a83c17e197c547e7e008.webp",
+      "contentType": "image/webp",
+      "bytes": 45012,
+      "width": 1100,
+      "height": 619,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/mcgregor-drizzler-eisenhower/2b639ed55ef7c04a2bdd6ce8781daac408321abf1101a83c17e197c547e7e008.webp"
+    }
+  ]
+}

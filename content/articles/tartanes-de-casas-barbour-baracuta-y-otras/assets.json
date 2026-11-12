@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "images": [
+    {
+      "originalName": "coer.png",
+      "sha256": "00c36133dea6657de3b3fcf657fceba9127aeae1d5f54b1c13e9a98e7b131aba",
+      "pathname": "suigeneris/articles/tartanes-de-casas-barbour-baracuta-y-otras/00c36133dea6657de3b3fcf657fceba9127aeae1d5f54b1c13e9a98e7b131aba.png",
+      "contentType": "image/png",
+      "bytes": 2987156,
+      "width": 1672,
+      "height": 941,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/tartanes-de-casas-barbour-baracuta-y-otras/00c36133dea6657de3b3fcf657fceba9127aeae1d5f54b1c13e9a98e7b131aba.png"
+    },
+    {
+      "originalName": "tartans.avif",
+      "sha256": "511c1aee30afcd32581daf21be7b24e3caef54e7d927d517196f0c19be584195",
+      "pathname": "suigeneris/articles/tartanes-de-casas-barbour-baracuta-y-otras/511c1aee30afcd32581daf21be7b24e3caef54e7d927d517196f0c19be584195.avif",
+      "contentType": "image/avif",
+      "bytes": 97508,
+      "width": 790,
+      "height": 1024,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/tartanes-de-casas-barbour-baracuta-y-otras/511c1aee30afcd32581daf21be7b24e3caef54e7d927d517196f0c19be584195.avif"
+    },
+    {
+      "originalName": "moretartans.jpg",
+      "sha256": "fe966a7b243922bb6ffd2e43f5c1bcbba56df4f96080801837ef8be73ebb4ebe",
+      "pathname": "suigeneris/articles/tartanes-de-casas-barbour-baracuta-y-otras/fe966a7b243922bb6ffd2e43f5c1bcbba56df4f96080801837ef8be73ebb4ebe.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 538182,
+      "width": 1600,
+      "height": 1200,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/tartanes-de-casas-barbour-baracuta-y-otras/fe966a7b243922bb6ffd2e43f5c1bcbba56df4f96080801837ef8be73ebb4ebe.jpg"
+    },
+    {
+      "originalName": "barbour.webp",
+      "sha256": "86b2e361d8a9bf7e4463d7ab9bf4df8673b4ab88c798ba17a120eea2ff651071",
+      "pathname": "suigeneris/articles/tartanes-de-casas-barbour-baracuta-y-otras/86b2e361d8a9bf7e4463d7ab9bf4df8673b4ab88c798ba17a120eea2ff651071.webp",
+      "contentType": "image/webp",
+      "bytes": 122398,
+      "width": 667,
+      "height": 778,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/tartanes-de-casas-barbour-baracuta-y-otras/86b2e361d8a9bf7e4463d7ab9bf4df8673b4ab88c798ba17a120eea2ff651071.webp"
+    },
+    {
+      "originalName": "baracuta.jpeg",
+      "sha256": "71ad10b19630e40884003c6dd18251091560cfdca6d2c42ec2afcfeee4492d79",
+      "pathname": "suigeneris/articles/tartanes-de-casas-barbour-baracuta-y-otras/71ad10b19630e40884003c6dd18251091560cfdca6d2c42ec2afcfeee4492d79.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 51086,
+      "width": 450,
+      "height": 600,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/tartanes-de-casas-barbour-baracuta-y-otras/71ad10b19630e40884003c6dd18251091560cfdca6d2c42ec2afcfeee4492d79.jpg"
+    }
+  ]
+}

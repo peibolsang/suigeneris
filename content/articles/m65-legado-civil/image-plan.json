@@ -1,0 +1,46 @@
+{
+  "slug": "m65-legado-civil",
+  "cover": {
+    "file": "cover.png.webp",
+    "alt": "Collage de chaquetas verdes de cuatro bolsillos y personajes que las llevan.",
+    "referenceKey": "cover",
+    "source": "Heddels.com",
+    "sha256": "db72afb706ea899f84d9e1c3d33f2c374a72d444f0a9b4b76437fe262390a070"
+  },
+  "images": [
+    {
+      "file": "parts.webp",
+      "section": "Hay distintas M-65 dentro del mismo nombre",
+      "alt": "Diagrama de una chaqueta de cuatro bolsillos con anotaciones sobre cuello, cierres y ajustes.",
+      "paragraph": 1,
+      "referenceKey": "parts",
+      "source": "Heddels.com",
+      "sha256": "1d0dfcae077690274f5057c9973a0e64859378b642abd9170d12c3157420284d",
+      "reason": "Permite observar diagrama de una chaqueta de cuatro bolsillos con anotaciones sobre cuello, cierres y ajustes junto al pasaje «Hay distintas M-65 dentro del mismo nombre»."
+    },
+    {
+      "file": "m65.webp",
+      "section": "El excedente y el cine le dieron otras lecturas",
+      "alt": "Chaqueta verde de cuatro bolsillos con pañuelo y gorro de punto.",
+      "paragraph": 3,
+      "referenceKey": "m65",
+      "source": "via Derek Guy on X",
+      "sha256": "562296b264348cac84a4024bea1ca71f8a77b18e835607368203da8f67c62f20",
+      "reason": "Permite observar chaqueta verde de cuatro bolsillos con pañuelo y gorro de punto junto al pasaje «El excedente y el cine le dieron otras lecturas»."
+    },
+    {
+      "file": "another.jpeg",
+      "section": "Probarla con la ropa que va debajo",
+      "alt": "Chaqueta verde abierta sobre camisa y corbata, con pantalón gris y sombrero.",
+      "paragraph": 4,
+      "referenceKey": "another",
+      "source": "Derek Guy on X",
+      "sha256": "2ce1ddf66200307cb09003d106bb77d693cb654e644237243ef61a2f2c958059",
+      "reason": "Permite observar chaqueta verde abierta sobre camisa y corbata, con pantalón gris y sombrero junto al pasaje «Probarla con la ropa que va debajo»."
+    }
+  ],
+  "excluded": [],
+  "version": 1,
+  "referencesSha256": "bef78b34f04ab4fee3310540cdc334e44b36ec327c2f70793620af552ed04de9",
+  "unusedReferences": []
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "mcgregor-drizzler-eisenhower",
+  "cover": {
+    "file": "cover.webp",
+    "alt": "Cazadora roja de cuello vuelto y cierre de cremallera.",
+    "referenceKey": "cover",
+    "source": "fashiontechnews.zozo.com",
+    "sha256": "76cc5c344cf8f8d0f8460270f0341d1803a88a5e312e516a669f8aed23922af5"
+  },
+  "images": [
+    {
+      "file": "crest.webp",
+      "section": "Una fecha comercial mejor documentada",
+      "alt": "Emblema de McGregor sobre un fondo de cuadros rojos y verdes.",
+      "paragraph": 1,
+      "referenceKey": "crest",
+      "source": "fastiontechnews.zozo.com",
+      "sha256": "5b4854d4ac0439e2b043a783ed41f5a0450b99a5f53ab71e422f8f240de109f1",
+      "reason": "Permite observar emblema de McGregor sobre un fondo de cuadros rojos y verdes junto al pasaje «Una fecha comercial mejor documentada»."
+    },
+    {
+      "file": "history.webp",
+      "section": "La tela explica parte de su caída",
+      "alt": "Dos anuncios ilustrados de McGregor con jugadores de golf y cazadoras.",
+      "paragraph": 1,
+      "referenceKey": "history",
+      "source": "fashiontechnews.zozo.com",
+      "sha256": "a7656c2eed2ebc00eb003efcd45a66590d3a6c2ccb7c203a2d2c00897740474a",
+      "reason": "Permite observar dos anuncios ilustrados de McGregor con jugadores de golf y cazadoras junto al pasaje «La tela explica parte de su caída»."
+    },
+    {
+      "file": "jamesdean.webp",
+      "section": "James Dean complica los nombres",
+      "alt": "Fotograma de un joven con cazadora roja y camiseta blanca.",
+      "paragraph": 1,
+      "referenceKey": "jamesdean",
+      "source": "Reddit.com",
+      "sha256": "2b639ed55ef7c04a2bdd6ce8781daac408321abf1101a83c17e197c547e7e008",
+      "reason": "Permite observar fotograma de un joven con cazadora roja y camiseta blanca junto al pasaje «James Dean complica los nombres»."
+    }
+  ],
+  "excluded": [],
+  "version": 1,
+  "referencesSha256": "50c63aae11814d4e4670ab8e1837bbcd08016cb312c768e47440256504088c89",
+  "unusedReferences": []
+}

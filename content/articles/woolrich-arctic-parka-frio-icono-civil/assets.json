@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "images": [
+    {
+      "originalName": "cover.webp",
+      "sha256": "8631414ab6f9e3ebf11db76d4295a48e80821e329533ef1d9d08e8523158db82",
+      "pathname": "suigeneris/articles/woolrich-arctic-parka-frio-icono-civil/8631414ab6f9e3ebf11db76d4295a48e80821e329533ef1d9d08e8523158db82.webp",
+      "contentType": "image/webp",
+      "bytes": 96786,
+      "width": 1248,
+      "height": 999,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/woolrich-arctic-parka-frio-icono-civil/8631414ab6f9e3ebf11db76d4295a48e80821e329533ef1d9d08e8523158db82.webp"
+    },
+    {
+      "originalName": "woolrich.avif",
+      "sha256": "ade7f20d7c00618ebeac0f2551c949cb22784a913dc12ac25a72a575f9a47f27",
+      "pathname": "suigeneris/articles/woolrich-arctic-parka-frio-icono-civil/ade7f20d7c00618ebeac0f2551c949cb22784a913dc12ac25a72a575f9a47f27.avif",
+      "contentType": "image/avif",
+      "bytes": 58813,
+      "width": 1200,
+      "height": 720,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/woolrich-arctic-parka-frio-icono-civil/ade7f20d7c00618ebeac0f2551c949cb22784a913dc12ac25a72a575f9a47f27.avif"
+    },
+    {
+      "originalName": "parka.jpg",
+      "sha256": "83a820e81a1f967127fd93edcb4e773c3d2ce5fd03bb3ce22167143685635878",
+      "pathname": "suigeneris/articles/woolrich-arctic-parka-frio-icono-civil/83a820e81a1f967127fd93edcb4e773c3d2ce5fd03bb3ce22167143685635878.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 96593,
+      "width": 1326,
+      "height": 1492,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/woolrich-arctic-parka-frio-icono-civil/83a820e81a1f967127fd93edcb4e773c3d2ce5fd03bb3ce22167143685635878.jpg"
+    }
+  ]
+}

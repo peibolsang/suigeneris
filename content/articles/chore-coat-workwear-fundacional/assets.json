@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "images": [
+    {
+      "originalName": "cover.png",
+      "sha256": "3469db7886c1d980f8ff773c7c427eac60f035ef95d93a92f9a74e1290be05b6",
+      "pathname": "suigeneris/articles/chore-coat-workwear-fundacional/3469db7886c1d980f8ff773c7c427eac60f035ef95d93a92f9a74e1290be05b6.png",
+      "contentType": "image/png",
+      "bytes": 2400168,
+      "width": 1672,
+      "height": 941,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/chore-coat-workwear-fundacional/3469db7886c1d980f8ff773c7c427eac60f035ef95d93a92f9a74e1290be05b6.png"
+    },
+    {
+      "originalName": "history.jpg.webp",
+      "sha256": "5c30614d2d892bb59e050856db133abbbfe598e51b09ae8e37cc35adff1d6423",
+      "pathname": "suigeneris/articles/chore-coat-workwear-fundacional/5c30614d2d892bb59e050856db133abbbfe598e51b09ae8e37cc35adff1d6423.webp",
+      "contentType": "image/webp",
+      "bytes": 51280,
+      "width": 1045,
+      "height": 699,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/chore-coat-workwear-fundacional/5c30614d2d892bb59e050856db133abbbfe598e51b09ae8e37cc35adff1d6423.webp"
+    },
+    {
+      "originalName": "chore.jpg",
+      "sha256": "fafb7f7a01346f342f402e5a2dad9d8f699b0fe31317f52349a3dd30078645f2",
+      "pathname": "suigeneris/articles/chore-coat-workwear-fundacional/fafb7f7a01346f342f402e5a2dad9d8f699b0fe31317f52349a3dd30078645f2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 117213,
+      "width": 1045,
+      "height": 699,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/chore-coat-workwear-fundacional/fafb7f7a01346f342f402e5a2dad9d8f699b0fe31317f52349a3dd30078645f2.jpg"
+    },
+    {
+      "originalName": "harry.jpeg",
+      "sha256": "be523f3112f0d93d263f513b0ee879d9ef3cbd53bfa8c1c06b16671428935682",
+      "pathname": "suigeneris/articles/chore-coat-workwear-fundacional/be523f3112f0d93d263f513b0ee879d9ef3cbd53bfa8c1c06b16671428935682.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 524739,
+      "width": 2000,
+      "height": 2500,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/chore-coat-workwear-fundacional/be523f3112f0d93d263f513b0ee879d9ef3cbd53bfa8c1c06b16671428935682.jpg"
+    }
+  ]
+}
