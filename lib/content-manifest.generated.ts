@@ -1249,14 +1249,15 @@ export const contentManifest = {
       "slug": "camisetas-loopwheeled-merz-whitesville",
       "popularityId": "camisetas-loopwheeled-merz-whitesville",
       "title": "Tanto lío por dos camisetas blancas",
-      "excerpt": "Un paquete, dos tiendas y dos versiones sobre cómo se tejió el algodón. Para entender el atractivo de las máquinas loopwheel merece la pena seguir el rastro de una costura que falta.",
+      "excerpt": "Un espectador de The Bear creyó reconocer la camiseta de Carmy por las puntadas del cuello. Otro escribió a la figurinista y obtuvo una respuesta distinta. Los dos tenían razón.",
       "publishedAt": "2025-12-31",
       "publishedLabel": "31 dic 2025",
-      "readTime": "7 min",
+      "readTime": "8 min",
       "category": "elevated-casual",
       "categoryLabel": "Elevated Casual",
       "storyType": "Historia",
       "tags": [
+        "The Bear",
         "Loopwheel",
         "Camisetas",
         "Merz b. Schwanen",
@@ -1277,6 +1278,11 @@ export const contentManifest = {
       ],
       "featured": false,
       "sections": [
+        {
+          "id": "las-puntadas-del-cuello",
+          "title": "Las puntadas del cuello",
+          "level": 2
+        },
         {
           "id": "busca-la-costura-del-costado",
           "title": "Busca la costura del costado",
