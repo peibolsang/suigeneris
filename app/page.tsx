@@ -13,33 +13,19 @@ import {
   type ArticleCatalogEntry,
 } from "@/lib/content";
 import {
-  getAbsoluteUrl,
+  createPageMetadata,
   siteDescription,
-  siteLocale,
   siteName,
 } from "@/lib/site-metadata";
 
 export const metadata: Metadata = {
-  title: {
-    absolute: siteName,
-  },
-  description: siteDescription,
-  alternates: {
-    canonical: getAbsoluteUrl("/"),
-  },
-  openGraph: {
-    title: siteName,
-    description:
-      "Historia, tejidos y cultura del vestir masculino: workwear, Ivy, militaria y elegancia casual.",
-    url: getAbsoluteUrl("/"),
-    siteName,
-    type: "website",
-    locale: siteLocale,
-  },
-  twitter: {
-    card: "summary",
+  ...createPageMetadata({
     title: siteName,
     description: siteDescription,
+    path: "/",
+  }),
+  title: {
+    absolute: siteName,
   },
 };
 

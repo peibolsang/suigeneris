@@ -63,6 +63,12 @@ export const contentManifest = {
       ],
       "heroImage": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/ferrocarril-ropa-de-trabajo/32c8a046085dadda2861e7121ca5071e59e93a0a704ff570ec5a30a0499aa822.jpg",
       "heroAlt": "Un joven con gorra de trabajo y peto oscuro se asoma entre las piezas de una locomotora en un taller de Chicago.",
+      "socialCrop": {
+        "left": 523,
+        "top": 178,
+        "width": 454,
+        "height": 239
+      },
       "relatedSlugs": [
         "chore-coat-workwear-fundacional",
         "chambray-y-fatiga",
@@ -421,6 +427,16 @@ export const contentManifest = {
       ],
       "heroImage": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/sashiko-reparacion-textil-y-menswear/e9b6fb8f970d65072992a495bd90c74c3f139f1c3632e1153f415396154ae633.jpg",
       "heroAlt": "Detalle de un pantalón vaquero con parches y filas de puntadas claras.",
+      "socialImage": {
+        "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/sashiko-reparacion-textil-y-menswear/3fcf31991ceccc51da928c5ea47c74d2d4bbc65106ebeb13d775bd42df9d83ee.jpg",
+        "alt": "Puntadas claras y verdes formando un motivo geométrico sobre tela azul."
+      },
+      "socialCrop": {
+        "left": 0,
+        "top": 99,
+        "width": 693,
+        "height": 364
+      },
       "relatedSlugs": [
         "chore-coat-workwear-fundacional",
         "denim-japones-y-mito-americano",
@@ -527,6 +543,10 @@ export const contentManifest = {
       ],
       "heroImage": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/algodon-fibra-larga-origen-calidad/995956ce9e9e86ede706b6ab40a33c2e059d6a9664b592171d2ecadd66ba3e54.jpg",
       "heroAlt": "Sally Fox sonríe de perfil bajo un sombrero de paja, con un campo verde y colinas al fondo.",
+      "socialImage": {
+        "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/algodon-fibra-larga-origen-calidad/aacf6b72e03f3d6cb21f3d8534f9e4a9059f50368e8789dad3bcb4e3983979c7.jpg",
+        "alt": "Cápsula abierta de algodón blanco vista en primer plano."
+      },
       "heroLayout": "portrait-left",
       "relatedSlugs": [
         "algodon-sarga-denim-canvas-duck-chambray",
@@ -591,6 +611,12 @@ export const contentManifest = {
       ],
       "heroImage": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/denim-japones-y-mito-americano/54c016c28062d3c10ab5c39d8d62221a886de4093e9e8cf75fd7aca959621bac.webp",
       "heroAlt": "Vaqueros oscuros plegados con etiquetas de distintas marcas japonesas.",
+      "socialCrop": {
+        "left": 0,
+        "top": 72,
+        "width": 1045,
+        "height": 549
+      },
       "relatedSlugs": [
         "chore-coat-workwear-fundacional",
         "ivy-ocbd-y-loafers"
@@ -729,6 +755,10 @@ export const contentManifest = {
       ],
       "heroImage": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/ivy-ocbd-y-loafers/b3e2eb4f84482f72cc0520c1c53acbc6ddd65f2f45774a30d770f8a5e670d044.jpg",
       "heroAlt": "Un estudiante con jersey oscuro de letra P, pantalones blancos y mocasines camina con varios compañeros por un campus arbolado.",
+      "socialImage": {
+        "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/ivy-ocbd-y-loafers/134a35b5c08515fdeb7184fd894c172bc6fe09960af01d31c4d16e2445d38280.jpg",
+        "alt": "Cuatro jóvenes con prendas informales y americanas caminando por un campus."
+      },
       "heroLayout": "portrait-right",
       "relatedSlugs": [
         "aaron-levine-elegancia-casual",
@@ -829,6 +859,12 @@ export const contentManifest = {
       ],
       "heroImage": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/wrangler-13mwz-icono-vaquero/ec30503ead70f80ced1fd4d4cc7da2103db055af3e78b3ebc2c1fa7c929a057b.jpg",
       "heroAlt": "Fotografía en blanco y negro de cuatro hombres con vaqueros y herramientas.",
+      "socialCrop": {
+        "left": 0,
+        "top": 115,
+        "width": 1000,
+        "height": 525
+      },
       "relatedSlugs": [
         "denim-japones-y-mito-americano",
         "carpenter-chef-painter-fatigue-pierna-recta",
@@ -948,6 +984,12 @@ export const contentManifest = {
       ],
       "heroImage": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/dirty-dozen-relojes-militares-y-menswear/d4411877fbcf3f1932a7e657ece89aafbd913024f364d3e4ceff90b0691607e3.webp",
       "heroAlt": "Ilustración publicitaria de un reloj con correa textil, una muñeca y aviones.",
+      "socialCrop": {
+        "left": 0,
+        "top": 105,
+        "width": 1500,
+        "height": 788
+      },
       "relatedSlugs": [
         "m65-legado-civil",
         "chambray-y-fatiga",
@@ -1001,6 +1043,10 @@ export const contentManifest = {
       ],
       "heroImage": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/sudaderas-crewneck-triangulo-cuello/eb3006163166f53531ab6024366010c6fdb81b46eb14887e300003d3ce032545.jpg",
       "heroAlt": "Retrato en blanco y negro de un hombre con sudadera de cuello redondo.",
+      "socialImage": {
+        "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/sudaderas-crewneck-triangulo-cuello/d0935dc76b9b80c79853cf65dd0faa7c5707a9bbebc57348d96f1276acd06e46.jpg",
+        "alt": "Cuello de una sudadera gris con un inserto triangular y costuras claras."
+      },
       "relatedSlugs": [
         "aaron-levine-elegancia-casual",
         "ivy-ocbd-y-loafers",
@@ -1110,6 +1156,12 @@ export const contentManifest = {
       ],
       "heroImage": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/cone-mills-white-oak-gustin-deadstock/92d13d0de07cd1c4399f82aa5fa9517d00f243652ce91461b6e5542f07acb4e8.webp",
       "heroAlt": "Etiqueta White Oak Cone Denim sobre tejido índigo.",
+      "socialCrop": {
+        "left": 0,
+        "top": 56,
+        "width": 770,
+        "height": 405
+      },
       "relatedSlugs": [
         "denim-japones-y-mito-americano",
         "chambray-y-fatiga",
@@ -1369,6 +1421,12 @@ export const contentManifest = {
       ],
       "heroImage": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/german-army-trainers/0fcc4d90f9ff9e72a0372ea7ba4a796793bc3b4bd56b72ebfe0c975f779a2e0f.jpg",
       "heroAlt": "Zapatillas blancas y grises con suela de goma color miel.",
+      "socialCrop": {
+        "left": 0,
+        "top": 66,
+        "width": 959,
+        "height": 504
+      },
       "relatedSlugs": [
         "m65-legado-civil",
         "buzz-rickson-atencion-al-detalle",
@@ -1578,6 +1636,12 @@ export const contentManifest = {
       ],
       "heroImage": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/rl67-jacket-importancia-menswear/72b774ead1a5ce9391b4c4da2765168b06805c652fa2fc7125bf513604e54350.avif",
       "heroAlt": "Hombre con chaqueta de tweed, camisa azul, vaqueros y botas junto a una entrada.",
+      "socialCrop": {
+        "left": 0,
+        "top": 104,
+        "width": 800,
+        "height": 420
+      },
       "relatedSlugs": [
         "donegal-tweed-neps-y-cultura-textil",
         "aaron-levine-elegancia-casual",

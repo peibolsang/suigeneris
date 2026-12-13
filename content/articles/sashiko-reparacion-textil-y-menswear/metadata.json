@@ -14,6 +14,11 @@
   ],
   "heroImage": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/sashiko-reparacion-textil-y-menswear/e9b6fb8f970d65072992a495bd90c74c3f139f1c3632e1153f415396154ae633.jpg",
   "heroAlt": "Detalle de un pantalón vaquero con parches y filas de puntadas claras.",
+  "socialImage": {
+    "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/sashiko-reparacion-textil-y-menswear/3fcf31991ceccc51da928c5ea47c74d2d4bbc65106ebeb13d775bd42df9d83ee.jpg",
+    "alt": "Puntadas claras y verdes formando un motivo geométrico sobre tela azul."
+  },
+  "socialCrop": { "left": 0, "top": 99, "width": 693, "height": 364 },
   "relatedSlugs": [
     "chore-coat-workwear-fundacional",
     "denim-japones-y-mito-americano",

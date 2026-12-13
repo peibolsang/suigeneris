@@ -10,7 +10,6 @@ import {
   getLlmsUrl,
   siteDescription,
   siteLanguage,
-  siteLocale,
   siteName,
   siteOrigin,
 } from "@/lib/site-metadata";
@@ -54,19 +53,6 @@ export const metadata: Metadata = {
     template: `%s | ${siteName}`,
   },
   description: siteDescription,
-  openGraph: {
-    title: siteName,
-    description:
-      "Historia, tejidos y cultura del vestir masculino: workwear, Ivy, militaria y elegancia casual.",
-    siteName,
-    type: "website",
-    locale: siteLocale,
-  },
-  twitter: {
-    card: "summary",
-    title: siteName,
-    description: siteDescription,
-  },
 };
 
 export default function RootLayout({

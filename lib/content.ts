@@ -5,6 +5,7 @@ import { compileMDX } from "next-mdx-remote/rsc";
 import remarkGfm from "remark-gfm";
 import { mdxComponents } from "@/components/mdx/mdx-components";
 import { contentManifest } from "@/lib/content-manifest.generated";
+import type { SocialCover } from "@/lib/social-image";
 import {
   categories,
   getCategoryBySlug,
@@ -41,7 +42,7 @@ export type ArticleCatalogEntry = {
   featured: boolean;
 };
 
-export type ArticleSummary = ArticleCatalogEntry & {
+export type ArticleSummary = ArticleCatalogEntry & SocialCover & {
   heroLayout?: "portrait-left" | "portrait-right";
   readTime: string;
   tags: readonly string[];

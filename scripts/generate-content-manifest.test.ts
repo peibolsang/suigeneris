@@ -57,6 +57,29 @@ test("preserves the portrait layout and rejects unknown cover layouts", async (t
   assert.match(generate(root).stderr, /Invalid heroLayout/);
 });
 
+test("validates optional social photos and crop coordinates", async (t) => {
+  const { root, workspace } = await fixture(t);
+  const file = path.join(workspace, "metadata.json");
+  const socialImage = { src: metadata.heroImage, alt: "Detalle de la tela" };
+  const socialCrop = { left: 0, top: 31, width: 800, height: 420 };
+  await fs.writeFile(file, JSON.stringify({ ...metadata, socialImage, socialCrop }));
+  const result = generate(root);
+  assert.equal(result.status, 0, result.stderr);
+  const output = await fs.readFile(path.join(root, "lib", "content-manifest.generated.ts"), "utf8");
+  assert.match(output, /"alt": "Detalle de la tela"/);
+  assert.match(output, /"top": 31/);
+
+  for (const patch of [
+    { socialImage: { ...socialImage, alt: " " } },
+    { socialImage: { ...socialImage, src: "/local.jpg" } },
+    { socialCrop: { ...socialCrop, left: -1 } },
+    { socialCrop: { ...socialCrop, height: 0 } },
+  ]) {
+    await fs.writeFile(file, JSON.stringify({ ...metadata, ...patch }));
+    assert.match(generate(root).stderr, /Invalid social(Image|Crop)/);
+  }
+});
+
 test("rejects missing post bodies rather than silently dropping articles", async (t) => {
   const { root, workspace } = await fixture(t);
   await fs.unlink(path.join(workspace, "post.mdx"));

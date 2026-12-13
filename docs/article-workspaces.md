@@ -41,6 +41,17 @@ Optional: `category`, `tags`, `relatedSlugs`, `heroLayout`, and `featured` (defa
 
 Keep arbitrary additional editorial metadata when useful; it does not automatically become public catalog data. Do not edit `lib/content-manifest.generated.ts` by hand.
 
+## Social link previews
+
+The production build fetches each public cover and prerenders a 1200 × 630 JPEG for Open Graph and X. By default it crops from the top center of `heroImage` and uses `heroAlt`. The home page and archives share the leather patch in `public/sui-generis.jpg`, with `public/sui-generis-square.jpg` as a second Open Graph option.
+
+Two optional fields in `metadata.json` affect only the social preview.
+
+- `socialImage` takes an object with a public HTTPS `src` and a descriptive `alt`. Use a photo from the article when the cover does not work in landscape.
+- `socialCrop` selects a region of the chosen image before resizing, for example `{ "left": 0, "top": 80, "width": 1200, "height": 630 }`. Coordinates are pixels from the top left after EXIF orientation. Check the region again if you change the photo.
+
+Use the site's public Vercel Blob or Unsplash image hosts. Keep the main subject near the center for square thumbnails. After running `npm run content:generate`, check the article's `og:image` path on the local server. A new source URL or crop changes the generated filename.
+
 ## Upload supplied images
 
 The reusable Node.js script belongs to the application so it shares the lockfile, Blob SDK, credentials, and workspace structure. The `menswear-panel` skill invokes it and makes the editorial decisions: which photograph becomes the cover, which belong inline, and where each develops the narrative.

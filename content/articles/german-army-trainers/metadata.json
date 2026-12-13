@@ -15,6 +15,7 @@
   ],
   "heroImage": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/german-army-trainers/0fcc4d90f9ff9e72a0372ea7ba4a796793bc3b4bd56b72ebfe0c975f779a2e0f.jpg",
   "heroAlt": "Zapatillas blancas y grises con suela de goma color miel.",
+  "socialCrop": { "left": 0, "top": 66, "width": 959, "height": 504 },
   "relatedSlugs": [
     "m65-legado-civil",
     "buzz-rickson-atencion-al-detalle",

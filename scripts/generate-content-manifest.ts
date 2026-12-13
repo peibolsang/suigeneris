@@ -1,5 +1,6 @@
 import fs from "node:fs/promises";
 import path from "node:path";
+import type { Region } from "sharp";
 import {
   categories,
   getCategoryBySlug,
@@ -10,6 +11,7 @@ import {
   type StoryType,
 } from "../lib/content-taxonomy";
 import { slugify } from "../lib/slugify";
+import type { SocialImage } from "../lib/social-image";
 
 type ArticleSection = {
   id: string;
@@ -31,6 +33,8 @@ type ArticleManifestEntry = {
   tags: string[];
   heroImage: string;
   heroAlt: string;
+  socialImage?: SocialImage;
+  socialCrop?: Region;
   heroLayout?: "portrait-left" | "portrait-right";
   relatedSlugs: string[];
   resolvedRelatedSlugs: string[];
@@ -51,6 +55,8 @@ type ArticleMetadata = {
   tags?: unknown;
   heroImage?: unknown;
   heroAlt?: unknown;
+  socialImage?: unknown;
+  socialCrop?: unknown;
   heroLayout?: unknown;
   relatedSlugs?: unknown;
   featured?: unknown;
@@ -81,6 +87,20 @@ function extractArticleSections(source: string): ArticleSection[] {
       title: match[2].trim(),
       level: match[1].length as 2 | 3,
     }));
+}
+
+function isSocialImage(value: unknown): value is SocialImage {
+  if (!value || typeof value !== "object") return false;
+  const { src, alt } = value as SocialImage;
+  return typeof src === "string" && isRemoteImageUrl(src) &&
+    typeof alt === "string" && alt.trim().length > 0;
+}
+
+function isCrop(value: unknown): value is Region {
+  if (!value || typeof value !== "object") return false;
+  const { left, top, width, height } = value as Region;
+  return [left, top, width, height].every(Number.isSafeInteger) &&
+    left >= 0 && top >= 0 && width > 0 && height > 0;
 }
 
 function normalizeMetadata(
@@ -120,6 +140,14 @@ function normalizeMetadata(
 
   if (!isRemoteImageUrl(metadata.heroImage)) {
     throw new Error(`heroImage must be a remote HTTPS image in ${fileSlug}/metadata.json`);
+  }
+
+  if (metadata.socialImage !== undefined && !isSocialImage(metadata.socialImage)) {
+    throw new Error(`Invalid socialImage in ${fileSlug}/metadata.json`);
+  }
+
+  if (metadata.socialCrop !== undefined && !isCrop(metadata.socialCrop)) {
+    throw new Error(`Invalid socialCrop in ${fileSlug}/metadata.json`);
   }
 
   if (
@@ -208,6 +236,8 @@ function normalizeMetadata(
     tags,
     heroImage: metadata.heroImage,
     heroAlt: metadata.heroAlt,
+    socialImage: metadata.socialImage,
+    socialCrop: metadata.socialCrop,
     heroLayout: metadata.heroLayout,
     relatedSlugs,
     resolvedRelatedSlugs: [],

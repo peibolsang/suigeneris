@@ -77,7 +77,7 @@ export async function generateMetadata({
       title: article.metadata.title,
       description: article.metadata.excerpt,
       path: `/articulos/${article.metadata.slug}`,
-      images: [article.metadata.heroImage],
+      cover: article.metadata,
       keywords: [
         ...article.metadata.tags,
         article.metadata.storyType,

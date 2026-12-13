@@ -15,6 +15,10 @@
   ],
   "heroImage": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/algodon-fibra-larga-origen-calidad/995956ce9e9e86ede706b6ab40a33c2e059d6a9664b592171d2ecadd66ba3e54.jpg",
   "heroAlt": "Sally Fox sonríe de perfil bajo un sombrero de paja, con un campo verde y colinas al fondo.",
+  "socialImage": {
+    "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/algodon-fibra-larga-origen-calidad/aacf6b72e03f3d6cb21f3d8534f9e4a9059f50368e8789dad3bcb4e3983979c7.jpg",
+    "alt": "Cápsula abierta de algodón blanco vista en primer plano."
+  },
   "heroLayout": "portrait-left",
   "relatedSlugs": [
     "algodon-sarga-denim-canvas-duck-chambray",

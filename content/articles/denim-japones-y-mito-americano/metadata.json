@@ -14,6 +14,7 @@
   ],
   "heroImage": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/denim-japones-y-mito-americano/54c016c28062d3c10ab5c39d8d62221a886de4093e9e8cf75fd7aca959621bac.webp",
   "heroAlt": "Vaqueros oscuros plegados con etiquetas de distintas marcas japonesas.",
+  "socialCrop": { "left": 0, "top": 72, "width": 1045, "height": 549 },
   "relatedSlugs": [
     "chore-coat-workwear-fundacional",
     "ivy-ocbd-y-loafers"

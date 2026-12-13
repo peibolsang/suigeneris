@@ -14,6 +14,10 @@
   ],
   "heroImage": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/sudaderas-crewneck-triangulo-cuello/eb3006163166f53531ab6024366010c6fdb81b46eb14887e300003d3ce032545.jpg",
   "heroAlt": "Retrato en blanco y negro de un hombre con sudadera de cuello redondo.",
+  "socialImage": {
+    "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/sudaderas-crewneck-triangulo-cuello/d0935dc76b9b80c79853cf65dd0faa7c5707a9bbebc57348d96f1276acd06e46.jpg",
+    "alt": "Cuello de una sudadera gris con un inserto triangular y costuras claras."
+  },
   "relatedSlugs": [
     "aaron-levine-elegancia-casual",
     "ivy-ocbd-y-loafers",

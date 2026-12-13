@@ -14,6 +14,10 @@
   ],
   "heroImage": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/ivy-ocbd-y-loafers/b3e2eb4f84482f72cc0520c1c53acbc6ddd65f2f45774a30d770f8a5e670d044.jpg",
   "heroAlt": "Un estudiante con jersey oscuro de letra P, pantalones blancos y mocasines camina con varios compañeros por un campus arbolado.",
+  "socialImage": {
+    "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/ivy-ocbd-y-loafers/134a35b5c08515fdeb7184fd894c172bc6fe09960af01d31c4d16e2445d38280.jpg",
+    "alt": "Cuatro jóvenes con prendas informales y americanas caminando por un campus."
+  },
   "heroLayout": "portrait-right",
   "relatedSlugs": [
     "aaron-levine-elegancia-casual",

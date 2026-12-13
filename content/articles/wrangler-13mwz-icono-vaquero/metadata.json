@@ -16,6 +16,7 @@
   ],
   "heroImage": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/wrangler-13mwz-icono-vaquero/ec30503ead70f80ced1fd4d4cc7da2103db055af3e78b3ebc2c1fa7c929a057b.jpg",
   "heroAlt": "Fotografía en blanco y negro de cuatro hombres con vaqueros y herramientas.",
+  "socialCrop": { "left": 0, "top": 115, "width": 1000, "height": 525 },
   "relatedSlugs": [
     "denim-japones-y-mito-americano",
     "carpenter-chef-painter-fatigue-pierna-recta",

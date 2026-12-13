@@ -1,14 +1,19 @@
 import type { Metadata } from "next";
+import { socialImageName, socialImageSize, type SocialCover } from "./social-image";
 
 export const siteName = "Sui géneris";
 export const siteDescription =
   "Revista editorial sobre historia del menswear, tejidos, íconos del vestir y cultura visual.";
 export const siteLanguage = "es-ES";
 export const siteLocale = "es_ES";
+
+const configuredOrigin =
+  process.env.NEXT_PUBLIC_SITE_URL?.trim() || process.env.SITE_URL?.trim();
+// Older deployments still set SITE_URL to the original Vercel alias.
 export const siteOrigin =
-  process.env.NEXT_PUBLIC_SITE_URL?.trim() ||
-  process.env.SITE_URL?.trim() ||
-  "https://suigeneris-one.vercel.app";
+  !configuredOrigin || new URL(configuredOrigin).hostname === "suigeneris-one.vercel.app"
+    ? "https://suigeneris.es"
+    : configuredOrigin;
 
 export function getAbsoluteUrl(path = "/") {
   return new URL(path, siteOrigin).toString();
@@ -42,7 +47,7 @@ type CreatePageMetadataOptions = {
   title: string;
   description: string;
   path: string;
-  images?: string[];
+  cover?: SocialCover;
   keywords?: string[];
   openGraphType?: "website" | "article";
   publishedTime?: string;
@@ -52,13 +57,29 @@ export function createPageMetadata({
   title,
   description,
   path,
-  images,
+  cover,
   keywords,
   openGraphType = "website",
   publishedTime,
 }: CreatePageMetadataOptions): Metadata {
   const canonical = getAbsoluteUrl(path);
-  const normalizedImages = images?.length ? images : undefined;
+  const image = {
+    url: getAbsoluteUrl(cover ? `/social/${socialImageName(cover)}` : "/sui-generis.jpg"),
+    alt:
+      cover?.socialImage?.alt ??
+      cover?.heroAlt ??
+      "Parche de piel con el logotipo de Sui géneris, una golondrina y el lema «Cultura del vestir masculino».",
+  };
+  const images = [{ ...image, ...socialImageSize, type: "image/jpeg" }];
+  if (!cover) {
+    images.push({
+      url: getAbsoluteUrl("/sui-generis-square.jpg"),
+      alt: image.alt,
+      width: 800,
+      height: 800,
+      type: "image/jpeg",
+    });
+  }
 
   return {
     title,
@@ -74,14 +95,14 @@ export function createPageMetadata({
       siteName,
       locale: siteLocale,
       type: openGraphType,
-      images: normalizedImages,
+      images,
       ...(publishedTime ? { publishedTime } : {}),
     },
     twitter: {
-      card: normalizedImages ? "summary_large_image" : "summary",
+      card: "summary_large_image",
       title,
       description,
-      images: normalizedImages,
+      images: [image],
     },
   };
 }
