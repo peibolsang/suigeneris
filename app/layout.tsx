@@ -4,6 +4,7 @@ import { GeistSans } from "geist/font/sans";
 import { GeistSerifRegular } from "geist/font/serif/regular";
 import { SiteHeader } from "@/components/site-header";
 import {
+  agentSearch,
   getAbsoluteUrl,
   getArticleIndexUrl,
   getFeedUrl,
@@ -53,6 +54,9 @@ export const metadata: Metadata = {
     template: `%s | ${siteName}`,
   },
   description: siteDescription,
+  other: Object.fromEntries(
+    Object.entries(agentSearch).map(([key, value]) => [`agent:${key}`, value]),
+  ),
 };
 
 export default function RootLayout({

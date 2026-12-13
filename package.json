@@ -7,6 +7,7 @@
     "images:upload": "node scripts/upload-article-images.mjs",
     "images:apply": "node scripts/apply-article-images.mjs",
     "test:content": "node --import tsx --test scripts/*.test.ts",
+    "check:agents": "node --import tsx scripts/check-agents.ts",
     "predev": "node --import tsx scripts/generate-content-manifest.ts",
     "prebuild": "node --import tsx scripts/generate-content-manifest.ts",
     "dev": "next dev",
@@ -30,13 +31,20 @@
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
+    "@types/mdast": "^4.0.4",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.1.6",
+    "mdast-util-to-string": "^4.0.0",
+    "remark-mdx": "^3.1.1",
+    "remark-parse": "^11.0.0",
+    "remark-stringify": "^11.0.0",
     "tailwindcss": "^4",
     "tsx": "^4.21.0",
-    "typescript": "^5"
+    "typescript": "^5",
+    "unified": "^11.0.5",
+    "unist-util-visit": "^5.1.0"
   }
 }

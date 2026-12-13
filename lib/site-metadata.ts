@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { markdownPath } from "./markdown-negotiation";
 import { socialImageName, socialImageSize, type SocialCover } from "./social-image";
 
 export const siteName = "Sui géneris";
@@ -42,6 +43,15 @@ export function getArticleIndexUrl() {
 export function getLlmsUrl() {
   return getAbsoluteUrl("/llms.txt");
 }
+
+export { markdownPath };
+
+export const agentSearch = {
+  endpoint: `${getAbsoluteUrl("/.well-known/search")}?q={query}`,
+  method: "GET",
+  instructions: "Busca por palabras clave en español. Los resultados incluyen extractos y enlaces a los artículos originales.",
+  documentation: getLlmsUrl(),
+};
 
 type CreatePageMetadataOptions = {
   title: string;
@@ -87,6 +97,10 @@ export function createPageMetadata({
     keywords,
     alternates: {
       canonical,
+      types: {
+        "application/rss+xml": getFeedUrl(),
+        "text/markdown": getAbsoluteUrl(markdownPath(path)),
+      },
     },
     openGraph: {
       title,

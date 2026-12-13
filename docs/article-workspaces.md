@@ -41,6 +41,14 @@ Optional: `category`, `tags`, `relatedSlugs`, `heroLayout`, and `featured` (defa
 
 Keep arbitrary additional editorial metadata when useful; it does not automatically become public catalog data. Do not edit `lib/content-manifest.generated.ts` by hand.
 
+## Markdown and archive search
+
+`npm run content:generate` also builds an ignored, server-only index in `lib/agent-articles.generated.json`. Both `npm run dev` and `npm run build` run this step. Regenerate after editing a post while the dev server is running. Keep images and pull quotes as standalone blocks with literal attributes. When adding an MDX component, update `scripts/article-markdown.ts` and its conversion tests.
+
+Request a page with `Accept: text/markdown` or follow its alternate URL under `/markdown/`. The JSON catalog includes a direct Markdown URL for each article. Cite the canonical HTML URL. Search with `GET /.well-known/search?q=denim%20japones`. Each keyword must match, accents are optional, and titles and tags rank above body matches.
+
+Run `npm run check:agents -- http://localhost:3000` against a running production build. Repeat with `https://suigeneris.es` after deployment from the same commit. This checks discovery, article coverage, format negotiation and search against the published archive. The local Next.js app renderer replaces custom HTML Vary headers, so check the reported HTML headers on the CDN as well.
+
 ## Social link previews
 
 The production build fetches each public cover and prerenders a 1200 × 630 JPEG for Open Graph and X. By default it crops from the top center of `heroImage` and uses `heroAlt`. The home page and archives share the leather patch in `public/sui-generis.jpg`, with `public/sui-generis-square.jpg` as a second Open Graph option.

@@ -16,6 +16,7 @@
 # next.js
 /.next/
 /out/
+/lib/agent-articles.generated.json
 
 # production
 /build

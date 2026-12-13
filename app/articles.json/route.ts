@@ -1,5 +1,6 @@
 import { getAllArticles, getStoryTypeFromLabel } from "@/lib/content";
 import {
+  agentSearch,
   getAbsoluteUrl,
   getArticleIndexUrl,
   getArticleUrl,
@@ -7,6 +8,7 @@ import {
   getFeedUrl,
   getLlmsUrl,
   getStoryTypeUrl,
+  markdownPath,
   siteDescription,
   siteLanguage,
   siteName,
@@ -29,6 +31,8 @@ export async function GET() {
       feed: getFeedUrl(),
       llms: getLlmsUrl(),
       sitemap: getAbsoluteUrl("/sitemap.xml"),
+      markdown: getAbsoluteUrl(markdownPath("/")),
+      search: agentSearch.endpoint,
     },
     generatedAt: new Date().toISOString(),
     articles: articles.map((article) => {
@@ -36,6 +40,7 @@ export async function GET() {
 
       return {
         url: getArticleUrl(article.slug),
+        markdown: getAbsoluteUrl(markdownPath(`/articulos/${article.slug}`)),
         slug: article.slug,
         title: article.title,
         excerpt: article.excerpt,

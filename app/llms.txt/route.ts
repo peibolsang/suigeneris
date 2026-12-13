@@ -4,10 +4,12 @@ import {
   storyTypes,
 } from "@/lib/content";
 import {
+  agentSearch,
   getAbsoluteUrl,
   getArticleUrl,
   getCategoryUrl,
   getStoryTypeUrl,
+  markdownPath,
   siteDescription,
   siteName,
 } from "@/lib/site-metadata";
@@ -26,30 +28,40 @@ export async function GET() {
     .map((storyType) => `- ${storyType.label}: ${getStoryTypeUrl(storyType.slug)}`)
     .join("\n");
 
-  const content = `${siteName}
-${siteDescription}
+  const content = `# ${siteName}
+
+> ${siteDescription}
 
 Site: ${getAbsoluteUrl("/")}
 Language: es-ES
 
-Primary feeds and machine-readable resources
+## Reading and searching the archive
+
+- Request any page with Accept: text/markdown or follow the markdown URL in the JSON index.
+- [Markdown index](${getAbsoluteUrl(markdownPath("/"))})
+- Search: ${agentSearch.method} ${agentSearch.endpoint}
+- Replace {query} with URL-encoded Spanish keywords (1–200 characters). Accents are optional.
+- [Example search](${getAbsoluteUrl("/.well-known/search?q=denim%20japones")})
+- Results are Markdown with up to 10 matches. Cite the original article URLs.
+
+## Primary feeds and machine-readable resources
 - RSS feed: ${getAbsoluteUrl("/feed.xml")}
 - Article index JSON: ${getAbsoluteUrl("/articles.json")}
 - Sitemap: ${getAbsoluteUrl("/sitemap.xml")}
 
-Main sections
+## Main sections
 - Inicio: ${getAbsoluteUrl("/")}
 - Lecturas: ${getAbsoluteUrl("/lecturas")}
 - Explorar: ${getAbsoluteUrl("/explorar")}
 - Lo + popular: ${getAbsoluteUrl("/populares")}
 
-Categories
+## Categories
 ${categoryLines}
 
-Story types
+## Story types
 ${storyTypeLines}
 
-Latest articles
+## Latest articles
 ${latestArticles}
 `;
 
