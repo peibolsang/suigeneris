@@ -1248,7 +1248,7 @@ export const contentManifest = {
     "camisetas-loopwheeled-merz-whitesville": {
       "slug": "camisetas-loopwheeled-merz-whitesville",
       "popularityId": "camisetas-loopwheeled-merz-whitesville",
-      "title": "Tanto lío por dos camisetas blancas de Whitesville",
+      "title": "Tanto lío por dos camisetas blancas",
       "excerpt": "Un paquete, dos tiendas y dos versiones sobre cómo se tejió el algodón. Para entender el atractivo de las máquinas loopwheel merece la pena seguir el rastro de una costura que falta.",
       "publishedAt": "2025-12-31",
       "publishedLabel": "31 dic 2025",
