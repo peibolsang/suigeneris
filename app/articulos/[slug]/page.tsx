@@ -27,6 +27,27 @@ import {
 export const dynamic = "force-static";
 export const dynamicParams = false;
 
+const heroLayouts = {
+  default: {
+    frame: "",
+    image: "object-top blur-[1px]",
+    overlay: "bg-[linear-gradient(180deg,color-mix(in_srgb,var(--berme-color-canvas-deep)_52%,transparent),color-mix(in_srgb,var(--berme-color-canvas-deep)_94%,transparent))]",
+    text: "w-full",
+  },
+  "portrait-left": {
+    frame: "max-md:h-72",
+    image: "object-[left_62%]",
+    overlay: "bg-linear-to-b from-transparent from-55% to-[var(--berme-color-canvas)] md:bg-linear-to-r md:from-20% md:via-[var(--berme-color-canvas-deep)]/75 md:via-45% md:to-[var(--berme-color-canvas-deep)]/90",
+    text: "w-full pt-56 md:ml-auto md:w-[56%] md:pt-0",
+  },
+  "portrait-right": {
+    frame: "max-md:h-72 md:left-auto md:w-[60%]",
+    image: "object-[right_25%]",
+    overlay: "bg-linear-to-b from-transparent from-55% to-[var(--berme-color-canvas)] md:bg-linear-to-l md:from-45% md:via-[var(--berme-color-canvas)]/80 md:via-75%",
+    text: "w-full pt-56 md:w-[54%] md:pt-0",
+  },
+};
+
 type ArticlePageProps = {
   params: Promise<{
     slug: string;
@@ -76,6 +97,7 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
     notFound();
   }
 
+  const hero = heroLayouts[article.metadata.heroLayout ?? "default"];
   const relatedArticles = await getRelatedArticles(article.metadata);
   const trackingToken = createArticleTrackingToken(article.metadata.popularityId);
   const articleUrl = getArticleUrl(article.metadata.slug);
@@ -163,20 +185,22 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
           data-theme="dark"
           className="relative isolate flex min-h-[26rem] items-end overflow-hidden bg-[var(--berme-color-canvas)] px-5 py-8 text-[var(--berme-color-ink)] md:min-h-[28rem] md:px-10 md:py-12 lg:min-h-[30rem]"
         >
-          <Image
-            src={article.metadata.heroImage}
-            alt={article.metadata.heroAlt}
-            fill
-            preload
-            sizes="(max-width: 1600px) 100vw, 1520px"
-            className="pointer-events-none -z-20 object-cover object-top blur-[1px]"
-          />
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute inset-0 -z-10 bg-[linear-gradient(180deg,color-mix(in_srgb,var(--berme-color-canvas-deep)_18%,transparent)_0%,color-mix(in_srgb,var(--berme-color-canvas-deep)_52%,transparent)_45%,color-mix(in_srgb,var(--berme-color-canvas-deep)_94%,transparent)_100%)]"
-          />
-          <div className="w-full">
-            <div className="flex flex-wrap items-center gap-3 text-xs uppercase tracking-[0.2em] text-[var(--berme-color-reading-ink)] [&_span]:text-inherit">
+          <div className={`pointer-events-none absolute inset-0 -z-10 ${hero.frame}`}>
+            <Image
+              src={article.metadata.heroImage}
+              alt={article.metadata.heroAlt}
+              fill
+              preload
+              sizes="(max-width: 1600px) 100vw, 1520px"
+              className={`object-cover ${hero.image}`}
+            />
+            <div
+              aria-hidden="true"
+              className={`absolute inset-0 ${hero.overlay}`}
+            />
+          </div>
+          <div className={hero.text}>
+            <div className="flex flex-wrap items-center gap-2 text-xs uppercase tracking-[0.1em] text-[var(--berme-color-reading-ink)] sm:gap-3 sm:tracking-[0.2em] [&_span]:text-inherit">
               <span className="font-sans">{formatDate(article.metadata.publishedAt)}</span>
               <span aria-hidden="true" className="font-sans">
                 •
@@ -188,29 +212,20 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
                 initialSnapshot={popularitySnapshot}
               />
             </div>
-            <h1 className="mt-5 max-w-5xl font-display text-[clamp(2.8rem,9vw,3.6rem)] font-semibold leading-[0.98] tracking-[-0.035em] text-balance md:text-[clamp(4rem,6.5vw,6.2rem)]">
+            <h1 className="mt-4 max-w-5xl font-display text-[clamp(2rem,1.25rem+3.9vw,5rem)] font-normal leading-[1.04] tracking-[-0.035em] text-balance">
               {article.metadata.title}
             </h1>
+            <p className="mt-4 max-w-[64ch] font-sans text-lg leading-snug tracking-[-0.01em] text-balance text-[var(--berme-color-reading-ink)] md:mt-5 md:text-[clamp(1.25rem,1.6vw,1.5rem)]">
+              {article.metadata.excerpt}
+            </p>
           </div>
         </header>
 
-        <div className="px-5 py-6 md:px-8 md:py-8">
-          <p className="max-w-3xl text-xl leading-[1.46] tracking-[-0.013em] text-[var(--muted)]">
-            {article.metadata.excerpt}
-          </p>
-          <div className="mt-5 flex flex-wrap gap-2">
-            {article.metadata.tags.map((tag) => (
-              <span key={tag} className="tag-pill">
-                {tag}
-              </span>
-            ))}
-          </div>
-          <div className="mt-8 grid gap-10 xl:grid-cols-[minmax(0,1fr)_18rem]">
-            <article className="article-body">{article.content}</article>
-            <aside className="space-y-6">
-              <ArticleToc sections={article.sections} />
-            </aside>
-          </div>
+        <div className="grid gap-10 px-5 py-6 md:px-8 md:py-8 xl:grid-cols-[minmax(0,1fr)_18rem]">
+          <article className="article-body">{article.content}</article>
+          <aside className="space-y-6">
+            <ArticleToc sections={article.sections} />
+          </aside>
         </div>
       </section>
 

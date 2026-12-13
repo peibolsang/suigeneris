@@ -42,6 +42,7 @@ export type ArticleCatalogEntry = {
 };
 
 export type ArticleSummary = ArticleCatalogEntry & {
+  heroLayout?: "portrait-left" | "portrait-right";
   readTime: string;
   tags: readonly string[];
   relatedSlugs: readonly string[];

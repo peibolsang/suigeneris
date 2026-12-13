@@ -31,6 +31,7 @@ type ArticleManifestEntry = {
   tags: string[];
   heroImage: string;
   heroAlt: string;
+  heroLayout?: "portrait-left" | "portrait-right";
   relatedSlugs: string[];
   resolvedRelatedSlugs: string[];
   featured: boolean;
@@ -50,6 +51,7 @@ type ArticleMetadata = {
   tags?: unknown;
   heroImage?: unknown;
   heroAlt?: unknown;
+  heroLayout?: unknown;
   relatedSlugs?: unknown;
   featured?: unknown;
 };
@@ -118,6 +120,14 @@ function normalizeMetadata(
 
   if (!isRemoteImageUrl(metadata.heroImage)) {
     throw new Error(`heroImage must be a remote HTTPS image in ${fileSlug}/metadata.json`);
+  }
+
+  if (
+    metadata.heroLayout !== undefined &&
+    metadata.heroLayout !== "portrait-left" &&
+    metadata.heroLayout !== "portrait-right"
+  ) {
+    throw new Error(`Invalid heroLayout in ${fileSlug}/metadata.json`);
   }
 
   for (const field of ["tags", "relatedSlugs"] as const) {
@@ -198,6 +208,7 @@ function normalizeMetadata(
     tags,
     heroImage: metadata.heroImage,
     heroAlt: metadata.heroAlt,
+    heroLayout: metadata.heroLayout,
     relatedSlugs,
     resolvedRelatedSlugs: [],
     featured: Boolean(metadata.featured),

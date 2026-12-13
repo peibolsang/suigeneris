@@ -43,6 +43,20 @@ test("generates an article catalog and sections from workspace pairs", async (t)
   assert.match(generated, /"category": null/);
 });
 
+test("preserves the portrait layout and rejects unknown cover layouts", async (t) => {
+  const { root, workspace } = await fixture(t);
+  const file = path.join(workspace, "metadata.json");
+  for (const heroLayout of ["portrait-left", "portrait-right"]) {
+    await fs.writeFile(file, JSON.stringify({ ...metadata, heroLayout }));
+    const result = generate(root);
+    assert.equal(result.status, 0, result.stderr);
+    const output = await fs.readFile(path.join(root, "lib", "content-manifest.generated.ts"), "utf8");
+    assert.ok(output.includes(`"heroLayout": "${heroLayout}"`));
+  }
+  await fs.writeFile(file, JSON.stringify({ ...metadata, heroLayout: "unknown" }));
+  assert.match(generate(root).stderr, /Invalid heroLayout/);
+});
+
 test("rejects missing post bodies rather than silently dropping articles", async (t) => {
   const { root, workspace } = await fixture(t);
   await fs.unlink(path.join(workspace, "post.mdx"));
@@ -54,6 +68,14 @@ test("rejects metadata that would corrupt article identity or ordering", async (
   for (const patch of [{ slug: "another-slug" }, { slug: 42 }, { publishedAt: "2026-02-30" }, { tags: [42] }, { featured: "false" }]) {
     await fs.writeFile(path.join(workspace, "metadata.json"), JSON.stringify({ ...metadata, ...patch }));
     assert.notEqual(generate(root).status, 0, JSON.stringify(patch));
+  }
+});
+
+test("rejects articles without a valid Explorar subsection", async (t) => {
+  const { root, workspace } = await fixture(t);
+  for (const storyType of [undefined, "Variantes", "Opinión"]) {
+    await fs.writeFile(path.join(workspace, "metadata.json"), JSON.stringify({ ...metadata, storyType }));
+    assert.match(generate(root).stderr, /Invalid storyType/);
   }
 });
 

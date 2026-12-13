@@ -34,10 +34,10 @@ The folder name is the article slug. The application generates its catalog from 
 
 Required: `title`, `excerpt`, `publishedAt` (a valid `YYYY-MM-DD` date), `readTime`, `storyType`, `heroImage` (HTTPS), `heroAlt`, and a unique nonempty `popularityId`. Use a stable popularity ID so edits do not reset readership history. `slug` defaults to the folder name; if supplied it must match it. Use lowercase words and digits separated by hyphens for folder names.
 
-Optional: `category`, `tags`, `relatedSlugs`, and `featured` (default `false`). Omit `category` for articles without a style category. The source of truth for taxonomy is `lib/content-taxonomy.ts`:
+Optional: `category`, `tags`, `relatedSlugs`, `heroLayout`, and `featured` (default `false`). Omit `category` for articles without a style category. Set `heroLayout` to `"portrait-left"` or `"portrait-right"` according to the subject's position. The heading sits on the opposite side on desktop and below the portrait on narrow screens. Omit it for the default top-aligned crop. The source of truth for taxonomy is `lib/content-taxonomy.ts`:
 
 - Categories: `workwear`, `vintage-americana`, `military-heritage`, `elevated-casual`, `ivy`.
-- Story types: `Lo Básico`, `Historia`, `Variantes`, `Iconos`, `Cómo llevarlo`, `Opinión`.
+- Each article belongs to exactly one subsection of Explorar. Set `storyType` to `Lo Básico`, `Historia`, `Iconos` or `Cómo llevarlo`.
 
 Keep arbitrary additional editorial metadata when useful; it does not automatically become public catalog data. Do not edit `lib/content-manifest.generated.ts` by hand.
 
