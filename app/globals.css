@@ -16,19 +16,23 @@
   --line: rgba(46, 35, 23, 0.1);
   --line-strong: rgba(46, 35, 23, 0.16);
   --shadow: 0 10px 24px rgba(43, 31, 20, 0.035);
-  --font-display-stack: "Playfair Display", "Iowan Old Style",
-    "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  --font-display-stack: var(--font-geist-serif-regular, Georgia, serif);
   --font-body-stack: var(--font-geist-sans), "Avenir Next", Avenir, "Segoe UI",
     "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-ui-stack: var(--font-geist-sans), "Avenir Next", Avenir, "Segoe UI",
     "Helvetica Neue", Helvetica, Arial, sans-serif;
 }
 
+html[data-theme],
+html [data-theme] {
+  --berme-font-family-display: var(--font-display-stack);
+}
+
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --font-sans: var(--font-ui-stack);
-  --font-serif: var(--font-body-stack);
+  --font-serif: var(--font-display-stack);
   --font-display: var(--font-display-stack);
 }
 
@@ -141,6 +145,11 @@ a {
   text-underline-offset: 0.16em;
 }
 
+.article-body blockquote,
+.article-body q {
+  font-family: var(--font-display-stack);
+}
+
 .article-body h2,
 .article-body h3 {
   font-family: var(--font-display-stack);
@@ -184,19 +193,6 @@ a {
   height: 1px;
   background: linear-gradient(90deg, transparent, var(--line-strong), transparent);
   margin: 2rem 0;
-}
-
-.tag-pill {
-  display: inline-flex;
-  align-items: center;
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  padding: 0.45rem 0.78rem;
-  background: #ffffff;
-  font-family: var(--font-ui-stack);
-  font-size: 0.75rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
 }
 
 @media (max-width: 640px) {

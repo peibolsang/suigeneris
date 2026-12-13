@@ -1,9 +1,7 @@
 import type { Metadata } from "next";
 import { Analytics } from "@vercel/analytics/next";
-import "@fontsource/playfair-display/latin-600.css";
-import "@fontsource/playfair-display/latin-700.css";
 import { GeistSans } from "geist/font/sans";
-import "./globals.css";
+import { GeistSerifRegular } from "geist/font/serif/regular";
 import { SiteHeader } from "@/components/site-header";
 import {
   getAbsoluteUrl,
@@ -16,6 +14,7 @@ import {
   siteName,
   siteOrigin,
 } from "@/lib/site-metadata";
+import "./globals.css";
 
 const websiteJsonLd = {
   "@context": "https://schema.org",
@@ -76,8 +75,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="es" data-theme="light">
-      <body className={`${GeistSans.variable} antialiased`}>
+    <html lang="es" data-theme="light" className={`${GeistSans.variable} ${GeistSerifRegular.variable}`}>
+      <body className="antialiased">
         <div className="relative mx-auto min-h-screen max-w-[1600px] px-4 pb-10 sm:px-6 lg:px-10">
           <SiteHeader />
           {children}
