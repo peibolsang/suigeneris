@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "images": [
+    {
+      "originalName": "benzak-dos-hilillos.jpg",
+      "sha256": "e608b5c224cf33a5c31f26e415bb9e5d0d45fe0dfa32a6b1b0978383d4b4519d",
+      "pathname": "suigeneris/articles/dos-hilillos-camisa/e608b5c224cf33a5c31f26e415bb9e5d0d45fe0dfa32a6b1b0978383d4b4519d.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 319675,
+      "width": 1920,
+      "height": 1920,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/dos-hilillos-camisa/e608b5c224cf33a5c31f26e415bb9e5d0d45fe0dfa32a6b1b0978383d4b4519d.jpg"
+    },
+    {
+      "originalName": "the-rite-stuff-atlas.jpg",
+      "sha256": "febff403b25eaa8e5f6f8eaa9cadeada2b44079fd11b5b182ccb02164cd80c3d",
+      "pathname": "suigeneris/articles/dos-hilillos-camisa/febff403b25eaa8e5f6f8eaa9cadeada2b44079fd11b5b182ccb02164cd80c3d.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 280575,
+      "width": 1045,
+      "height": 699,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/dos-hilillos-camisa/febff403b25eaa8e5f6f8eaa9cadeada2b44079fd11b5b182ccb02164cd80c3d.jpg"
+    },
+    {
+      "originalName": "jds-dos-cadenetas.jpg",
+      "sha256": "54a36c0ba7717bf0699d7c0ccb7f482e0f26d8a5e06173da7fb85ab696a9c33a",
+      "pathname": "suigeneris/articles/dos-hilillos-camisa/54a36c0ba7717bf0699d7c0ccb7f482e0f26d8a5e06173da7fb85ab696a9c33a.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 612533,
+      "width": 2264,
+      "height": 1509,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/dos-hilillos-camisa/54a36c0ba7717bf0699d7c0ccb7f482e0f26d8a5e06173da7fb85ab696a9c33a.jpg"
+    },
+    {
+      "originalName": "russell-lee-jersey-homesteads-1936.jpg",
+      "sha256": "ba205e5370622bdaf7d58fb77d8fcecff57633589bd545b41eff63d1f5a4b65c",
+      "pathname": "suigeneris/articles/dos-hilillos-camisa/ba205e5370622bdaf7d58fb77d8fcecff57633589bd545b41eff63d1f5a4b65c.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 305314,
+      "width": 1024,
+      "height": 736,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/dos-hilillos-camisa/ba205e5370622bdaf7d58fb77d8fcecff57633589bd545b41eff63d1f5a4b65c.jpg"
+    },
+    {
+      "originalName": "biddle-prensatelas-1929.png",
+      "sha256": "c17d0a8bd6f0a51c429decec55e8be4ab2613da785d49d6ea4265ec255b54e34",
+      "pathname": "suigeneris/articles/dos-hilillos-camisa/c17d0a8bd6f0a51c429decec55e8be4ab2613da785d49d6ea4265ec255b54e34.png",
+      "contentType": "image/png",
+      "bytes": 116333,
+      "width": 1158,
+      "height": 1700,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/dos-hilillos-camisa/c17d0a8bd6f0a51c429decec55e8be4ab2613da785d49d6ea4265ec255b54e34.png"
+    },
+    {
+      "originalName": "headlight-chambray.jpg",
+      "sha256": "05413ee20c38ee5ffc5840f8a3891e680c42fbbe78ae6cbad680a33e5e155ab8",
+      "pathname": "suigeneris/articles/dos-hilillos-camisa/05413ee20c38ee5ffc5840f8a3891e680c42fbbe78ae6cbad680a33e5e155ab8.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 56532,
+      "width": 600,
+      "height": 700,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/dos-hilillos-camisa/05413ee20c38ee5ffc5840f8a3891e680c42fbbe78ae6cbad680a33e5e155ab8.jpg"
+    },
+    {
+      "originalName": "iron-heart-wabash.jpg",
+      "sha256": "390bfca0368b9e14987d84940860b6d06fa3e44c813eb56580a937b0e867ba95",
+      "pathname": "suigeneris/articles/dos-hilillos-camisa/390bfca0368b9e14987d84940860b6d06fa3e44c813eb56580a937b0e867ba95.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 371421,
+      "width": 942,
+      "height": 942,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/dos-hilillos-camisa/390bfca0368b9e14987d84940860b6d06fa3e44c813eb56580a937b0e867ba95.jpg"
+    }
+  ]
+}

@@ -3,6 +3,7 @@
 
 export const contentManifest = {
   "allArticleSlugs": [
+    "dos-hilillos-camisa",
     "ferrocarril-ropa-de-trabajo",
     "guia-cazadoras-militares",
     "yellowstone-serie-menswear",
@@ -34,13 +35,74 @@ export const contentManifest = {
     "woolrich-arctic-parka-frio-icono-civil"
   ],
   "latestArticleSlugs": [
+    "dos-hilillos-camisa",
     "ferrocarril-ropa-de-trabajo",
     "guia-cazadoras-militares",
-    "yellowstone-serie-menswear",
-    "carpenter-chef-painter-fatigue-pierna-recta"
+    "yellowstone-serie-menswear"
   ],
   "featuredArticleSlug": "chore-coat-workwear-fundacional",
   "articleBySlug": {
+    "dos-hilillos-camisa": {
+      "slug": "dos-hilillos-camisa",
+      "popularityId": "dos-hilillos-camisa",
+      "title": "No me arregle usted la camisa, que me la estropea",
+      "excerpt": "Donde yo vi una costura a medio rematar, el chico de la tienda vio un distintivo de calidad. Lo curioso es el trabajo que se toman en algunas fábricas para que parezca que a alguien se le ha olvidado cortar dos hilillos.",
+      "publishedAt": "2026-12-13",
+      "publishedLabel": "13 dic 2026",
+      "readTime": "5 min",
+      "category": "workwear",
+      "categoryLabel": "Workwear",
+      "storyType": "Historia",
+      "tags": [
+        "Camisas de trabajo",
+        "Chambray",
+        "Cadeneta",
+        "The Rite Stuff",
+        "Iron Heart",
+        "Headlight",
+        "Benzak"
+      ],
+      "heroImage": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/dos-hilillos-camisa/e608b5c224cf33a5c31f26e415bb9e5d0d45fe0dfa32a6b1b0978383d4b4519d.jpg",
+      "heroAlt": "Dos cadenetas claras cuelgan del costado de una camisa vaquera sobre el pantalón negro, a la altura de la muñeca.",
+      "socialCrop": {
+        "left": 390,
+        "top": 684,
+        "width": 1520,
+        "height": 798
+      },
+      "heroLayout": "portrait-right",
+      "relatedSlugs": [
+        "ferrocarril-ropa-de-trabajo",
+        "chambray-y-fatiga",
+        "algodon-sarga-denim-canvas-duck-chambray",
+        "denim-japones-y-mito-americano"
+      ],
+      "resolvedRelatedSlugs": [
+        "ferrocarril-ropa-de-trabajo",
+        "chambray-y-fatiga",
+        "algodon-sarga-denim-canvas-duck-chambray",
+        "denim-japones-y-mito-americano"
+      ],
+      "featured": false,
+      "sections": [
+        {
+          "id": "entre-una-camisa-y-la-siguiente",
+          "title": "Entre una camisa y la siguiente",
+          "level": 2
+        },
+        {
+          "id": "el-lio-del-otro-costado",
+          "title": "El lío del otro costado",
+          "level": 2
+        },
+        {
+          "id": "una-pulgada-menos",
+          "title": "Una pulgada menos",
+          "level": 2
+        }
+      ],
+      "sourcePath": "content/articles/dos-hilillos-camisa/post.mdx"
+    },
     "ferrocarril-ropa-de-trabajo": {
       "slug": "ferrocarril-ropa-de-trabajo",
       "popularityId": "ferrocarril-ropa-de-trabajo",
@@ -1793,6 +1855,7 @@ export const contentManifest = {
     }
   },
   "articleByPopularityId": {
+    "dos-hilillos-camisa": "dos-hilillos-camisa",
     "ferrocarril-ropa-de-trabajo": "ferrocarril-ropa-de-trabajo",
     "guia-cazadoras-militares": "guia-cazadoras-militares",
     "yellowstone-viste-autoridad": "yellowstone-serie-menswear",
@@ -1825,6 +1888,7 @@ export const contentManifest = {
   },
   "articlesByCategory": {
     "workwear": [
+      "dos-hilillos-camisa",
       "ferrocarril-ropa-de-trabajo",
       "carpenter-chef-painter-fatigue-pierna-recta",
       "sashiko-reparacion-textil-y-menswear",
@@ -1871,6 +1935,7 @@ export const contentManifest = {
       "donegal-tweed-neps-y-cultura-textil"
     ],
     "Historia": [
+      "dos-hilillos-camisa",
       "ferrocarril-ropa-de-trabajo",
       "sashiko-reparacion-textil-y-menswear",
       "denim-japones-y-mito-americano",

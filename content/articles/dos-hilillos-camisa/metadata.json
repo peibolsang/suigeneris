@@ -1,0 +1,34 @@
+{
+  "title": "No me arregle usted la camisa, que me la estropea",
+  "slug": "dos-hilillos-camisa",
+  "popularityId": "dos-hilillos-camisa",
+  "excerpt": "Donde yo vi una costura a medio rematar, el chico de la tienda vio un distintivo de calidad. Lo curioso es el trabajo que se toman en algunas fábricas para que parezca que a alguien se le ha olvidado cortar dos hilillos.",
+  "publishedAt": "2026-12-13",
+  "readTime": "5 min",
+  "category": "workwear",
+  "storyType": "Historia",
+  "tags": [
+    "Camisas de trabajo",
+    "Chambray",
+    "Cadeneta",
+    "The Rite Stuff",
+    "Iron Heart",
+    "Headlight",
+    "Benzak"
+  ],
+  "heroImage": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/dos-hilillos-camisa/e608b5c224cf33a5c31f26e415bb9e5d0d45fe0dfa32a6b1b0978383d4b4519d.jpg",
+  "heroAlt": "Dos cadenetas claras cuelgan del costado de una camisa vaquera sobre el pantalón negro, a la altura de la muñeca.",
+  "heroLayout": "portrait-right",
+  "socialCrop": {
+    "left": 390,
+    "top": 684,
+    "width": 1520,
+    "height": 798
+  },
+  "relatedSlugs": [
+    "ferrocarril-ropa-de-trabajo",
+    "chambray-y-fatiga",
+    "algodon-sarga-denim-canvas-duck-chambray",
+    "denim-japones-y-mito-americano"
+  ]
+}
