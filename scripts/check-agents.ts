@@ -59,8 +59,8 @@ async function check() {
     const a = await get(path, first);
     const b = await get(path, second);
     const [html, md] = i % 2 ? [a, b] : [b, a];
-    if (!html.headers.get("vary")?.split(/,\s*/).includes("Accept")) missingVary++;
-    assert.match(md.headers.get("vary") ?? "", /\bAccept\b/i);
+    if (!html.headers.get("vary")?.toLowerCase().split(/,\s*/).includes("accept")) missingVary++;
+    assert.ok(md.headers.get("vary")?.toLowerCase().split(/,\s*/).includes("accept"), path);
     assert.ok(html.body.includes('type="text/markdown" href="' + base + markdownPath(path) + '"'), path);
     assert.ok(md.body.includes("canonical: " + JSON.stringify(base + path)), path);
     assert.ok(md.body.includes("endpoint: " + JSON.stringify(resources.search)), path);

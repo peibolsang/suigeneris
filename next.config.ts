@@ -15,8 +15,6 @@ const nextConfig: NextConfig = {
           ].join(", "),
         }],
       },
-      ...["/", "/lecturas", "/populares", "/explorar/:slug?", "/categorias/:slug", "/articulos/:slug"]
-        .map((source) => ({ source, headers: [{ key: "Vary", value: "Accept" }] })),
     ];
   },
   async redirects() {
