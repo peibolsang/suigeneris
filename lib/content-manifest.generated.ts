@@ -6,6 +6,7 @@ export const contentManifest = {
     "dos-hilillos-camisa",
     "ferrocarril-ropa-de-trabajo",
     "guia-cazadoras-militares",
+    "las-zapatillas-de-steve-jobs",
     "yellowstone-serie-menswear",
     "carpenter-chef-painter-fatigue-pierna-recta",
     "sashiko-reparacion-textil-y-menswear",
@@ -38,7 +39,7 @@ export const contentManifest = {
     "dos-hilillos-camisa",
     "ferrocarril-ropa-de-trabajo",
     "guia-cazadoras-militares",
-    "yellowstone-serie-menswear"
+    "las-zapatillas-de-steve-jobs"
   ],
   "featuredArticleSlug": "chore-coat-workwear-fundacional",
   "articleBySlug": {
@@ -338,6 +339,75 @@ export const contentManifest = {
         }
       ],
       "sourcePath": "content/articles/guia-cazadoras-militares/post.mdx"
+    },
+    "las-zapatillas-de-steve-jobs": {
+      "slug": "las-zapatillas-de-steve-jobs",
+      "popularityId": "local-992",
+      "title": "Las zapatillas de Steve Jobs",
+      "excerpt": "El día que Steve Jobs presentó el iPhone llevaba unas 991. Para ver bien las 992 hay que esperar al iPad y, sobre todo, a que Jobs se siente.",
+      "publishedAt": "2026-12-13",
+      "publishedLabel": "13 dic 2026",
+      "readTime": "12 min",
+      "category": "elevated-casual",
+      "categoryLabel": "Elevated Casual",
+      "storyType": "Iconos",
+      "tags": [
+        "Steve Jobs",
+        "New Balance 992",
+        "New Balance 991",
+        "Levi’s 501",
+        "Issey Miyake",
+        "Sneakers",
+        "Denim",
+        "Normcore",
+        "Elevated Casual"
+      ],
+      "heroImage": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/las-zapatillas-de-steve-jobs/bb41c411b0ac88bba41a63bb3b0f38d35479598a0296cada5859c3501a81f13a.jpg",
+      "heroAlt": "Un par de New Balance 992 grises apoyadas en un iMac, con unas gafas redondas sobre la mesa.",
+      "relatedSlugs": [
+        "german-army-trainers",
+        "aaron-levine-elegancia-casual",
+        "wrangler-13mwz-icono-vaquero"
+      ],
+      "resolvedRelatedSlugs": [
+        "german-army-trainers",
+        "aaron-levine-elegancia-casual",
+        "wrangler-13mwz-icono-vaquero"
+      ],
+      "featured": false,
+      "sections": [
+        {
+          "id": "cien-dolares-por-unas-zapatillas-grises",
+          "title": "Cien dólares por unas zapatillas grises",
+          "level": 2
+        },
+        {
+          "id": "a-papa-le-gustaban-antes",
+          "title": "A papá le gustaban antes",
+          "level": 2
+        },
+        {
+          "id": "lo-que-tapa-el-bajo-del-vaquero",
+          "title": "Lo que tapa el bajo del vaquero",
+          "level": 2
+        },
+        {
+          "id": "un-chaleco-para-cada-empleado-de-apple",
+          "title": "Un chaleco para cada empleado de Apple",
+          "level": 2
+        },
+        {
+          "id": "una-decision-menos-cada-manana",
+          "title": "Una decisión menos cada mañana",
+          "level": 2
+        },
+        {
+          "id": "para-el-resto-de-mi-vida",
+          "title": "Para el resto de mi vida",
+          "level": 2
+        }
+      ],
+      "sourcePath": "content/articles/las-zapatillas-de-steve-jobs/post.mdx"
     },
     "yellowstone-serie-menswear": {
       "slug": "yellowstone-serie-menswear",
@@ -1858,6 +1928,7 @@ export const contentManifest = {
     "dos-hilillos-camisa": "dos-hilillos-camisa",
     "ferrocarril-ropa-de-trabajo": "ferrocarril-ropa-de-trabajo",
     "guia-cazadoras-militares": "guia-cazadoras-militares",
+    "local-992": "las-zapatillas-de-steve-jobs",
     "yellowstone-viste-autoridad": "yellowstone-serie-menswear",
     "carpenter-chef-painter-fatigue-pierna-recta": "carpenter-chef-painter-fatigue-pierna-recta",
     "sashiko-reparacion-textil-y-menswear": "sashiko-reparacion-textil-y-menswear",
@@ -1913,6 +1984,7 @@ export const contentManifest = {
       "g1-leather-jacket"
     ],
     "elevated-casual": [
+      "las-zapatillas-de-steve-jobs",
       "aaron-levine-elegancia-casual",
       "sudaderas-crewneck-triangulo-cuello",
       "champion-reverse-weave-hoodies",
@@ -1948,6 +2020,7 @@ export const contentManifest = {
       "tartanes-de-casas-barbour-baracuta-y-otras"
     ],
     "Iconos": [
+      "las-zapatillas-de-steve-jobs",
       "yellowstone-serie-menswear",
       "chore-coat-workwear-fundacional",
       "m65-legado-civil",

@@ -71,20 +71,34 @@ export default function RootLayout({
           <SiteHeader />
           {children}
           <footer className="mt-24 border-t border-[var(--line-strong)] px-2 py-8 text-sm text-[var(--muted)]">
-            <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+            <div className="grid gap-6 leading-relaxed md:grid-cols-2 md:gap-12">
               <div>
                 <p className="font-sans text-[0.72rem] uppercase tracking-[0.28em] text-[var(--accent)]">
                   Sui géneris
                 </p>
-                <p className="mt-2 max-w-xl text-balance">
-                  Un archivo vivo sobre prendas, tejidos e imaginarios del
-                  vestir masculino.
+                <p className="mt-2 max-w-xl text-pretty">
+                  Somos una publicación independiente y sin ánimo de lucro
+                  dedicada a divulgar la cultura, la historia y el diseño de la
+                  indumentaria masculina.
                 </p>
               </div>
-              <p className="max-w-md text-balance md:text-right">
-                Workwear, Americana, militaria, Ivy y elegancia casual
-                estudiados desde la historia material y la cultura visual.
-              </p>
+              <div className="max-w-xl md:justify-self-end">
+                <p className="font-sans text-[0.72rem] uppercase tracking-[0.28em] text-[var(--accent)]">
+                  Créditos de las imágenes
+                </p>
+                <p className="mt-2 text-pretty">
+                  Los derechos sobre las imágenes pertenecen a sus respectivos
+                  autores y titulares. Para solicitar la retirada de una imagen
+                  o corregir su atribución, escríbenos a{" "}
+                  <a
+                    href="https://www.instagram.com/suigeneris.es/"
+                    className="text-[var(--accent)] underline underline-offset-4 hover:text-[var(--foreground)] focus-visible:outline-2 focus-visible:outline-offset-4"
+                  >
+                    @suigeneris.es
+                  </a>{" "}
+                  en Instagram.
+                </p>
+              </div>
             </div>
           </footer>
         </div>

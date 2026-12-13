@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "images": [
+    {
+      "originalName": "cover.jpg",
+      "sha256": "bb41c411b0ac88bba41a63bb3b0f38d35479598a0296cada5859c3501a81f13a",
+      "pathname": "suigeneris/articles/las-zapatillas-de-steve-jobs/bb41c411b0ac88bba41a63bb3b0f38d35479598a0296cada5859c3501a81f13a.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 108672,
+      "width": 1100,
+      "height": 733,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/las-zapatillas-de-steve-jobs/bb41c411b0ac88bba41a63bb3b0f38d35479598a0296cada5859c3501a81f13a.jpg"
+    },
+    {
+      "originalName": "ipad.jpg",
+      "sha256": "64e6d52ab2f8eefb0e9ab04497e5135c01a10d25fa48a5f982d0d315b43a7ff1",
+      "pathname": "suigeneris/articles/las-zapatillas-de-steve-jobs/64e6d52ab2f8eefb0e9ab04497e5135c01a10d25fa48a5f982d0d315b43a7ff1.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 1005191,
+      "width": 1437,
+      "height": 961,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/las-zapatillas-de-steve-jobs/64e6d52ab2f8eefb0e9ab04497e5135c01a10d25fa48a5f982d0d315b43a7ff1.jpg"
+    },
+    {
+      "originalName": "gris.jpg",
+      "sha256": "39fa4c84205a6f07bae0877e50d5af5a748ec353d95af0a11f0ad0c1853fd974",
+      "pathname": "suigeneris/articles/las-zapatillas-de-steve-jobs/39fa4c84205a6f07bae0877e50d5af5a748ec353d95af0a11f0ad0c1853fd974.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 113708,
+      "width": 1100,
+      "height": 735,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/las-zapatillas-de-steve-jobs/39fa4c84205a6f07bae0877e50d5af5a748ec353d95af0a11f0ad0c1853fd974.jpg"
+    },
+    {
+      "originalName": "both.jpg",
+      "sha256": "40bfe9c1c8e0f86929a24abbd1c8c98531766f82bb193313189ba36dc3498e28",
+      "pathname": "suigeneris/articles/las-zapatillas-de-steve-jobs/40bfe9c1c8e0f86929a24abbd1c8c98531766f82bb193313189ba36dc3498e28.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 1355113,
+      "width": 3000,
+      "height": 4500,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/las-zapatillas-de-steve-jobs/40bfe9c1c8e0f86929a24abbd1c8c98531766f82bb193313189ba36dc3498e28.jpg"
+    },
+    {
+      "originalName": "key4.jpg",
+      "sha256": "5ae7b41fd0e624eaa0b33ad6a09cea73f4a475dfbe88cb843c1673f6b3c7a8aa",
+      "pathname": "suigeneris/articles/las-zapatillas-de-steve-jobs/5ae7b41fd0e624eaa0b33ad6a09cea73f4a475dfbe88cb843c1673f6b3c7a8aa.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 3262961,
+      "width": 3380,
+      "height": 2254,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/las-zapatillas-de-steve-jobs/5ae7b41fd0e624eaa0b33ad6a09cea73f4a475dfbe88cb843c1673f6b3c7a8aa.jpg"
+    },
+    {
+      "originalName": "davis.jpg",
+      "sha256": "3336ac44db66a1f77117ea15b566ec90333b281bccdfc29c440acdc4dbcef15e",
+      "pathname": "suigeneris/articles/las-zapatillas-de-steve-jobs/3336ac44db66a1f77117ea15b566ec90333b281bccdfc29c440acdc4dbcef15e.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 2169022,
+      "width": 2341,
+      "height": 3500,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/las-zapatillas-de-steve-jobs/3336ac44db66a1f77117ea15b566ec90333b281bccdfc29c440acdc4dbcef15e.jpg"
+    },
+    {
+      "originalName": "key0.jpg",
+      "sha256": "68d37a6df89d7d0f90385fdd06910bd1fcfe57fe6f0ded3256cde03dff0edfb1",
+      "pathname": "suigeneris/articles/las-zapatillas-de-steve-jobs/68d37a6df89d7d0f90385fdd06910bd1fcfe57fe6f0ded3256cde03dff0edfb1.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 2144683,
+      "width": 2091,
+      "height": 2765,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/las-zapatillas-de-steve-jobs/68d37a6df89d7d0f90385fdd06910bd1fcfe57fe6f0ded3256cde03dff0edfb1.jpg"
+    },
+    {
+      "originalName": "suit.jpg",
+      "sha256": "f85344d6acac8db015660ad346302c791f3745046a8f8063f70c1664904c6aa0",
+      "pathname": "suigeneris/articles/las-zapatillas-de-steve-jobs/f85344d6acac8db015660ad346302c791f3745046a8f8063f70c1664904c6aa0.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 204607,
+      "width": 1024,
+      "height": 683,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/las-zapatillas-de-steve-jobs/f85344d6acac8db015660ad346302c791f3745046a8f8063f70c1664904c6aa0.jpg"
+    }
+  ]
+}
