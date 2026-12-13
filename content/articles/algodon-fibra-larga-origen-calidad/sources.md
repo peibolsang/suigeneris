@@ -44,3 +44,13 @@ No se extrapolan garantías de duración, finura, resistencia al fuego, protecci
 - Cuerpo compilado con `compileMDX` y `remark-gfm`.
 - Comparación con copia previa: fotografías y metadatos protegidos conservados; cambios limitados a la introducción, sección Foxfibre, excerpt, grafía de la etiqueta y tiempo de lectura.
 - Pase de `human-writing` sobre la ampliación; tiempo actualizado a 11 minutos con el criterio editorial de 200 palabras por minuto.
+
+## Revisión del 13 de diciembre de 2026
+
+[Lecturas y comprobaciones de esta edición](../../../docs/editorial-review/2026-12-13/textiles-sources.md) y [registro de investigación de la pieza](../../../docs/editorial-review/2026-10-18/textiles-culture-sources.md#algodon-fibra-larga-origen-calidad). Se mantienen los límites de atribución que constan en ambos registros.
+
+## Retrato de portada
+
+[MN Inter-Fashion, comunicado sobre la conferencia de Sally Fox, 27 de junio de 2025](https://prtimes.jp/main/html/rd/p/000000131.000024743.html). La [fotografía de apertura](https://prcdn.freetls.fastly.net/release_image/24743/131/24743-131-03feed3a21e4fdb4b6a81055f0908342-3872x2592.jpg) muestra a Fox con sombrero de paja. El comunicado no identifica al fotógrafo. Uso informativo según las [condiciones de PR TIMES](https://prtimes.jp/main/html/kiyaku), sección 報道規約, artículo 3.
+
+La ilustración anterior se conserva en «Siete años para sacar el color del invernadero», con su indicación de imagen generada con IA.

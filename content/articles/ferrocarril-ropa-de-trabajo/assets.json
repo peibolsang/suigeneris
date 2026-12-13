@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "images": [
+    {
+      "originalName": "w1a34599.jpg",
+      "sha256": "32c8a046085dadda2861e7121ca5071e59e93a0a704ff570ec5a30a0499aa822",
+      "pathname": "suigeneris/articles/ferrocarril-ropa-de-trabajo/32c8a046085dadda2861e7121ca5071e59e93a0a704ff570ec5a30a0499aa822.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 221826,
+      "width": 1024,
+      "height": 798,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/ferrocarril-ropa-de-trabajo/32c8a046085dadda2861e7121ca5071e59e93a0a704ff570ec5a30a0499aa822.jpg"
+    },
+    {
+      "originalName": "w1a34701.jpg",
+      "sha256": "e821772bd030f2f75020300bfa9a3069d9813b1255f87ef0559862b3d254889b",
+      "pathname": "suigeneris/articles/ferrocarril-ropa-de-trabajo/e821772bd030f2f75020300bfa9a3069d9813b1255f87ef0559862b3d254889b.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 276688,
+      "width": 796,
+      "height": 1024,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/ferrocarril-ropa-de-trabajo/e821772bd030f2f75020300bfa9a3069d9813b1255f87ef0559862b3d254889b.jpg"
+    },
+    {
+      "originalName": "erie.jpg",
+      "sha256": "02c0a382bc9b535e1110d4d3500318d94bb658d6fe9c7b1a11afbc07c0ec7ba2",
+      "pathname": "suigeneris/articles/ferrocarril-ropa-de-trabajo/02c0a382bc9b535e1110d4d3500318d94bb658d6fe9c7b1a11afbc07c0ec7ba2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 3198881,
+      "width": 3885,
+      "height": 6125,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/ferrocarril-ropa-de-trabajo/02c0a382bc9b535e1110d4d3500318d94bb658d6fe9c7b1a11afbc07c0ec7ba2.jpg"
+    },
+    {
+      "originalName": "shirt.png",
+      "sha256": "a03507db3ec3451d4b556d1d759e276bf016a13a14328d1d64e78f1e98603bf3",
+      "pathname": "suigeneris/articles/ferrocarril-ropa-de-trabajo/a03507db3ec3451d4b556d1d759e276bf016a13a14328d1d64e78f1e98603bf3.png",
+      "contentType": "image/png",
+      "bytes": 3742481,
+      "width": 1184,
+      "height": 1738,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/ferrocarril-ropa-de-trabajo/a03507db3ec3451d4b556d1d759e276bf016a13a14328d1d64e78f1e98603bf3.png"
+    },
+    {
+      "originalName": "patent.jpg",
+      "sha256": "28a8c04854a6c6b1561057d2401bded8dc2374a7e32b5918d891188591988074",
+      "pathname": "suigeneris/articles/ferrocarril-ropa-de-trabajo/28a8c04854a6c6b1561057d2401bded8dc2374a7e32b5918d891188591988074.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 113802,
+      "width": 1056,
+      "height": 1550,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/ferrocarril-ropa-de-trabajo/28a8c04854a6c6b1561057d2401bded8dc2374a7e32b5918d891188591988074.jpg"
+    },
+    {
+      "originalName": "bib11.jpg",
+      "sha256": "9ec0c2de5cb00d8bfede60180cfda37f56c1662425cf359158ca5028c6941094",
+      "pathname": "suigeneris/articles/ferrocarril-ropa-de-trabajo/9ec0c2de5cb00d8bfede60180cfda37f56c1662425cf359158ca5028c6941094.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 202539,
+      "width": 600,
+      "height": 700,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/ferrocarril-ropa-de-trabajo/9ec0c2de5cb00d8bfede60180cfda37f56c1662425cf359158ca5028c6941094.jpg"
+    },
+    {
+      "originalName": "hearts.jpg",
+      "sha256": "649258a16482451749b2818beda05451b2540c8bdc8a20f50f5453c9fa2ed9cc",
+      "pathname": "suigeneris/articles/ferrocarril-ropa-de-trabajo/649258a16482451749b2818beda05451b2540c8bdc8a20f50f5453c9fa2ed9cc.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 133146,
+      "width": 1045,
+      "height": 699,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/ferrocarril-ropa-de-trabajo/649258a16482451749b2818beda05451b2540c8bdc8a20f50f5453c9fa2ed9cc.jpg"
+    },
+    {
+      "originalName": "toy.jpg",
+      "sha256": "6a718f3af22178126f2311ae2282fc6adb54da74f5e8688a60213d8a9b3774a9",
+      "pathname": "suigeneris/articles/ferrocarril-ropa-de-trabajo/6a718f3af22178126f2311ae2282fc6adb54da74f5e8688a60213d8a9b3774a9.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 59983,
+      "width": 570,
+      "height": 665,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/ferrocarril-ropa-de-trabajo/6a718f3af22178126f2311ae2282fc6adb54da74f5e8688a60213d8a9b3774a9.jpg"
+    },
+    {
+      "originalName": "wip.jpg",
+      "sha256": "2533a6abb0ea34ce1ced1584d283e8096ca1b5bd54c49a93a1286a5b7d5a1a91",
+      "pathname": "suigeneris/articles/ferrocarril-ropa-de-trabajo/2533a6abb0ea34ce1ced1584d283e8096ca1b5bd54c49a93a1286a5b7d5a1a91.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 415828,
+      "width": 2000,
+      "height": 3000,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/ferrocarril-ropa-de-trabajo/2533a6abb0ea34ce1ced1584d283e8096ca1b5bd54c49a93a1286a5b7d5a1a91.jpg"
+    }
+  ]
+}

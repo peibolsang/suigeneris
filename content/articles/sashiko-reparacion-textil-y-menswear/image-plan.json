@@ -10,33 +10,43 @@
   "images": [
     {
       "file": "sashiko.jpg",
-      "section": "Una costura puede reforzar y decorar a la vez",
+      "section": "Todo un monstruo en el forro",
       "alt": "Puntadas claras y verdes formando un motivo geométrico sobre tela azul.",
-      "paragraph": 1,
+      "paragraph": 4,
       "referenceKey": "sashiko",
       "source": "Pinterest",
       "sha256": "3fcf31991ceccc51da928c5ea47c74d2d4bbc65106ebeb13d775bd42df9d83ee",
-      "reason": "Permite observar puntadas claras y verdes formando un motivo geométrico sobre tela azul junto al pasaje «Una costura puede reforzar y decorar a la vez»."
+      "reason": "Permite observar puntadas claras y verdes formando un motivo geométrico sobre tela azul junto al pasaje «Todo un monstruo en el forro»."
     },
     {
       "file": "shirt.jpg",
-      "section": "De la cultura del remiendo a la moda",
+      "section": "Parece bordado, pero sale del telar",
       "alt": "Camisa azul oscura con superficie de relieve regular y dos bolsillos con tapeta.",
-      "paragraph": 2,
+      "paragraph": 1,
       "referenceKey": "shirt",
       "source": "corlection.com",
       "sha256": "1af1df82b658866e67886d083804c9a8eb2cccc42aa0a64276e7f16b3fcddd17",
-      "reason": "Permite observar camisa azul oscura con superficie de relieve regular y dos bolsillos con tapeta junto al pasaje «De la cultura del remiendo a la moda»."
+      "reason": "Permite observar camisa azul oscura con superficie de relieve regular y dos bolsillos con tapeta junto al pasaje «Parece bordado, pero sale del telar»."
     },
     {
       "file": "gals.webp",
-      "section": "Un caso contemporáneo: Sashiko Gals",
+      "section": "__intro__",
       "alt": "Zapatillas y muñecos cubiertos con piezas de tela y puntadas visibles.",
-      "paragraph": 2,
+      "paragraph": 3,
       "referenceKey": "gals",
       "source": "KUON Tokyo",
       "sha256": "48a3c85bc27fd616003dce7ad57aafb36a91fce981c8c61347cc17252c583601",
-      "reason": "Permite observar zapatillas y muñecos cubiertos con piezas de tela y puntadas visibles junto al pasaje «Un caso contemporáneo: Sashiko Gals»."
+      "reason": "Permite observar zapatillas y muñecos cubiertos con piezas de tela y puntadas visibles junto al pasaje «Introducción»."
+    },
+    {
+      "file": "sashiko-gals.jpg",
+      "section": "En Ōtsuchi escasean los encargos",
+      "alt": "Siete artesanas de Sashiko Gals posan en el puerto con zapatillas y muñecos bordados en las manos.",
+      "paragraph": 4,
+      "referenceKey": "sashiko-gals",
+      "source": "MOONSHOT Co., Ltd., vía PR TIMES",
+      "sha256": "9e7f963681c0e2471936f20954f250d6433b96657b774ccb4a9f073d1106c2c1",
+      "reason": "El retrato reúne a las artesanas con sus trabajos justo después del párrafo que cuenta cómo nació Sashiko Gals."
     }
   ],
   "excluded": [
@@ -49,6 +59,6 @@
     }
   ],
   "version": 1,
-  "referencesSha256": "a6c9444e33e36c52bcc153a46bc1c0dde43468586124fc76c8a9324b045ef257",
+  "referencesSha256": "707fe95394dd6c6106371234f3c3a92448c8fea52cff5be46d54c2b8eb211f9f",
   "unusedReferences": []
 }

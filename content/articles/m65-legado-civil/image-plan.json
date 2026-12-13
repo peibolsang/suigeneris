@@ -10,33 +10,33 @@
   "images": [
     {
       "file": "parts.webp",
-      "section": "Hay distintas M-65 dentro del mismo nombre",
+      "section": "Una capucha hace de cuello",
       "alt": "Diagrama de una chaqueta de cuatro bolsillos con anotaciones sobre cuello, cierres y ajustes.",
-      "paragraph": 1,
+      "paragraph": 2,
       "referenceKey": "parts",
       "source": "Heddels.com",
       "sha256": "1d0dfcae077690274f5057c9973a0e64859378b642abd9170d12c3157420284d",
-      "reason": "Permite observar diagrama de una chaqueta de cuatro bolsillos con anotaciones sobre cuello, cierres y ajustes junto al pasaje «Hay distintas M-65 dentro del mismo nombre»."
+      "reason": "El diagrama sitúa los ajustes, los cierres y el alojamiento de la capucha."
     },
     {
       "file": "m65.webp",
-      "section": "El excedente y el cine le dieron otras lecturas",
+      "section": "Desde el asiento de atrás",
       "alt": "Chaqueta verde de cuatro bolsillos con pañuelo y gorro de punto.",
       "paragraph": 3,
       "referenceKey": "m65",
       "source": "via Derek Guy on X",
       "sha256": "562296b264348cac84a4024bea1ca71f8a77b18e835607368203da8f67c62f20",
-      "reason": "Permite observar chaqueta verde de cuatro bolsillos con pañuelo y gorro de punto junto al pasaje «El excedente y el cine le dieron otras lecturas»."
+      "reason": "La combinación con gorro de punto y pañuelo muestra cómo cambia el aspecto del cuello fuera del uniforme."
     },
     {
       "file": "another.jpeg",
-      "section": "Probarla con la ropa que va debajo",
+      "section": "En defensa del hueco",
       "alt": "Chaqueta verde abierta sobre camisa y corbata, con pantalón gris y sombrero.",
-      "paragraph": 4,
+      "paragraph": 2,
       "referenceKey": "another",
       "source": "Derek Guy on X",
       "sha256": "2ce1ddf66200307cb09003d106bb77d693cb654e644237243ef61a2f2c958059",
-      "reason": "Permite observar chaqueta verde abierta sobre camisa y corbata, con pantalón gris y sombrero junto al pasaje «Probarla con la ropa que va debajo»."
+      "reason": "Camisa, corbata y pantalón gris ilustran la relación entre la chaqueta de campaña y la ropa formal."
     }
   ],
   "excluded": [],

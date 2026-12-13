@@ -9,34 +9,34 @@
   },
   "images": [
     {
+      "file": "william.jpg",
+      "section": "__intro__",
+      "alt": "Retrato en blanco y negro de un hombre con gafas.",
+      "paragraph": 4,
+      "referenceKey": "william",
+      "source": "Wikipedia",
+      "sha256": "7c8394ee47ddc733147d9acf661c95e9f2be2dbea46a6dc3434f00d1d6325f86",
+      "reason": "El retrato acompaña la entrada del novelista en la historia."
+    },
+    {
       "file": "jacket.webp",
-      "section": "El punto se ve cuando la chaqueta se mueve",
-      "alt": "Cazadora de vuelo verde con abertura frontal que deja ver su construcción interior.",
+      "section": "Lo que pesa una cremallera",
+      "alt": "Cazadora verde cerrada, con cortes en el delantero y la manga que dejan ver las capas interiores.",
       "paragraph": 1,
       "referenceKey": "jacket",
       "source": "Heddels.com",
       "sha256": "66d78fc63f40e9a368e17d806f77e31a0a4b1ec385c1045cede6473f3ceb11a8",
-      "reason": "Permite observar cazadora de vuelo verde con abertura frontal que deja ver su construcción interior junto al pasaje «El punto se ve cuando la chaqueta se mueve»."
-    },
-    {
-      "file": "william.jpg",
-      "section": "La MA-1 negra empezó como ficción",
-      "alt": "Retrato en blanco y negro de un hombre con gafas.",
-      "paragraph": 1,
-      "referenceKey": "william",
-      "source": "Wikipedia",
-      "sha256": "7c8394ee47ddc733147d9acf661c95e9f2be2dbea46a6dc3434f00d1d6325f86",
-      "reason": "Permite observar retrato en blanco y negro de un hombre con gafas junto al pasaje «La MA-1 negra empezó como ficción»."
+      "reason": "Los cortes permiten ver el espesor de las capas entre el nailon y el forro."
     },
     {
       "file": "jeans.jpg",
-      "section": "Cuánto archivo necesita una prenda cotidiana",
+      "section": "Gibson la prefiere un poco más larga",
       "alt": "Vaqueros oscuros de pierna recta con el bajo vuelto.",
-      "paragraph": 1,
+      "paragraph": 2,
       "referenceKey": "jeans",
       "source": "Self Edge (selfedge.com)",
       "sha256": "504ec6087efa190fa482b8e9e350d1ba231c90e338893d2f0882ab41406fbd2c",
-      "reason": "Permite observar vaqueros oscuros de pierna recta con el bajo vuelto junto al pasaje «Cuánto archivo necesita una prenda cotidiana»."
+      "reason": "El tiro del vaquero ofrece una referencia para imaginar dónde se apoyará la cazadora."
     }
   ],
   "excluded": [

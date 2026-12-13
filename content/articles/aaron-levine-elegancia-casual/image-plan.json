@@ -10,33 +10,33 @@
   "images": [
     {
       "file": "p1.jpg",
-      "section": "El volumen se construye con prendas corrientes",
+      "section": "De Polo a Armani sin salir de eBay",
       "alt": "Conjunto de chaqueta oscura, camisa de cuadros y pantalón amplio, con sandalias.",
-      "paragraph": 1,
+      "paragraph": 4,
       "referenceKey": "p1",
       "source": "Madmen magazine",
       "sha256": "5b043f2b2af05d7db74ed5d48c77d9b8c6bf0832479bcb1ce91558935d1cf2b2",
-      "reason": "Permite observar conjunto de chaqueta oscura, camisa de cuadros y pantalón amplio, con sandalias junto al pasaje «El volumen se construye con prendas corrientes»."
+      "reason": "Las sandalias rematan el recorrido visual que propone el párrafo."
     },
     {
       "file": "p3.avif",
-      "section": "Una paleta más tranquila",
+      "section": "Qué hacer con una americana de raya",
       "alt": "Americana oscura de raya sobre polo negro y vaqueros grises.",
-      "paragraph": 1,
+      "paragraph": 2,
       "referenceKey": "p3",
       "source": "Esquire magazine",
       "sha256": "e09896983033f969cba7e2a5420c7111003309e18d01fec3c72581d877e98a36",
-      "reason": "Permite observar americana oscura de raya sobre polo negro y vaqueros grises junto al pasaje «Una paleta más tranquila»."
+      "reason": "El polo negro y el vaquero gris permiten seguir la raya sin el contraste de una camisa blanca."
     },
     {
       "file": "p4.jpg",
-      "section": "Una preferencia que admite discusión",
+      "section": "Qué hacer con una americana de raya",
       "alt": "Cazadora y pantalón de denim de tonos distintos, con gorra y zapatos oscuros.",
-      "paragraph": 1,
+      "paragraph": 4,
       "referenceKey": "p4",
       "source": "Pinterest via Jason Ring",
       "sha256": "d19b1bffaf819a2de742b2d9173dc05c75ca40ac8259b07ab794a144f3ca47f4",
-      "reason": "Permite observar cazadora y pantalón de denim de tonos distintos, con gorra y zapatos oscuros junto al pasaje «Una preferencia que admite discusión»."
+      "reason": "La combinación de dos tonos de denim deja ver el ancho del pantalón sobre el zapato oscuro."
     }
   ],
   "excluded": [],

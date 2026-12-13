@@ -10,43 +10,43 @@
   "images": [
     {
       "file": "carpenter.avif",
-      "section": "Carpenter, una base para cargar y agacharse",
+      "section": "El carpenter, mejor de perfil",
       "alt": "Pantalón beige con paneles de refuerzo y bolsillos laterales, llevado con botas.",
       "paragraph": 1,
       "referenceKey": "carpenter",
       "source": "Carhartt WIP",
       "sha256": "6c8651baf67106dd6e08b67ac44036d9f7423eb9c001883ebf3b605791c9978f",
-      "reason": "Permite observar pantalón beige con paneles de refuerzo y bolsillos laterales, llevado con botas junto al pasaje «Carpenter, una base para cargar y agacharse»."
+      "reason": "Permite observar pantalón beige con paneles de refuerzo y bolsillos laterales, llevado con botas junto al pasaje «El carpenter, mejor de perfil»."
     },
     {
       "file": "chef.webp",
-      "section": "Chef, una cintura cómoda admite más de un tejido",
+      "section": "Con pantalones de cocinero por la calle",
       "alt": "Pantalón verde de bolsillos aplicados combinado con una sobrecamisa del mismo tono.",
-      "paragraph": 1,
+      "paragraph": 2,
       "referenceKey": "chef",
       "source": "Service Works",
       "sha256": "c9c2a79631154d5ba9fd8f76bda9fe4ec84340e732c1be52da9d6fc0f9c554ca",
-      "reason": "Permite observar pantalón verde de bolsillos aplicados combinado con una sobrecamisa del mismo tono junto al pasaje «Chef, una cintura cómoda admite más de un tejido»."
+      "reason": "Permite observar pantalón verde de bolsillos aplicados combinado con una sobrecamisa del mismo tono junto al pasaje «Con pantalones de cocinero por la calle»."
     },
     {
       "file": "painter.webp",
-      "section": "Painter, bolsillos de herramienta sobre algodón blanco",
+      "section": "Al pintor le sienta bien el blanco",
       "alt": "Pantalón blanco con manchas de pintura y bolsillos de herramienta.",
       "paragraph": 1,
       "referenceKey": "painter",
       "source": "Stan Ray",
       "sha256": "01297b57826e5e3a7dd8be212a6b337717542a4b9ab3a16ed858b6356e5d088c",
-      "reason": "Permite observar pantalón blanco con manchas de pintura y bolsillos de herramienta junto al pasaje «Painter, bolsillos de herramienta sobre algodón blanco»."
+      "reason": "Permite observar pantalón blanco con manchas de pintura y bolsillos de herramienta junto al pasaje «Al pintor le sienta bien el blanco»."
     },
     {
       "file": "fatigue.png",
-      "section": "Fatigue, grandes parches en un frente plano",
+      "section": "En un fatigue mandan los bolsillos delanteros",
       "alt": "Vistas delantera y trasera de un pantalón verde con anotaciones sobre sus bolsillos y pierna.",
       "paragraph": 1,
       "referenceKey": "fatigue",
       "source": "Heddels.com",
       "sha256": "08a1d622f8e063e8aff043a747f846197b09741c92e148a37796514f3d24d41f",
-      "reason": "Permite observar vistas delantera y trasera de un pantalón verde con anotaciones sobre sus bolsillos y pierna junto al pasaje «Fatigue, grandes parches en un frente plano»."
+      "reason": "Permite observar vistas delantera y trasera de un pantalón verde con anotaciones sobre sus bolsillos y pierna junto al pasaje «En un fatigue mandan los bolsillos delanteros»."
     }
   ],
   "excluded": [],

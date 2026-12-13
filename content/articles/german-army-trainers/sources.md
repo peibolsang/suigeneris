@@ -1,0 +1,6 @@
+# Notas de edición y fuentes
+
+- [Derek Guy, Five Sneakers for Summer, Put This On, 8 de julio de 2013](https://www.putthison.com/five-sneakers-for-summer-as-much-as-i-like-leather/). Leídos los precios y colores que usaba personalmente. Su relato de los hermanos Dassler es incompatible con la cronología de la zapatilla posterior.
+- [r/malefashionadvice, álbum de 2019](https://www.reddit.com/r/malefashionadvice/comments/bsvssz/mfa_wearing_german_army_trainers_gats_album/). Reproduce el comentario de jdbee del 14 de mayo de 2013 sobre la búsqueda en eBay y la talla. Los números corresponden a su experiencia.
+- [Kadeem Roper, Heddels, 26 de agosto de 2026](https://www.heddels.com/2026/08/history-of-the-gat-shoe/). Revisión posterior a la publicación original, aportada en la reedición. Leídos los apartados de autoría incierta, excedentes y Artisanal. El encuentro en Austria y los preparativos de 1999 se atribuyen al relato publicado, sin corroboración documental de la casa.
+- [Maison Margiela, Replica, variante verde](https://www.maisonmargiela.com/en-us/replica-sneakers-8056263646082.html). La descripción de la familia recoge la inspiración austriaca, la napa, el ante y la suela color miel. No demuestra el origen de todo el modelo militar.

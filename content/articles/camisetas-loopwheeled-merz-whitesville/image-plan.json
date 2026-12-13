@@ -10,33 +10,33 @@
   "images": [
     {
       "file": "machine.jpg",
-      "section": "Qué cambia en la máquina",
+      "section": "A dos velocidades en Wakayama",
       "alt": "Ilustración de dos máquinas circulares y sus bobinas de hilo.",
       "paragraph": 1,
       "referenceKey": "machine",
       "source": "Wikimedia Commons",
       "sha256": "2c836d194a2f7dec241863ca38f81e9e5ec2bbcb4a74828cf87ab61fe58eda40",
-      "reason": "Permite observar ilustración de dos máquinas circulares y sus bobinas de hilo junto al pasaje «Qué cambia en la máquina»."
+      "reason": "Permite observar ilustración de dos máquinas circulares y sus bobinas de hilo junto al pasaje «A dos velocidades en Wakayama»."
     },
     {
       "file": "loopwheel.webp",
-      "section": "El tubo tiene ventajas y también límites",
+      "section": "Busca la costura del costado",
       "alt": "Máquinas circulares con largos tubos de punto suspendidos.",
       "paragraph": 1,
       "referenceKey": "loopwheele",
       "source": "Standard & Strange",
       "sha256": "0fd8f727297872a91fd04c14e274c66fefcbeb2e4c3da77c4717d3fe3a2ff628",
-      "reason": "Permite observar máquinas circulares con largos tubos de punto suspendidos junto al pasaje «El tubo tiene ventajas y también límites»."
+      "reason": "Permite observar máquinas circulares con largos tubos de punto suspendidos junto al pasaje «Busca la costura del costado»."
     },
     {
       "file": "whitesville.jpg",
-      "section": "El cuello merece una prueba propia",
+      "section": "Volvamos al paquete de dos",
       "alt": "Cuello de una camiseta blanca con etiqueta Whitesville.",
-      "paragraph": 1,
+      "paragraph": 2,
       "referenceKey": "whitesville",
       "source": "Rivet and Hide",
       "sha256": "82daea496ccc360381af0d969da6b99fc86c7bdd9ff65e9f836f8a66939827a1",
-      "reason": "Permite observar cuello de una camiseta blanca con etiqueta Whitesville junto al pasaje «El cuello merece una prueba propia»."
+      "reason": "Permite observar cuello de una camiseta blanca con etiqueta Whitesville junto al pasaje «Volvamos al paquete de dos»."
     }
   ],
   "excluded": [],

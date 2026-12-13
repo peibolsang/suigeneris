@@ -3,6 +3,8 @@
 
 export const contentManifest = {
   "allArticleSlugs": [
+    "ferrocarril-ropa-de-trabajo",
+    "guia-cazadoras-militares",
     "yellowstone-serie-menswear",
     "carpenter-chef-painter-fatigue-pierna-recta",
     "sashiko-reparacion-textil-y-menswear",
@@ -32,24 +34,254 @@ export const contentManifest = {
     "woolrich-arctic-parka-frio-icono-civil"
   ],
   "latestArticleSlugs": [
+    "ferrocarril-ropa-de-trabajo",
+    "guia-cazadoras-militares",
     "yellowstone-serie-menswear",
-    "carpenter-chef-painter-fatigue-pierna-recta",
-    "sashiko-reparacion-textil-y-menswear",
-    "chore-coat-workwear-fundacional"
+    "carpenter-chef-painter-fatigue-pierna-recta"
   ],
   "featuredArticleSlug": "chore-coat-workwear-fundacional",
   "articleBySlug": {
+    "ferrocarril-ropa-de-trabajo": {
+      "slug": "ferrocarril-ropa-de-trabajo",
+      "popularityId": "ferrocarril-ropa-de-trabajo",
+      "title": "¿Qué hace un ojal sin botón en una camisa de trabajo?",
+      "excerpt": "Jack Dorsey y Roelof Botha ven la herencia del ferrocarril en el organigrama de la empresa moderna. En la ropa que llevamos a la oficina también quedan pistas, desde la camisa de The Rite Stuff hasta la Detroit de Carhartt.",
+      "publishedAt": "2026-12-13",
+      "publishedLabel": "13 dic 2026",
+      "readTime": "11 min",
+      "category": "workwear",
+      "categoryLabel": "Workwear",
+      "storyType": "Historia",
+      "tags": [
+        "Ferrocarril",
+        "Workwear",
+        "Carhartt",
+        "The Rite Stuff",
+        "Headlight",
+        "Wabash",
+        "Chambray"
+      ],
+      "heroImage": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/ferrocarril-ropa-de-trabajo/32c8a046085dadda2861e7121ca5071e59e93a0a704ff570ec5a30a0499aa822.jpg",
+      "heroAlt": "Un joven con gorra de trabajo y peto oscuro se asoma entre las piezas de una locomotora en un taller de Chicago.",
+      "relatedSlugs": [
+        "chore-coat-workwear-fundacional",
+        "chambray-y-fatiga",
+        "carpenter-chef-painter-fatigue-pierna-recta",
+        "algodon-sarga-denim-canvas-duck-chambray"
+      ],
+      "resolvedRelatedSlugs": [
+        "chore-coat-workwear-fundacional",
+        "chambray-y-fatiga",
+        "carpenter-chef-painter-fatigue-pierna-recta",
+        "algodon-sarga-denim-canvas-duck-chambray"
+      ],
+      "featured": false,
+      "sections": [
+        {
+          "id": "un-organigrama-con-forma-de-peral",
+          "title": "Un organigrama con forma de peral",
+          "level": 2
+        },
+        {
+          "id": "por-que-a-la-izquierda",
+          "title": "Por qué a la izquierda",
+          "level": 3
+        },
+        {
+          "id": "ensename-como-sacas-el-reloj",
+          "title": "Enséñame cómo sacas el reloj",
+          "level": 2
+        },
+        {
+          "id": "a-vuelta-de-correo-una-cinta-metrica",
+          "title": "A vuelta de correo, una cinta métrica",
+          "level": 2
+        },
+        {
+          "id": "acercate-a-la-raya",
+          "title": "Acércate a la raya",
+          "level": 3
+        },
+        {
+          "id": "y-la-detroit",
+          "title": "¿Y la Detroit?",
+          "level": 2
+        }
+      ],
+      "sourcePath": "content/articles/ferrocarril-ropa-de-trabajo/post.mdx"
+    },
+    "guia-cazadoras-militares": {
+      "slug": "guia-cazadoras-militares",
+      "popularityId": "guia-cazadoras-militares",
+      "title": "Cazadoras militares de Estados Unidos, una guía para no perderse entre siglas",
+      "excerpt": "Hay dos A-2 y solo una es de cuero. También hay dos M-65. Cómo distinguir más de treinta cazadoras y parkas estadounidenses y quién las reproduce hoy, de Good Wear a Buzz Rickson’s.",
+      "publishedAt": "2026-12-13",
+      "publishedLabel": "13 dic 2026",
+      "readTime": "24 min",
+      "category": "military-heritage",
+      "categoryLabel": "Military Heritage",
+      "storyType": "Lo Básico",
+      "tags": [
+        "Cazadoras militares",
+        "Militaria",
+        "A-2",
+        "G-1",
+        "MA-1",
+        "N-1",
+        "M-65",
+        "Field Jacket",
+        "Parkas"
+      ],
+      "heroImage": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/guia-cazadoras-militares/43cbd0ab2d33c6973cd0c19cc761b1731cf42895813d09a9b8b71e1c1f461b06.jpg",
+      "heroAlt": "Cinco hombres con distintas prendas de vuelo de invierno frente a un avión en Alaska en 1941.",
+      "relatedSlugs": [
+        "m65-legado-civil",
+        "g1-leather-jacket",
+        "n1-deck-jacket-y-version-rll",
+        "buzz-rickson-atencion-al-detalle"
+      ],
+      "resolvedRelatedSlugs": [
+        "m65-legado-civil",
+        "g1-leather-jacket",
+        "n1-deck-jacket-y-version-rll",
+        "buzz-rickson-atencion-al-detalle"
+      ],
+      "featured": false,
+      "sections": [
+        {
+          "id": "con-los-brazos-al-volante",
+          "title": "Con los brazos al volante",
+          "level": 2
+        },
+        {
+          "id": "a-1-y-a-2-del-boton-a-la-cremallera",
+          "title": "A-1 y A-2, del botón a la cremallera",
+          "level": 3
+        },
+        {
+          "id": "cincuenta-mil-cazadoras-y-una-cremallera-sospechosa",
+          "title": "Cincuenta mil cazadoras y una cremallera sospechosa",
+          "level": 3
+        },
+        {
+          "id": "y-si-nos-damos-la-vuelta-m-422-g-1-y-g-2",
+          "title": "¿Y si nos damos la vuelta? M-422, G-1 y G-2",
+          "level": 3
+        },
+        {
+          "id": "que-talla-gastaba-el-aviador",
+          "title": "¿Qué talla gastaba el aviador?",
+          "level": 3
+        },
+        {
+          "id": "como-te-sientas-con-tanto-borrego",
+          "title": "¿Cómo te sientas con tanto borrego?",
+          "level": 3
+        },
+        {
+          "id": "como-se-despeina-una-bomber",
+          "title": "Cómo se despeina una bomber",
+          "level": 2
+        },
+        {
+          "id": "b-10-y-b-15-sigue-el-lapiz",
+          "title": "B-10 y B-15, sigue el lápiz",
+          "level": 3
+        },
+        {
+          "id": "ma-1-y-l-2b-una-cuestion-de-relleno",
+          "title": "MA-1 y L-2B, una cuestión de relleno",
+          "level": 3
+        },
+        {
+          "id": "cwu-36p-y-cwu-45p-vuelven-los-picos",
+          "title": "CWU-36/P y CWU-45/P, vuelven los picos",
+          "level": 3
+        },
+        {
+          "id": "manos-en-los-bolsillos",
+          "title": "Manos en los bolsillos",
+          "level": 2
+        },
+        {
+          "id": "n-1-la-chaqueta-que-venia-con-pantalones",
+          "title": "N-1, la chaqueta que venía con pantalones",
+          "level": 3
+        },
+        {
+          "id": "a-2-de-cubierta-por-fin-un-bolsillo-arriba",
+          "title": "A-2 de cubierta, por fin un bolsillo arriba",
+          "level": 3
+        },
+        {
+          "id": "cuatro-bolsillos-y-un-domingo-libre",
+          "title": "Cuatro bolsillos y un domingo libre",
+          "level": 2
+        },
+        {
+          "id": "ike-y-tanker-dos-maneras-de-cortar-por-la-cintura",
+          "title": "Ike y tanker, dos maneras de cortar por la cintura",
+          "level": 3
+        },
+        {
+          "id": "m-50-y-m-51-mira-por-debajo-de-la-tapeta",
+          "title": "M-50 y M-51, mira por debajo de la tapeta",
+          "level": 3
+        },
+        {
+          "id": "m-65-donde-esta-la-capucha",
+          "title": "M-65, ¿dónde está la capucha?",
+          "level": 3
+        },
+        {
+          "id": "dos-parkas-para-una-vespa",
+          "title": "Dos parkas para una Vespa",
+          "level": 2
+        },
+        {
+          "id": "fishtail-de-la-m-48-a-los-mods",
+          "title": "Fishtail, de la M-48 a los mods",
+          "level": 3
+        },
+        {
+          "id": "n-2b-y-n-3b-una-cremallera-en-plena-coronilla",
+          "title": "N-2B y N-3B, una cremallera en plena coronilla",
+          "level": 3
+        },
+        {
+          "id": "dos-botones-a-la-vista",
+          "title": "Dos botones a la vista",
+          "level": 2
+        },
+        {
+          "id": "de-las-islas-del-pacifico-al-bolsillo-de-un-camara",
+          "title": "De las islas del Pacífico al bolsillo de un cámara",
+          "level": 3
+        },
+        {
+          "id": "una-camisa-con-cuatro-bolsillos-enormes",
+          "title": "Una camisa con cuatro bolsillos enormes",
+          "level": 3
+        },
+        {
+          "id": "quien-las-hace-hoy",
+          "title": "Quién las hace hoy",
+          "level": 2
+        }
+      ],
+      "sourcePath": "content/articles/guia-cazadoras-militares/post.mdx"
+    },
     "yellowstone-serie-menswear": {
       "slug": "yellowstone-serie-menswear",
       "popularityId": "yellowstone-viste-autoridad",
-      "title": "Yellowstone es, en el fondo, una serie de menswear",
-      "excerpt": "Chaquetas enceradas, vaqueros largos y sombreros costosos reparten trabajo y poder entre los personajes de Yellowstone. El vestuario tiene tanto que contar como sus marcas.",
+      "title": "Yellowstone es, en el fondo, una serie sobre menswear",
+      "excerpt": "Con Beth lleva un negro distinto del que usa con los vaqueros. Y para averiguar quién paga las nóminas del rancho basta con ver a quién le queda peor el traje.",
       "publishedAt": "2026-03-22",
       "publishedLabel": "22 mar 2026",
-      "readTime": "14 min",
+      "readTime": "13 min",
       "category": "vintage-americana",
       "categoryLabel": "Vintage Americana",
-      "storyType": "Opinión",
+      "storyType": "Iconos",
       "tags": [
         "Yellowstone",
         "Ropa del Oeste",
@@ -74,53 +306,38 @@ export const contentManifest = {
       "featured": false,
       "sections": [
         {
-          "id": "por-que-el-vestuario-funciona",
-          "title": "Por qué el vestuario funciona",
+          "id": "por-que-rip-wheeler-se-cambia-de-camisa",
+          "title": "Por qué Rip Wheeler se cambia de camisa",
           "level": 2
         },
         {
-          "id": "rip-wheeler-y-la-autoridad-de-ir-siempre-medio-enfadado",
-          "title": "Rip Wheeler y la autoridad de ir siempre medio enfadado",
+          "id": "el-lujo-de-llevar-un-traje-que-te-queda-regular",
+          "title": "El lujo de llevar un traje que te queda regular",
           "level": 2
         },
         {
-          "id": "kayce-dutton-y-la-mejor-chaqueta-de-transicion-de-toda-la-serie",
-          "title": "Kayce Dutton y la mejor chaqueta de transición de toda la serie",
+          "id": "limpia-sucia-y-todavia-mas-sucia",
+          "title": "Limpia, sucia y todavía más sucia",
           "level": 2
         },
         {
-          "id": "john-dutton-no-viste-como-un-ranchero-mas",
-          "title": "John Dutton no viste como un ranchero más",
+          "id": "quince-centimetros-de-pantalon",
+          "title": "Quince centímetros de pantalón",
           "level": 2
         },
         {
-          "id": "los-iconos-que-se-escapan-si-solo-miras-a-rip-y-kayce",
-          "title": "Los iconos que se escapan si solo miras a Rip y Kayce",
+          "id": "fuera-de-plano-los-artesanos",
+          "title": "Fuera de plano, los artesanos",
           "level": 2
         },
         {
-          "id": "beth-dutton-como-contraste-util",
-          "title": "Beth Dutton como contraste útil",
+          "id": "cuatro-hombres-a-la-puerta-del-rancho",
+          "title": "Cuatro hombres a la puerta del rancho",
           "level": 2
         },
         {
-          "id": "el-pantalon-la-bota-y-el-sombrero",
-          "title": "El pantalón, la bota y el sombrero",
-          "level": 2
-        },
-        {
-          "id": "lo-indigena-no-es-un-estampado-generico",
-          "title": "Lo indígena no es un estampado genérico",
-          "level": 2
-        },
-        {
-          "id": "la-etiqueta-en-pantalla-y-la-ropa-de-la-tienda",
-          "title": "La etiqueta en pantalla y la ropa de la tienda",
-          "level": 2
-        },
-        {
-          "id": "el-desgaste-tambien-se-fabrica",
-          "title": "El desgaste también se fabrica",
+          "id": "vaqueros-para-el-fin-de-semana",
+          "title": "Vaqueros para el fin de semana",
           "level": 2
         }
       ],
@@ -129,14 +346,14 @@ export const contentManifest = {
     "carpenter-chef-painter-fatigue-pierna-recta": {
       "slug": "carpenter-chef-painter-fatigue-pierna-recta",
       "popularityId": "carpenter-chef-painter-fatigue-pierna-recta",
-      "title": "Cuatro pantalones para empezar con el workwear",
-      "excerpt": "Carpenter, chef, painter y fatigue ofrecen cuatro maneras de empezar con el workwear. Comparar sus tejidos, cinturas y bolsillos ayuda a elegir sin perder de vista otras familias de pantalones de trabajo.",
+      "title": "Cuatro pantalones de trabajo para dar descanso a los vaqueros",
+      "excerpt": "Unos pantalones de pintor pasaron dos años al fondo de un armario por culpa de un espejo. A veces basta con cambiarles el bajo. Otras, interesa más probarse un carpenter, un chef o un fatigue.",
       "publishedAt": "2026-03-14",
       "publishedLabel": "14 mar 2026",
       "readTime": "10 min",
       "category": "workwear",
       "categoryLabel": "Workwear",
-      "storyType": "Variantes",
+      "storyType": "Cómo llevarlo",
       "tags": [
         "Workwear",
         "Carpenter Pants",
@@ -159,33 +376,28 @@ export const contentManifest = {
       "featured": false,
       "sections": [
         {
-          "id": "carpenter-una-base-para-cargar-y-agacharse",
-          "title": "Carpenter, una base para cargar y agacharse",
+          "id": "al-pintor-le-sienta-bien-el-blanco",
+          "title": "Al pintor le sienta bien el blanco",
           "level": 2
         },
         {
-          "id": "chef-una-cintura-comoda-admite-mas-de-un-tejido",
-          "title": "Chef, una cintura cómoda admite más de un tejido",
+          "id": "el-carpenter-mejor-de-perfil",
+          "title": "El carpenter, mejor de perfil",
           "level": 2
         },
         {
-          "id": "painter-bolsillos-de-herramienta-sobre-algodon-blanco",
-          "title": "Painter, bolsillos de herramienta sobre algodón blanco",
+          "id": "con-pantalones-de-cocinero-por-la-calle",
+          "title": "Con pantalones de cocinero por la calle",
           "level": 2
         },
         {
-          "id": "fatigue-grandes-parches-en-un-frente-plano",
-          "title": "Fatigue, grandes parches en un frente plano",
+          "id": "en-un-fatigue-mandan-los-bolsillos-delanteros",
+          "title": "En un fatigue mandan los bolsillos delanteros",
           "level": 2
         },
         {
-          "id": "otros-pantalones-que-amplian-la-seleccion",
-          "title": "Otros pantalones que amplían la selección",
-          "level": 2
-        },
-        {
-          "id": "elegir-por-el-uso-que-tendra-ahora",
-          "title": "Elegir por el uso que tendrá ahora",
+          "id": "los-vaqueros-siguen-en-la-percha",
+          "title": "Los vaqueros siguen en la percha",
           "level": 2
         }
       ],
@@ -194,8 +406,8 @@ export const contentManifest = {
     "sashiko-reparacion-textil-y-menswear": {
       "slug": "sashiko-reparacion-textil-y-menswear",
       "popularityId": "sashiko-reparacion-textil-y-menswear",
-      "title": "La belleza útil de una ropa reparada",
-      "excerpt": "Una chaqueta de bombero, un textil remendado y una prenda nueva pueden llevar sashiko. Mirar las capas y las puntadas permite distinguir protección, reparación y ornamento.",
+      "title": "Dos meses y medio para estrenar unas Nike",
+      "excerpt": "Hiroshi Ozawa llevó unas zapatillas intactas a las mujeres de Sashiko Gals. El encargo ayuda a entender qué tienen en común una chaqueta de bombero del siglo XIX y los remiendos de unos vaqueros.",
       "publishedAt": "2026-03-13",
       "publishedLabel": "13 mar 2026",
       "readTime": "8 min",
@@ -222,33 +434,28 @@ export const contentManifest = {
       "featured": false,
       "sections": [
         {
-          "id": "una-costura-puede-reforzar-y-decorar-a-la-vez",
-          "title": "Una costura puede reforzar y decorar a la vez",
+          "id": "todo-un-monstruo-en-el-forro",
+          "title": "Todo un monstruo en el forro",
           "level": 2
         },
         {
-          "id": "sashiko-no-es-boro",
-          "title": "Sashiko no es boro",
+          "id": "un-parche-encima-de-otro",
+          "title": "Un parche encima de otro",
           "level": 2
         },
         {
-          "id": "de-la-cultura-del-remiendo-a-la-moda",
-          "title": "De la cultura del remiendo a la moda",
+          "id": "parece-bordado-pero-sale-del-telar",
+          "title": "Parece bordado, pero sale del telar",
           "level": 2
         },
         {
-          "id": "apropiacion-admiracion-y-malentendido",
-          "title": "Apropiación, admiración y malentendido",
+          "id": "en-otsuchi-escasean-los-encargos",
+          "title": "En Ōtsuchi escasean los encargos",
           "level": 2
         },
         {
-          "id": "un-caso-contemporaneo-sashiko-gals",
-          "title": "Un caso contemporáneo: Sashiko Gals",
-          "level": 2
-        },
-        {
-          "id": "reparar-una-prenda-que-todavia-apetece-ponerse",
-          "title": "Reparar una prenda que todavía apetece ponerse",
+          "id": "hasta-que-cede-la-rodilla",
+          "title": "Hasta que cede la rodilla",
           "level": 2
         }
       ],
@@ -257,11 +464,11 @@ export const contentManifest = {
     "chore-coat-workwear-fundacional": {
       "slug": "chore-coat-workwear-fundacional",
       "popularityId": "chore-coat-workwear-fundacional",
-      "title": "Una chaqueta con sitio para trabajar",
-      "excerpt": "Los bolsillos, la holgura y el tejido explican cómo una chaqueta de faena encontró sitio junto al vaquero, el chino y la camisa de todos los días.",
+      "title": "La chaqueta azul de Bill Cunningham",
+      "excerpt": "En el Carnegie Hall bastaron una bicicleta y una chaqueta de faena para que todo Nueva York supiera a quién echaba de menos. ¿Qué tenía de particular aquella prenda tan corriente?",
       "publishedAt": "2026-03-10",
       "publishedLabel": "10 mar 2026",
-      "readTime": "4 min",
+      "readTime": "5 min",
       "category": "workwear",
       "categoryLabel": "Workwear",
       "storyType": "Iconos",
@@ -270,8 +477,8 @@ export const contentManifest = {
         "Chore Coat",
         "Denim"
       ],
-      "heroImage": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/chore-coat-workwear-fundacional/3469db7886c1d980f8ff773c7c427eac60f035ef95d93a92f9a74e1290be05b6.png",
-      "heroAlt": "Ilustración generada con IA de un hombre con chaqueta azul de trabajo junto a un banco de taller.",
+      "heroImage": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/chore-coat-workwear-fundacional/f6e1dce3be42ea7be5a1a1aca25e3d767393a9570d12f0897ab33226433fe2b7.jpg",
+      "heroAlt": "Bill Cunningham sonríe con la cámara al cuello y la chaqueta azul de faena ante una mujer que lleva a un niño en brazos.",
       "relatedSlugs": [
         "chambray-y-fatiga",
         "m65-legado-civil"
@@ -283,13 +490,18 @@ export const contentManifest = {
       "featured": true,
       "sections": [
         {
-          "id": "lo-que-hace-bien-la-chore-coat",
-          "title": "Lo que hace bien la chore coat",
+          "id": "un-azul-entre-muchos",
+          "title": "Un azul entre muchos",
           "level": 2
         },
         {
-          "id": "por-que-sigue-funcionando-hoy",
-          "title": "Por qué sigue funcionando hoy",
+          "id": "que-cabe-en-tres-bolsillos",
+          "title": "Qué cabe en tres bolsillos",
+          "level": 2
+        },
+        {
+          "id": "la-chaqueta-que-se-queda-puesta",
+          "title": "La chaqueta que se queda puesta",
           "level": 2
         }
       ],
@@ -298,11 +510,11 @@ export const contentManifest = {
     "algodon-fibra-larga-origen-calidad": {
       "slug": "algodon-fibra-larga-origen-calidad",
       "popularityId": "algodon-fibra-larga-origen-calidad",
-      "title": "No todo el algodón nace igual",
-      "excerpt": "Pima, Supima, Foxfibre® y algodón orgánico aportan datos distintos. La fibra, su procedencia y la hilatura permiten comprobar qué significa cada nombre en una prenda.",
+      "title": "Sally Fox siembra algodón de color caramelo",
+      "excerpt": "En una bolsa de papel había algodón color caramelo. Para hacer una camiseta con él, Sally Fox tuvo que resolver el mismo problema que preocupa a los mejores camiseros.",
       "publishedAt": "2026-03-07",
       "publishedLabel": "7 mar 2026",
-      "readTime": "11 min",
+      "readTime": "10 min",
       "category": null,
       "categoryLabel": null,
       "storyType": "Lo Básico",
@@ -313,8 +525,9 @@ export const contentManifest = {
         "Foxfibre®",
         "Denim"
       ],
-      "heroImage": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/algodon-fibra-larga-origen-calidad/68e1beeec3d3b7589f55610b9b362a49255bb38ac3f51f46019359afb5b6a673.png",
-      "heroAlt": "Ilustración generada con IA de un campo de algodón al atardecer.",
+      "heroImage": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/algodon-fibra-larga-origen-calidad/995956ce9e9e86ede706b6ab40a33c2e059d6a9664b592171d2ecadd66ba3e54.jpg",
+      "heroAlt": "Sally Fox sonríe de perfil bajo un sombrero de paja, con un campo verde y colinas al fondo.",
+      "heroLayout": "portrait-left",
       "relatedSlugs": [
         "algodon-sarga-denim-canvas-duck-chambray",
         "denim-japones-y-mito-americano",
@@ -328,43 +541,33 @@ export const contentManifest = {
       "featured": false,
       "sections": [
         {
-          "id": "la-primera-jerarquia-esta-en-la-longitud-de-la-fibra",
-          "title": "La primera jerarquía está en la longitud de la fibra",
+          "id": "cuanto-aguanta-un-hilo-de-camisa",
+          "title": "¿Cuánto aguanta un hilo de camisa?",
           "level": 2
         },
         {
-          "id": "pima-no-es-un-sinonimo-elegante-de-algodon-bueno",
-          "title": "Pima no es un sinónimo elegante de algodón bueno",
+          "id": "pima-supima-y-dos-letras-de-diferencia",
+          "title": "Pima, Supima y dos letras de diferencia",
           "level": 2
         },
         {
-          "id": "el-algodon-corriente-no-es-necesariamente-malo",
-          "title": "El algodón corriente no es necesariamente malo",
+          "id": "de-zimbabue-a-los-telares-de-japon",
+          "title": "De Zimbabue a los telares de Japón",
           "level": 2
         },
         {
-          "id": "organico-una-virtud-real-pero-no-una-absolucion-automatica",
-          "title": "Orgánico: una virtud real, pero no una absolución automática",
+          "id": "siete-anos-para-sacar-el-color-del-invernadero",
+          "title": "Siete años para sacar el color del invernadero",
           "level": 2
         },
         {
-          "id": "foxfibre-y-el-color-que-nace-en-la-planta",
-          "title": "Foxfibre® y el color que nace en la planta",
+          "id": "una-a-una-cerraron-las-38-fabricas",
+          "title": "Una a una, cerraron las 38 fábricas",
           "level": 2
         },
         {
-          "id": "el-origen-si-importa-pero-no-como-pasaporte-magico",
-          "title": "El origen sí importa, pero no como pasaporte mágico",
-          "level": 2
-        },
-        {
-          "id": "por-que-algunas-casas-japonesas-de-denim-hablan-tanto-de-zimbabue",
-          "title": "Por qué algunas casas japonesas de denim hablan tanto de Zimbabue",
-          "level": 2
-        },
-        {
-          "id": "la-fibra-se-juzga-dentro-de-la-prenda",
-          "title": "La fibra se juzga dentro de la prenda",
+          "id": "para-conseguir-ese-marron-hace-falta-blanco",
+          "title": "Para conseguir ese marrón hace falta blanco",
           "level": 2
         }
       ],
@@ -373,11 +576,11 @@ export const contentManifest = {
     "denim-japones-y-mito-americano": {
       "slug": "denim-japones-y-mito-americano",
       "popularityId": "denim-japones-y-mito-americano",
-      "title": "Japón aprendió a fabricar su propio Oeste",
-      "excerpt": "Antes de reproducir vaqueros antiguos, Japón tuvo que aprender a confeccionar con tela importada y después a tejer su propio denim. Esa diferencia cambia la historia.",
+      "title": "Japón, 1965. Estos vaqueros ya vienen lavados",
+      "excerpt": "Antes del culto al índigo sin lavar, una fábrica japonesa recibió cincuenta rollos de tela americana. Una de sus primeras ideas fue lavar los pantalones antes de venderlos.",
       "publishedAt": "2026-03-03",
       "publishedLabel": "3 mar 2026",
-      "readTime": "5 min",
+      "readTime": "6 min",
       "category": "vintage-americana",
       "categoryLabel": "Vintage Americana",
       "storyType": "Historia",
@@ -399,13 +602,18 @@ export const contentManifest = {
       "featured": false,
       "sections": [
         {
-          "id": "el-giro-japones",
-          "title": "El giro japonés",
+          "id": "quien-se-encarga-de-gastarlos",
+          "title": "¿Quién se encarga de gastarlos?",
           "level": 2
         },
         {
-          "id": "por-que-sigue-importando",
-          "title": "Por qué sigue importando",
+          "id": "ocho-anos-hasta-tejer-el-denim-en-casa",
+          "title": "Ocho años hasta tejer el denim en casa",
+          "level": 2
+        },
+        {
+          "id": "osaka-se-inventa-el-pasado",
+          "title": "Osaka se inventa el pasado",
           "level": 2
         }
       ],
@@ -414,8 +622,8 @@ export const contentManifest = {
     "m65-legado-civil": {
       "slug": "m65-legado-civil",
       "popularityId": "m65-legado-civil",
-      "title": "La M-65 no necesita nostalgia",
-      "excerpt": "La M-65 se entiende como un sistema de capas: NYCO, capucha oculta, forro y un cuerpo largo. Sus variantes muestran qué se conserva y qué se pierde al convertirla en ropa civil.",
+      "title": "A la M-65 le sobra una talla",
+      "excerpt": "Ajustarla hasta que siente como una americana tiene un inconveniente. Luego, ¿dónde metemos la americana? Una defensa del espacio libre en la chaqueta de campaña más famosa del cine.",
       "publishedAt": "2026-02-24",
       "publishedLabel": "24 feb 2026",
       "readTime": "6 min",
@@ -440,23 +648,18 @@ export const contentManifest = {
       "featured": false,
       "sections": [
         {
-          "id": "el-tejido-tampoco-es-un-detalle-de-epoca",
-          "title": "El tejido tampoco es un detalle de época",
+          "id": "una-capucha-hace-de-cuello",
+          "title": "Una capucha hace de cuello",
           "level": 2
         },
         {
-          "id": "hay-distintas-m-65-dentro-del-mismo-nombre",
-          "title": "Hay distintas M-65 dentro del mismo nombre",
+          "id": "desde-el-asiento-de-atras",
+          "title": "Desde el asiento de atrás",
           "level": 2
         },
         {
-          "id": "el-excedente-y-el-cine-le-dieron-otras-lecturas",
-          "title": "El excedente y el cine le dieron otras lecturas",
-          "level": 2
-        },
-        {
-          "id": "probarla-con-la-ropa-que-va-debajo",
-          "title": "Probarla con la ropa que va debajo",
+          "id": "en-defensa-del-hueco",
+          "title": "En defensa del hueco",
           "level": 2
         }
       ],
@@ -465,14 +668,14 @@ export const contentManifest = {
     "aaron-levine-elegancia-casual": {
       "slug": "aaron-levine-elegancia-casual",
       "popularityId": "aaron-levine-elegancia-casual",
-      "title": "Aaron Levine y una forma más adulta del casual americano",
-      "excerpt": "Entre el sportswear y la sastrería blanda, Aaron Levine ha mostrado que el armario cotidiano puede ser relajado sin caer en la indiferencia visual.",
+      "title": "Aaron Levine pierde el miedo a la cachemira",
+      "excerpt": "El antiguo diseñador de Club Monaco encontró un abrigo de Ralph Lauren en eBay por trescientos dólares. A ese precio, por fin iba a poder llevarlo como le apetecía.",
       "publishedAt": "2026-02-17",
       "publishedLabel": "17 feb 2026",
       "readTime": "5 min",
       "category": "elevated-casual",
       "categoryLabel": "Elevated Casual",
-      "storyType": "Opinión",
+      "storyType": "Cómo llevarlo",
       "tags": [
         "Elevated Casual",
         "Aaron Levine",
@@ -491,23 +694,18 @@ export const contentManifest = {
       "featured": false,
       "sections": [
         {
-          "id": "el-volumen-se-construye-con-prendas-corrientes",
-          "title": "El volumen se construye con prendas corrientes",
+          "id": "de-polo-a-armani-sin-salir-de-ebay",
+          "title": "De Polo a Armani sin salir de eBay",
           "level": 2
         },
         {
-          "id": "una-paleta-mas-tranquila",
-          "title": "Una paleta más tranquila",
+          "id": "que-hacer-con-una-americana-de-raya",
+          "title": "Qué hacer con una americana de raya",
           "level": 2
         },
         {
-          "id": "la-segunda-mano-cambia-la-manera-de-usar-la-ropa",
-          "title": "La segunda mano cambia la manera de usar la ropa",
-          "level": 2
-        },
-        {
-          "id": "una-preferencia-que-admite-discusion",
-          "title": "Una preferencia que admite discusión",
+          "id": "un-poco-de-incienso-en-la-tienda",
+          "title": "Un poco de incienso en la tienda",
           "level": 2
         }
       ],
@@ -516,11 +714,11 @@ export const contentManifest = {
     "ivy-ocbd-y-loafers": {
       "slug": "ivy-ocbd-y-loafers",
       "popularityId": "ivy-ocbd-y-loafers",
-      "title": "Ivy sigue vivo cuando deja de parecer disfraz",
-      "excerpt": "Una oxford con cuello blando, una americana de hombro natural y unos penny loafers permiten aprovechar el Ivy sin reproducir un campus imaginario.",
+      "title": "Harvard en chanclas, Tokio con corbata",
+      "excerpt": "En 1965, un equipo japonés fue a Harvard en busca de universitarios con americana y corbata. De la sorpresa que se llevó salió uno de los libros más influyentes del vestir masculino.",
       "publishedAt": "2026-02-10",
       "publishedLabel": "10 feb 2026",
-      "readTime": "5 min",
+      "readTime": "6 min",
       "category": "ivy",
       "categoryLabel": "Ivy",
       "storyType": "Lo Básico",
@@ -529,8 +727,9 @@ export const contentManifest = {
         "OCBD",
         "Loafers"
       ],
-      "heroImage": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/ivy-ocbd-y-loafers/9cbcbd8d28ea1d30fc89ecae664220bebc10fad0505962b058b9faf8bc594d11.png",
-      "heroAlt": "Ilustración generada con IA de blazer azul, corbata y pantalón beige en un campus.",
+      "heroImage": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/ivy-ocbd-y-loafers/b3e2eb4f84482f72cc0520c1c53acbc6ddd65f2f45774a30d770f8a5e670d044.jpg",
+      "heroAlt": "Un estudiante con jersey oscuro de letra P, pantalones blancos y mocasines camina con varios compañeros por un campus arbolado.",
+      "heroLayout": "portrait-right",
       "relatedSlugs": [
         "aaron-levine-elegancia-casual",
         "denim-japones-y-mito-americano"
@@ -542,13 +741,23 @@ export const contentManifest = {
       "featured": false,
       "sections": [
         {
-          "id": "las-piezas-que-sostienen-el-sistema",
-          "title": "Las piezas que sostienen el sistema",
+          "id": "en-japon-ya-vendian-el-uniforme",
+          "title": "En Japón ya vendían el uniforme",
           "level": 2
         },
         {
-          "id": "que-ocurre-al-cambiar-una-pieza",
-          "title": "Qué ocurre al cambiar una pieza",
+          "id": "el-fotografo-de-ultima-hora",
+          "title": "El fotógrafo de última hora",
+          "level": 2
+        },
+        {
+          "id": "dos-botones-y-un-poco-de-tela-de-sobra",
+          "title": "Dos botones y un poco de tela de sobra",
+          "level": 2
+        },
+        {
+          "id": "a-pie-por-el-campus",
+          "title": "A pie por el campus",
           "level": 2
         }
       ],
@@ -557,11 +766,11 @@ export const contentManifest = {
     "chambray-y-fatiga": {
       "slug": "chambray-y-fatiga",
       "popularityId": "chambray-y-fatiga",
-      "title": "El azul lavado encuentra sitio junto al oliva",
-      "excerpt": "Algunas combinaciones sobreviven porque distribuyen bien el peso visual. Chambray y fatiga forman una de las parejas más estables del menswear de herencia.",
+      "title": "Chambray, verde oliva y un par de mocasines",
+      "excerpt": "La Marina llevaba la camisa azul con vaqueros. Aquí la probamos con un pantalón OG-107 verde oliva y una americana cruzada. Queda por decidir qué hacer con los faldones.",
       "publishedAt": "2026-02-03",
       "publishedLabel": "3 feb 2026",
-      "readTime": "4 min",
+      "readTime": "5 min",
       "category": "workwear",
       "categoryLabel": "Workwear",
       "storyType": "Cómo llevarlo",
@@ -583,13 +792,18 @@ export const contentManifest = {
       "featured": false,
       "sections": [
         {
-          "id": "por-que-funciona-tan-bien",
-          "title": "Por qué funciona tan bien",
+          "id": "dos-uniformes-a-medias",
+          "title": "Dos uniformes a medias",
           "level": 2
         },
         {
-          "id": "ajustar-la-pareja-al-cuerpo",
-          "title": "Ajustar la pareja al cuerpo",
+          "id": "verde-oliva-con-la-raya-bien-marcada",
+          "title": "Verde oliva con la raya bien marcada",
+          "level": 2
+        },
+        {
+          "id": "antes-de-coger-los-bajos",
+          "title": "Antes de coger los bajos",
           "level": 2
         }
       ],
@@ -598,8 +812,8 @@ export const contentManifest = {
     "wrangler-13mwz-icono-vaquero": {
       "slug": "wrangler-13mwz-icono-vaquero",
       "popularityId": "wrangler-13mwz-icono-vaquero",
-      "title": "El 13MWZ sabe caer sobre la bota",
-      "excerpt": "El Wrangler 13MWZ organiza cintura, tiro y pierna alrededor de la bota. Su historia de rodeo explica el patrón; sus versiones actuales exigen mirar medidas, tejido y acabado.",
+      "title": "Rodeo Ben, sastre de estrellas y vaqueros",
+      "excerpt": "Rodeo Ben bordaba halcones de pedrería en las chaquetas de los cantantes de country. También sabía dónde le molestaba un remache a un jinete. Así nació el corte del Wrangler 13MWZ.",
       "publishedAt": "2026-02-01",
       "publishedLabel": "1 feb 2026",
       "readTime": "7 min",
@@ -628,33 +842,23 @@ export const contentManifest = {
       "featured": false,
       "sections": [
         {
-          "id": "un-pantalon-dibujado-desde-la-silla-de-montar",
-          "title": "Un pantalón dibujado desde la silla de montar",
+          "id": "de-gira-con-el-sastre",
+          "title": "De gira con el sastre",
           "level": 2
         },
         {
-          "id": "por-que-fue-distinto-dentro-del-denim-americano",
-          "title": "Por qué fue distinto dentro del denim americano",
+          "id": "z-de-cremallera",
+          "title": "Z de cremallera",
           "level": 2
         },
         {
-          "id": "quienes-lo-llevaron-de-verdad",
-          "title": "Quiénes lo llevaron de verdad",
+          "id": "el-espejo-del-probador-queda-demasiado-alto",
+          "title": "El espejo del probador queda demasiado alto",
           "level": 2
         },
         {
-          "id": "la-pierna-pensada-para-bota-es-la-mitad-de-la-historia",
-          "title": "La pierna pensada para bota es la mitad de la historia",
-          "level": 2
-        },
-        {
-          "id": "por-que-sigue-siendo-un-icono",
-          "title": "Por qué sigue siendo un icono",
-          "level": 2
-        },
-        {
-          "id": "como-leerlo-hoy-sin-convertirlo-en-disfraz",
-          "title": "Cómo leerlo hoy sin convertirlo en disfraz",
+          "id": "antes-de-meter-la-tijera",
+          "title": "Antes de meter la tijera",
           "level": 2
         }
       ],
@@ -663,14 +867,14 @@ export const contentManifest = {
     "algodon-sarga-denim-canvas-duck-chambray": {
       "slug": "algodon-sarga-denim-canvas-duck-chambray",
       "popularityId": "algodon-sarga-denim-canvas-duck-chambray",
-      "title": "Algodón, sarga, denim, canvas y otras diferencias que sí importan",
-      "excerpt": "El algodón es una fibra; la sarga, un ligamento; denim, drill y chambray nombran telas. Distinguirlos ayuda a entender por qué caen, se arrugan y destiñen de maneras distintas.",
+      "title": "Dale la vuelta a la manga",
+      "excerpt": "Dos camisas azules se parecen tanto en la percha que hay que mirarles el revés. Allí empieza una pequeña investigación sobre el denim, el chambray y la lona de una Carhartt.",
       "publishedAt": "2026-01-15",
       "publishedLabel": "15 ene 2026",
       "readTime": "9 min",
       "category": null,
       "categoryLabel": null,
-      "storyType": "Variantes",
+      "storyType": "Lo Básico",
       "tags": [
         "Denim",
         "Chambray",
@@ -694,48 +898,33 @@ export const contentManifest = {
       "featured": false,
       "sections": [
         {
-          "id": "fibra-ligamento-y-tela-son-categorias-distintas",
-          "title": "Fibra, ligamento y tela son categorías distintas",
+          "id": "por-dentro-se-ve-el-blanco",
+          "title": "Por dentro se ve el blanco",
           "level": 2
         },
         {
-          "id": "twill-o-sarga-la-familia-que-dobla-mejor",
-          "title": "Twill o sarga, la familia que dobla mejor",
+          "id": "tres-por-encima-uno-por-debajo",
+          "title": "Tres por encima, uno por debajo",
           "level": 2
         },
         {
-          "id": "denim-una-sarga-que-cuenta-la-vida-en-alto-contraste",
-          "title": "Denim, una sarga que cuenta la vida en alto contraste",
+          "id": "por-que-les-salen-bigotes-a-los-vaqueros",
+          "title": "¿Por qué les salen bigotes a los vaqueros?",
           "level": 2
         },
         {
-          "id": "drill-la-sarga-menos-teatral",
-          "title": "Drill, la sarga menos teatral",
+          "id": "que-pinta-un-pato-en-la-etiqueta-de-carhartt",
+          "title": "¿Qué pinta un pato en la etiqueta de Carhartt?",
           "level": 2
         },
         {
-          "id": "chambray-el-azul-en-tafetan",
-          "title": "Chambray, el azul en tafetán",
+          "id": "tres-hallazgos-en-una-tienda-de-segunda-mano",
+          "title": "Tres hallazgos en una tienda de segunda mano",
           "level": 2
         },
         {
-          "id": "canvas-superficie-firme-caida-corta",
-          "title": "Canvas, superficie firme, caída corta",
-          "level": 2
-        },
-        {
-          "id": "duck-canvas-el-canvas-apretado",
-          "title": "Duck canvas, el canvas apretado",
-          "level": 2
-        },
-        {
-          "id": "primos-que-conviene-no-mezclar-sin-pensar",
-          "title": "Primos que conviene no mezclar sin pensar",
-          "level": 2
-        },
-        {
-          "id": "lo-que-una-muestra-permite-comprobar",
-          "title": "Lo que una muestra permite comprobar",
+          "id": "bajo-una-americana-de-pata-de-gallo",
+          "title": "Bajo una americana de pata de gallo",
           "level": 2
         }
       ],
@@ -744,11 +933,11 @@ export const contentManifest = {
     "dirty-dozen-relojes-militares-y-menswear": {
       "slug": "dirty-dozen-relojes-militares-y-menswear",
       "popularityId": "dirty-dozen-relojes-militares-y-menswear",
-      "title": "Dirty Dozen, el canon accidental del reloj militar",
-      "excerpt": "Los W.W.W. reunieron doce proveedores bajo unas exigencias comunes. Sus diferencias de caja, escala y vida de servicio enseñan a mirar un reloj militar más allá de completar la colección.",
+      "title": "Un Dirty Dozen sin los otros once",
+      "excerpt": "En una subasta de Londres, un Vertex con hebilla de plástico alcanzó las 700 libras. Le damos la vuelta al reloj para averiguar qué compró su nuevo dueño y qué se quedó en el catálogo.",
       "publishedAt": "2026-01-15",
       "publishedLabel": "15 ene 2026",
-      "readTime": "7 min",
+      "readTime": "6 min",
       "category": "military-heritage",
       "categoryLabel": "Military Heritage",
       "storyType": "Historia",
@@ -772,28 +961,23 @@ export const contentManifest = {
       "featured": false,
       "sections": [
         {
-          "id": "que-nombraban-las-letras-www",
-          "title": "Qué nombraban las letras W.W.W.",
+          "id": "con-permiso-de-lee-marvin",
+          "title": "Con permiso de Lee Marvin",
           "level": 2
         },
         {
-          "id": "los-doce-nombres-y-una-cronologia-menos-comoda",
-          "title": "Los doce nombres y una cronología menos cómoda",
+          "id": "once-relojes-y-ni-rastro-del-grana",
+          "title": "Once relojes y ni rastro del Grana",
           "level": 2
         },
         {
-          "id": "mirar-una-pieza-ensena-mas-que-repetir-la-lista",
-          "title": "Mirar una pieza enseña más que repetir la lista",
+          "id": "cuanto-queda-del-reloj-original",
+          "title": "¿Cuánto queda del reloj original?",
           "level": 2
         },
         {
-          "id": "proporcion-en-la-muneca",
-          "title": "Proporción en la muñeca",
-          "level": 2
-        },
-        {
-          "id": "los-relojes-de-campo-forman-una-familia-mas-amplia",
-          "title": "Los relojes de campo forman una familia más amplia",
+          "id": "la-camisa-tiene-voto",
+          "title": "La camisa tiene voto",
           "level": 2
         }
       ],
@@ -802,11 +986,11 @@ export const contentManifest = {
     "sudaderas-crewneck-triangulo-cuello": {
       "slug": "sudaderas-crewneck-triangulo-cuello",
       "popularityId": "sudaderas-crewneck-triangulo-cuello",
-      "title": "El pequeño triángulo que explica la sudadera clásica",
-      "excerpt": "Una pieza de canalé y dos costuras en V pueden parecer iguales a distancia. Distinguirlas permite entender el cuello de la sudadera y separar construcción, archivo y adorno.",
+      "title": "¿Para qué sirve el triángulo de la sudadera?",
+      "excerpt": "A veces hay otro en la nuca. A veces sólo quedan dos pespuntes en el pecho. En el revés de una sudadera gris se puede leer buena parte de su historia deportiva.",
       "publishedAt": "2026-01-12",
       "publishedLabel": "12 ene 2026",
-      "readTime": "5 min",
+      "readTime": "6 min",
       "category": "elevated-casual",
       "categoryLabel": "Elevated Casual",
       "storyType": "Historia",
@@ -830,23 +1014,23 @@ export const contentManifest = {
       "featured": false,
       "sections": [
         {
-          "id": "una-pieza-de-punto-acanalado",
-          "title": "Una pieza de punto acanalado",
+          "id": "en-alabama-picaba-la-lana",
+          "title": "En Alabama picaba la lana",
           "level": 2
         },
         {
-          "id": "una-v-dos-v-y-variantes-sin-inserto",
-          "title": "Una V, dos V y variantes sin inserto",
+          "id": "canale-donde-mas-tira-el-cuello",
+          "title": "Canalé donde más tira el cuello",
           "level": 2
         },
         {
-          "id": "la-felpa-que-rodea-al-triangulo",
-          "title": "La felpa que rodea al triángulo",
+          "id": "otra-v-en-la-nuca",
+          "title": "¿Otra V en la nuca?",
           "level": 2
         },
         {
-          "id": "el-detalle-dentro-de-una-silueta",
-          "title": "El detalle dentro de una silueta",
+          "id": "apenas-un-filo-de-camiseta-blanca",
+          "title": "Apenas un filo de camiseta blanca",
           "level": 2
         }
       ],
@@ -855,8 +1039,8 @@ export const contentManifest = {
     "champion-reverse-weave-hoodies": {
       "slug": "champion-reverse-weave-hoodies",
       "popularityId": "champion-reverse-weave-hoodies",
-      "title": "La hoodie que aprendió a encoger hacia los lados",
-      "excerpt": "Champion giró el punto del cuerpo para limitar la pérdida de largo y añadió después costados elásticos. Dos patentes permiten seguir la construcción de Reverse Weave sin convertirla en una promesa de encogimiento cero.",
+      "title": "Champion metió la sudadera en la lavadora",
+      "excerpt": "En 1938 un inventor describió el bochorno de llevar la cinturilla a la altura de las costillas. Catorce años y dos patentes después, la Reverse Weave tenía por fin sus famosos costados de canalé.",
       "publishedAt": "2026-01-09",
       "publishedLabel": "9 ene 2026",
       "readTime": "6 min",
@@ -884,33 +1068,23 @@ export const contentManifest = {
       "featured": false,
       "sections": [
         {
-          "id": "girar-el-punto-cambia-el-encogimiento",
-          "title": "Girar el punto cambia el encogimiento",
+          "id": "un-cuarto-de-vuelta",
+          "title": "Un cuarto de vuelta",
           "level": 2
         },
         {
-          "id": "el-peso-de-una-capucha",
-          "title": "El peso de una capucha",
+          "id": "esta-vez-encoge-a-lo-ancho",
+          "title": "Esta vez encoge a lo ancho",
           "level": 2
         },
         {
-          "id": "los-costados-que-ceden",
-          "title": "Los costados que ceden",
+          "id": "michigan-se-lleva-en-el-pecho",
+          "title": "Michigan se lleva en el pecho",
           "level": 2
         },
         {
-          "id": "de-la-pista-al-campus-y-del-campus-a-la-calle",
-          "title": "De la pista al campus y del campus a la calle",
-          "level": 2
-        },
-        {
-          "id": "la-misma-etiqueta-admite-prendas-distintas",
-          "title": "La misma etiqueta admite prendas distintas",
-          "level": 2
-        },
-        {
-          "id": "como-se-reconoce-una-que-apetece-llevar",
-          "title": "Cómo se reconoce una que apetece llevar",
+          "id": "solo-la-negra-paso-por-la-secadora",
+          "title": "Solo la negra pasó por la secadora",
           "level": 2
         }
       ],
@@ -919,11 +1093,11 @@ export const contentManifest = {
     "cone-mills-white-oak-gustin-deadstock": {
       "slug": "cone-mills-white-oak-gustin-deadstock",
       "popularityId": "cone-mills-white-oak-gustin-deadstock",
-      "title": "White Oak después del cierre",
-      "excerpt": "El stock de Cone White Oak anterior a 2017 y el regreso de los telares con Proximity cuentan dos historias diferentes. Para distinguirlas hace falta mirar el lote, además del nombre de la fábrica.",
+      "title": "White Oak volvió a llamar a Debbie Lindsey",
+      "excerpt": "Mientras los aficionados se disputaban los últimos rollos de Cone, Debbie Lindsey recibió una llamada. En la vieja fábrica de Greensboro volvían a necesitar a una tejedora.",
       "publishedAt": "2026-01-06",
       "publishedLabel": "6 ene 2026",
-      "readTime": "5 min",
+      "readTime": "6 min",
       "category": "vintage-americana",
       "categoryLabel": "Vintage Americana",
       "storyType": "Historia",
@@ -947,20 +1121,36 @@ export const contentManifest = {
         "chore-coat-workwear-fundacional"
       ],
       "featured": false,
-      "sections": [],
+      "sections": [
+        {
+          "id": "todo-el-mundo-tiene-el-ultimo-rollo",
+          "title": "Todo el mundo tiene el último rollo",
+          "level": 2
+        },
+        {
+          "id": "de-que-ano-son-esos-gustin",
+          "title": "¿De qué año son esos Gustin?",
+          "level": 2
+        },
+        {
+          "id": "indigo-recien-llegado-de-georgia",
+          "title": "Índigo recién llegado de Georgia",
+          "level": 2
+        }
+      ],
       "sourcePath": "content/articles/cone-mills-white-oak-gustin-deadstock/post.mdx"
     },
     "buzz-rickson-atencion-al-detalle": {
       "slug": "buzz-rickson-atencion-al-detalle",
       "popularityId": "buzz-rickson-atencion-al-detalle",
-      "title": "Buzz Rickson’s también modifica el archivo",
-      "excerpt": "El patrón, los componentes y una N-1 concreta permiten juzgar la reproducción de Buzz Rickson’s. La MA-1 negra de William Gibson revela cuánto puede cambiarse sin perder el interés por el archivo.",
+      "title": "Esa MA-1 de Buzz Rickson’s solo existía en una novela",
+      "excerpt": "A la firma japonesa le empezaron a llegar cartas de gente que quería comprar una MA-1 negra. Para averiguar de dónde había salido aquel modelo, tuvieron que escribirle a un novelista.",
       "publishedAt": "2026-01-03",
       "publishedLabel": "3 ene 2026",
       "readTime": "6 min",
       "category": "military-heritage",
       "categoryLabel": "Military Heritage",
-      "storyType": "Opinión",
+      "storyType": "Historia",
       "tags": [
         "Buzz Rickson's",
         "Reproduction Culture",
@@ -981,28 +1171,23 @@ export const contentManifest = {
       "featured": false,
       "sections": [
         {
-          "id": "un-contrato-era-un-conjunto-de-limites",
-          "title": "Un contrato era un conjunto de límites",
+          "id": "un-amigo-en-seul-conocia-a-un-coleccionista-de-cremalleras",
+          "title": "Un amigo en Seúl conocía a un coleccionista de cremalleras",
           "level": 2
         },
         {
-          "id": "la-n-1-permite-salir-de-las-generalidades",
-          "title": "La N-1 permite salir de las generalidades",
+          "id": "lo-que-pesa-una-cremallera",
+          "title": "Lo que pesa una cremallera",
           "level": 2
         },
         {
-          "id": "el-punto-se-ve-cuando-la-chaqueta-se-mueve",
-          "title": "El punto se ve cuando la chaqueta se mueve",
+          "id": "una-s-o-una-xs",
+          "title": "¿Una S o una XS?",
           "level": 2
         },
         {
-          "id": "la-ma-1-negra-empezo-como-ficcion",
-          "title": "La MA-1 negra empezó como ficción",
-          "level": 2
-        },
-        {
-          "id": "cuanto-archivo-necesita-una-prenda-cotidiana",
-          "title": "Cuánto archivo necesita una prenda cotidiana",
+          "id": "gibson-la-prefiere-un-poco-mas-larga",
+          "title": "Gibson la prefiere un poco más larga",
           "level": 2
         }
       ],
@@ -1011,8 +1196,8 @@ export const contentManifest = {
     "camisetas-loopwheeled-merz-whitesville": {
       "slug": "camisetas-loopwheeled-merz-whitesville",
       "popularityId": "camisetas-loopwheeled-merz-whitesville",
-      "title": "Qué se compra en una camiseta loopwheeled",
-      "excerpt": "Tubular y loopwheel describen cosas distintas. Las fichas de Merz b. Schwanen y Whitesville ayudan a separar proceso de tejido, confección y comportamiento real de una camiseta.",
+      "title": "Tanto lío por dos camisetas blancas de Whitesville",
+      "excerpt": "Un paquete, dos tiendas y dos versiones sobre cómo se tejió el algodón. Para entender el atractivo de las máquinas loopwheel merece la pena seguir el rastro de una costura que falta.",
       "publishedAt": "2025-12-31",
       "publishedLabel": "31 dic 2025",
       "readTime": "7 min",
@@ -1041,28 +1226,23 @@ export const contentManifest = {
       "featured": false,
       "sections": [
         {
-          "id": "que-cambia-en-la-maquina",
-          "title": "Qué cambia en la máquina",
+          "id": "busca-la-costura-del-costado",
+          "title": "Busca la costura del costado",
           "level": 2
         },
         {
-          "id": "el-tubo-tiene-ventajas-y-tambien-limites",
-          "title": "El tubo tiene ventajas y también límites",
+          "id": "a-dos-velocidades-en-wakayama",
+          "title": "A dos velocidades en Wakayama",
           "level": 2
         },
         {
-          "id": "merz-y-whitesville-necesitan-fichas-distintas",
-          "title": "Merz y Whitesville necesitan fichas distintas",
+          "id": "merz-cuenta-con-que-encoja",
+          "title": "Merz cuenta con que encoja",
           "level": 2
         },
         {
-          "id": "el-cuello-merece-una-prueba-propia",
-          "title": "El cuello merece una prueba propia",
-          "level": 2
-        },
-        {
-          "id": "evaluar-el-tejido-despues-de-usarlo",
-          "title": "Evaluar el tejido después de usarlo",
+          "id": "volvamos-al-paquete-de-dos",
+          "title": "Volvamos al paquete de dos",
           "level": 2
         }
       ],
@@ -1071,8 +1251,8 @@ export const contentManifest = {
     "donegal-tweed-neps-y-cultura-textil": {
       "slug": "donegal-tweed-neps-y-cultura-textil",
       "popularityId": "donegal-tweed-neps-y-cultura-textil",
-      "title": "Donegal tweed no es una postal rural",
-      "excerpt": "Las motas del Donegal se forman en el hilo y cambian con la distancia. Seguir ese proceso ayuda a elegir el paño y a entender qué dice realmente su procedencia.",
+      "title": "En Donegal nieva lana de colores",
+      "excerpt": "En una hilandería de Kilcar, la lana sale volando. De cómo se mezcle en el aire depende en parte que una americana gris admita una bufanda naranja.",
       "publishedAt": "2025-12-28",
       "publishedLabel": "28 dic 2025",
       "readTime": "6 min",
@@ -1100,23 +1280,23 @@ export const contentManifest = {
       "featured": false,
       "sections": [
         {
-          "id": "donde-termina-la-tecnica-y-empieza-el-mito",
-          "title": "Donde termina la técnica y empieza el mito",
+          "id": "merinas-australianas-en-kilcar",
+          "title": "Merinas australianas en Kilcar",
           "level": 2
         },
         {
-          "id": "una-tela-que-trabaja-bien-con-la-luz-y-el-desgaste",
-          "title": "Una tela que trabaja bien con la luz y el desgaste",
+          "id": "donde-se-hizo-el-abrigo",
+          "title": "Dónde se hizo el abrigo",
           "level": 2
         },
         {
-          "id": "el-puente-entre-tailoring-y-casual",
-          "title": "El puente entre tailoring y casual",
+          "id": "a-dos-pasos-del-espejo",
+          "title": "A dos pasos del espejo",
           "level": 2
         },
         {
-          "id": "lo-que-conviene-preguntar-por-el-pano",
-          "title": "Lo que conviene preguntar por el paño",
+          "id": "la-prueba-de-la-nuca",
+          "title": "La prueba de la nuca",
           "level": 2
         }
       ],
@@ -1125,14 +1305,14 @@ export const contentManifest = {
     "trucker-jackets-type-1-2-3": {
       "slug": "trucker-jackets-type-1-2-3",
       "popularityId": "trucker-jackets-type-1-2-3",
-      "title": "Type I, II y III: tres chaquetas vaqueras, tres siluetas distintas",
-      "excerpt": "Type I, Type II y Type III no son tres nombres intercambiables para la misma chaqueta. Son tres etapas de una evolución concreta, y cada una reorganiza bolsillo, pliegues, ajuste y silueta de una manera distinta.",
+      "title": "Antes de llamarse Trucker",
+      "excerpt": "Patricia llevó medio siglo la cazadora de su padre. Para entonces, Levi’s había retirado la Type I, pasado por la II y dibujado en la III las dos uves que hoy reconoceríamos a cien metros.",
       "publishedAt": "2025-12-25",
       "publishedLabel": "25 dic 2025",
       "readTime": "7 min",
       "category": "vintage-americana",
       "categoryLabel": "Vintage Americana",
-      "storyType": "Variantes",
+      "storyType": "Historia",
       "tags": [
         "Vintage Americana",
         "Denim Jacket",
@@ -1153,23 +1333,18 @@ export const contentManifest = {
       "featured": false,
       "sections": [
         {
-          "id": "type-i-la-chaqueta-de-trabajo-todavia-marcada-por-el-ajuste",
-          "title": "Type I, la chaqueta de trabajo todavía marcada por el ajuste",
+          "id": "la-hebilla-de-patricia",
+          "title": "La hebilla de Patricia",
           "level": 2
         },
         {
-          "id": "type-ii-la-transicion-hacia-una-chaqueta-mas-equilibrada",
-          "title": "Type II, la transición hacia una chaqueta más equilibrada",
+          "id": "poco-duro-la-507",
+          "title": "Poco duró la 507",
           "level": 2
         },
         {
-          "id": "type-iii-la-linea-que-si-fija-la-trucker-moderna",
-          "title": "Type III, la línea que sí fija la Trucker moderna",
-          "level": 2
-        },
-        {
-          "id": "reconocer-el-tipo-y-comprobar-el-corte",
-          "title": "Reconocer el tipo y comprobar el corte",
+          "id": "jack-lucier-coge-el-lapiz",
+          "title": "Jack Lucier coge el lápiz",
           "level": 2
         }
       ],
@@ -1178,8 +1353,8 @@ export const contentManifest = {
     "german-army-trainers": {
       "slug": "german-army-trainers",
       "popularityId": "german-army-trainers",
-      "title": "Las German Army Trainers viven del contraste",
-      "excerpt": "Cuero blanco, ante gris y goma miel explican la silueta de las GAT. Separar el excedente Bundeswehr de la Replica de Margiela permite comparar mejor su historia, sus materiales y su uso.",
+      "title": "Se busca el original de una Replica",
+      "excerpt": "Para comprar unas German Army Trainers había dos caminos. Uno pasaba por una boutique de Margiela. El otro empezaba por aprender a escribir Bundeswehr Hallenschuhe en eBay.",
       "publishedAt": "2025-12-22",
       "publishedLabel": "22 dic 2025",
       "readTime": "6 min",
@@ -1207,28 +1382,18 @@ export const contentManifest = {
       "featured": false,
       "sections": [
         {
-          "id": "el-origen-exige-separar-diseno-y-suministro",
-          "title": "El origen exige separar diseño y suministro",
+          "id": "zapatillas-de-pabellon",
+          "title": "Zapatillas de pabellón",
           "level": 2
         },
         {
-          "id": "la-replica-lleva-su-propia-descripcion",
-          "title": "La Replica lleva su propia descripción",
+          "id": "via-austria",
+          "title": "Vía Austria",
           "level": 2
         },
         {
-          "id": "los-materiales-cambian-la-escala-aparente",
-          "title": "Los materiales cambian la escala aparente",
-          "level": 2
-        },
-        {
-          "id": "una-zapatilla-discreta-tambien-puede-tener-variantes",
-          "title": "Una zapatilla discreta también puede tener variantes",
-          "level": 2
-        },
-        {
-          "id": "el-pantalon-decide-cuanto-se-ve",
-          "title": "El pantalón decide cuánto se ve",
+          "id": "cuanto-blanco-asoma-bajo-el-pantalon",
+          "title": "Cuánto blanco asoma bajo el pantalón",
           "level": 2
         }
       ],
@@ -1237,14 +1402,14 @@ export const contentManifest = {
     "tartanes-de-casas-barbour-baracuta-y-otras": {
       "slug": "tartanes-de-casas-barbour-baracuta-y-otras",
       "popularityId": "tartanes-de-casas-barbour-baracuta-y-otras",
-      "title": "Los cuadros de casa no dicen todos lo mismo",
-      "excerpt": "Barbour estrenó su tartán exclusivo en 1998, Baracuta adoptó el Fraser y Burberry llevó sus cuadros a los accesorios. Cada forro sigue una historia distinta.",
+      "title": "Burberry saca el forro a la calle",
+      "excerpt": "En París, una empleada de Burberry sacó el forro de un abrigo para vestir una maleta. Baracuta y Barbour encontraron sus propias maneras de hacer publicidad con el interior de una chaqueta.",
       "publishedAt": "2025-12-19",
       "publishedLabel": "19 dic 2025",
       "readTime": "6 min",
       "category": "elevated-casual",
       "categoryLabel": "Elevated Casual",
-      "storyType": "Variantes",
+      "storyType": "Historia",
       "tags": [
         "Tartan",
         "Barbour",
@@ -1267,28 +1432,23 @@ export const contentManifest = {
       "featured": false,
       "sections": [
         {
-          "id": "un-dibujo-que-aparece-al-abrir-la-chaqueta",
-          "title": "Un dibujo que aparece al abrir la chaqueta",
+          "id": "cuantos-hilos-tiene-un-apellido",
+          "title": "Cuántos hilos tiene un apellido",
           "level": 2
         },
         {
-          "id": "el-tartan-propio-de-barbour-es-relativamente-reciente",
-          "title": "El tartán propio de Barbour es relativamente reciente",
+          "id": "asoma-el-rojo-de-los-fraser",
+          "title": "Asoma el rojo de los Fraser",
           "level": 2
         },
         {
-          "id": "baracuta-y-el-tartan-adoptado-como-alma-del-harrington",
-          "title": "Baracuta y el tartán adoptado como alma del harrington",
+          "id": "desde-cuando-lleva-barbour-esos-cuadros",
+          "title": "¿Desde cuándo lleva Barbour esos cuadros?",
           "level": 2
         },
         {
-          "id": "burberry-y-el-check-como-emblema-comercial-total",
-          "title": "Burberry y el check como emblema comercial total",
-          "level": 2
-        },
-        {
-          "id": "la-marca-tambien-cambia-de-sitio",
-          "title": "La marca también cambia de sitio",
+          "id": "dos-casas-bajo-el-mismo-cuello",
+          "title": "Dos casas bajo el mismo cuello",
           "level": 2
         }
       ],
@@ -1297,8 +1457,8 @@ export const contentManifest = {
     "mcgregor-drizzler-eisenhower": {
       "slug": "mcgregor-drizzler-eisenhower",
       "popularityId": "mcgregor-drizzler-eisenhower",
-      "title": "La Drizzler no es una Eisenhower",
-      "excerpt": "La Drizzler fue una chaqueta de golf antes de convertirse en nombre genérico. Su tela y proporción la distinguen de la Ike militar, la Eisenhower de trabajo y la Harrington.",
+      "title": "¿Cómo se llamaba la cazadora roja de James Dean?",
+      "excerpt": "McGregor acabó en los tribunales por una sola letra de la palabra Drizzler. Para averiguar qué llevaba James Dean en Rebelde sin causa, hasta la propia marca tiene dos respuestas.",
       "publishedAt": "2025-12-16",
       "publishedLabel": "16 dic 2025",
       "readTime": "7 min",
@@ -1326,33 +1486,23 @@ export const contentManifest = {
       "featured": false,
       "sections": [
         {
-          "id": "una-fecha-comercial-mejor-documentada",
-          "title": "Una fecha comercial mejor documentada",
+          "id": "golf-bajo-la-llovizna",
+          "title": "Golf bajo la llovizna",
           "level": 2
         },
         {
-          "id": "la-tela-explica-parte-de-su-caida",
-          "title": "La tela explica parte de su caída",
+          "id": "como-cae-el-rayon",
+          "title": "Cómo cae el rayón",
           "level": 2
         },
         {
-          "id": "cuello-cintura-y-frente",
-          "title": "Cuello, cintura y frente",
+          "id": "eisenhower-escribe-a-marshall",
+          "title": "Eisenhower escribe a Marshall",
           "level": 2
         },
         {
-          "id": "la-ike-jacket-empezo-como-otra-clase-de-prenda",
-          "title": "La Ike jacket empezó como otra clase de prenda",
-          "level": 2
-        },
-        {
-          "id": "la-harrington-tiene-otros-signos-visibles",
-          "title": "La Harrington tiene otros signos visibles",
-          "level": 2
-        },
-        {
-          "id": "james-dean-complica-los-nombres",
-          "title": "James Dean complica los nombres",
+          "id": "volvamos-al-rojo",
+          "title": "Volvamos al rojo",
           "level": 2
         }
       ],
@@ -1361,8 +1511,8 @@ export const contentManifest = {
     "n1-deck-jacket-y-version-rll": {
       "slug": "n1-deck-jacket-y-version-rll",
       "popularityId": "n1-deck-jacket-y-version-rll",
-      "title": "La N-1 nació para una cubierta mojada",
-      "excerpt": "La N-1 reúne algodón acanalado, forro de pelo y cierres contra el viento. Compararla con una deck jacket RRL identificada muestra qué cambia al trasladar esa forma a otra temperatura.",
+      "title": "¿Quién puede llevar una N-1 con las siglas de la Marina?",
+      "excerpt": "A un antiguo miembro de la Marina estadounidense le daba reparo estrenar una chaqueta de cubierta con las letras USN. La duda se complica al mirar lo que Buzz Rickson’s y RRL han hecho con aquella prenda.",
       "publishedAt": "2025-12-13",
       "publishedLabel": "13 dic 2025",
       "readTime": "6 min",
@@ -1391,28 +1541,18 @@ export const contentManifest = {
       "featured": false,
       "sections": [
         {
-          "id": "la-cubierta-ya-tenia-chaquetas-antes-de-la-n-1",
-          "title": "La cubierta ya tenía chaquetas antes de la N-1",
+          "id": "donde-estan-los-punos",
+          "title": "¿Dónde están los puños?",
           "level": 2
         },
         {
-          "id": "el-relieve-del-jungle-cloth",
-          "title": "El relieve del jungle cloth",
+          "id": "un-abrigo-por-dentro",
+          "title": "Un abrigo por dentro",
           "level": 2
         },
         {
-          "id": "el-forro-se-nota-al-ponerse-la-chaqueta",
-          "title": "El forro se nota al ponerse la chaqueta",
-          "level": 2
-        },
-        {
-          "id": "una-rrl-concreta-para-entender-la-adaptacion",
-          "title": "Una RRL concreta para entender la adaptación",
-          "level": 2
-        },
-        {
-          "id": "llevarla-sin-completar-el-uniforme",
-          "title": "Llevarla sin completar el uniforme",
+          "id": "en-primavera-segun-rrl",
+          "title": "En primavera, según RRL",
           "level": 2
         }
       ],
@@ -1421,8 +1561,8 @@ export const contentManifest = {
     "rl67-jacket-importancia-menswear": {
       "slug": "rl67-jacket-importancia-menswear",
       "popularityId": "rl67-jacket-importancia-menswear",
-      "title": "La RL67 es Ralph Lauren reducido a chaqueta",
-      "excerpt": "La RL67 de 2018 recuperó una chaqueta que Ralph Lauren guardaba desde 1971. Tweed, bolsillos de fuelle y variantes posteriores permiten estudiar la mezcla y sus límites de ajuste.",
+      "title": "Ralph Lauren tardó cuarenta años en vendernos su chaqueta",
+      "excerpt": "En 1978, Ralph Lauren anunció una colonia con una americana de tweed que llevaba años en su armario. Para cuando llegó la RL67 a las tiendas, la original tenía las coderas hechas jirones.",
       "publishedAt": "2025-12-10",
       "publishedLabel": "10 dic 2025",
       "readTime": "6 min",
@@ -1451,28 +1591,23 @@ export const contentManifest = {
       "featured": false,
       "sections": [
         {
-          "id": "el-numero-del-nombre-no-fecha-la-chaqueta",
-          "title": "El número del nombre no fecha la chaqueta",
+          "id": "en-la-quinta-avenida-con-botas-de-cowboy",
+          "title": "En la Quinta Avenida, con botas de cowboy",
           "level": 2
         },
         {
-          "id": "la-espiga-permite-ver-como-se-construye-el-frente",
-          "title": "La espiga permite ver cómo se construye el frente",
+          "id": "muestras-de-lana-junto-al-rio-eske",
+          "title": "Muestras de lana junto al río Eske",
           "level": 2
         },
         {
-          "id": "la-familia-cambio-despues-de-la-presentacion",
-          "title": "La familia cambió después de la presentación",
+          "id": "se-busca-rl67-preferiblemente-de-espaldas",
+          "title": "Se busca RL67, preferiblemente de espaldas",
           "level": 2
         },
         {
-          "id": "hombro-suave-no-significa-una-talla-facil",
-          "title": "Hombro suave no significa una talla fácil",
-          "level": 2
-        },
-        {
-          "id": "una-chaqueta-de-campo-dentro-de-un-armario-civil",
-          "title": "Una chaqueta de campo dentro de un armario civil",
+          "id": "la-segunda-foto",
+          "title": "La segunda foto",
           "level": 2
         }
       ],
@@ -1481,8 +1616,8 @@ export const contentManifest = {
     "g1-leather-jacket": {
       "slug": "g1-leather-jacket",
       "popularityId": "g1-leather-jacket",
-      "title": "La autoridad tranquila del G-1",
-      "excerpt": "El cuello de mouton da al G-1 su presencia; la espalda articulada, el cuero y el bajo de punto explican cómo se mueve y por qué sigue funcionando como cazadora civil.",
+      "title": "El secreto de la G-1 iba cosido al forro",
+      "excerpt": "Un aviador aprovechó el cambio de forro de su cazadora para esconder dentro un recuerdo de Vietnam. En la G-1, darle la vuelta al cuero siempre tiene recompensa.",
       "publishedAt": "2025-12-07",
       "publishedLabel": "7 dic 2025",
       "readTime": "6 min",
@@ -1509,23 +1644,23 @@ export const contentManifest = {
       "featured": false,
       "sections": [
         {
-          "id": "una-familia-naval-anterior-al-nombre",
-          "title": "Una familia naval anterior al nombre",
+          "id": "antes-de-que-se-llamase-g-1",
+          "title": "Antes de que se llamase G-1",
           "level": 2
         },
         {
-          "id": "lo-que-hace-el-cuello-de-mouton",
-          "title": "Lo que hace el cuello de mouton",
+          "id": "cuello-de-oveja-cuerpo-de-cabra",
+          "title": "Cuello de oveja, cuerpo de cabra",
           "level": 2
         },
         {
-          "id": "la-espalda-tambien-forma-parte-del-diseno",
-          "title": "La espalda también forma parte del diseño",
+          "id": "al-volante-se-despliega-la-espalda",
+          "title": "Al volante se despliega la espalda",
           "level": 2
         },
         {
-          "id": "cuero-bolsillos-y-uso-civil",
-          "title": "Cuero, bolsillos y uso civil",
+          "id": "cuando-cuelgas-la-cazadora",
+          "title": "Cuando cuelgas la cazadora",
           "level": 2
         }
       ],
@@ -1534,8 +1669,8 @@ export const contentManifest = {
     "woolrich-arctic-parka-frio-icono-civil": {
       "slug": "woolrich-arctic-parka-frio-icono-civil",
       "popularityId": "woolrich-arctic-parka-frio-icono-civil",
-      "title": "La Arctic Parka convirtió el frío serio en icono civil",
-      "excerpt": "Woolrich vincula la Arctic Parka al oleoducto de Alaska. El largo, la capucha y los materiales de sus distintas versiones permiten evaluar qué abrigo ofrece hoy.",
+      "title": "Woolrich pasa el invierno en Italia",
+      "excerpt": "En la historia de la parka de Woolrich hay un oleoducto de 1.300 kilómetros y una tienda de Bolonia. Para entender qué hace una prenda de Alaska encima de una americana conviene pasar por los dos.",
       "publishedAt": "2025-11-26",
       "publishedLabel": "26 nov 2025",
       "readTime": "6 min",
@@ -1564,28 +1699,23 @@ export const contentManifest = {
       "featured": false,
       "sections": [
         {
-          "id": "primero-una-fecha-de-lanzamiento-despues-una-obra",
-          "title": "Primero una fecha de lanzamiento, después una obra",
+          "id": "112-camas-en-sourdough",
+          "title": "112 camas en Sourdough",
           "level": 2
         },
         {
-          "id": "el-nombre-conserva-mas-continuidad-que-la-ficha-tecnica",
-          "title": "El nombre conserva más continuidad que la ficha técnica",
+          "id": "a-cubierto-en-bolonia",
+          "title": "A cubierto en Bolonia",
           "level": 2
         },
         {
-          "id": "resistente-al-agua-tiene-un-alcance-concreto",
-          "title": "Resistente al agua tiene un alcance concreto",
+          "id": "dos-fracciones-en-la-etiqueta",
+          "title": "Dos fracciones en la etiqueta",
           "level": 2
         },
         {
-          "id": "la-capucha-organiza-la-parte-superior",
-          "title": "La capucha organiza la parte superior",
-          "level": 2
-        },
-        {
-          "id": "el-paso-a-la-ciudad-cambia-que-se-le-pide",
-          "title": "El paso a la ciudad cambia qué se le pide",
+          "id": "esperando-el-ultimo-tren",
+          "title": "Esperando el último tren",
           "level": 2
         }
       ],
@@ -1593,6 +1723,8 @@ export const contentManifest = {
     }
   },
   "articleByPopularityId": {
+    "ferrocarril-ropa-de-trabajo": "ferrocarril-ropa-de-trabajo",
+    "guia-cazadoras-militares": "guia-cazadoras-militares",
     "yellowstone-viste-autoridad": "yellowstone-serie-menswear",
     "carpenter-chef-painter-fatigue-pierna-recta": "carpenter-chef-painter-fatigue-pierna-recta",
     "sashiko-reparacion-textil-y-menswear": "sashiko-reparacion-textil-y-menswear",
@@ -1623,6 +1755,7 @@ export const contentManifest = {
   },
   "articlesByCategory": {
     "workwear": [
+      "ferrocarril-ropa-de-trabajo",
       "carpenter-chef-painter-fatigue-pierna-recta",
       "sashiko-reparacion-textil-y-menswear",
       "chore-coat-workwear-fundacional",
@@ -1637,6 +1770,7 @@ export const contentManifest = {
       "woolrich-arctic-parka-frio-icono-civil"
     ],
     "military-heritage": [
+      "guia-cazadoras-militares",
       "m65-legado-civil",
       "dirty-dozen-relojes-militares-y-menswear",
       "buzz-rickson-atencion-al-detalle",
@@ -1660,25 +1794,26 @@ export const contentManifest = {
   },
   "articlesByStoryType": {
     "Lo Básico": [
+      "guia-cazadoras-militares",
       "algodon-fibra-larga-origen-calidad",
       "ivy-ocbd-y-loafers",
+      "algodon-sarga-denim-canvas-duck-chambray",
       "donegal-tweed-neps-y-cultura-textil"
     ],
     "Historia": [
+      "ferrocarril-ropa-de-trabajo",
       "sashiko-reparacion-textil-y-menswear",
       "denim-japones-y-mito-americano",
       "dirty-dozen-relojes-militares-y-menswear",
       "sudaderas-crewneck-triangulo-cuello",
       "cone-mills-white-oak-gustin-deadstock",
-      "camisetas-loopwheeled-merz-whitesville"
-    ],
-    "Variantes": [
-      "carpenter-chef-painter-fatigue-pierna-recta",
-      "algodon-sarga-denim-canvas-duck-chambray",
+      "buzz-rickson-atencion-al-detalle",
+      "camisetas-loopwheeled-merz-whitesville",
       "trucker-jackets-type-1-2-3",
       "tartanes-de-casas-barbour-baracuta-y-otras"
     ],
     "Iconos": [
+      "yellowstone-serie-menswear",
       "chore-coat-workwear-fundacional",
       "m65-legado-civil",
       "wrangler-13mwz-icono-vaquero",
@@ -1691,12 +1826,9 @@ export const contentManifest = {
       "woolrich-arctic-parka-frio-icono-civil"
     ],
     "Cómo llevarlo": [
-      "chambray-y-fatiga"
-    ],
-    "Opinión": [
-      "yellowstone-serie-menswear",
+      "carpenter-chef-painter-fatigue-pierna-recta",
       "aaron-levine-elegancia-casual",
-      "buzz-rickson-atencion-al-detalle"
+      "chambray-y-fatiga"
     ]
   }
 } as const;

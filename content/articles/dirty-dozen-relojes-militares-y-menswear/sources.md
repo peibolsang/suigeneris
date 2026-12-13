@@ -1,0 +1,7 @@
+# Notas de edición y fuentes
+
+- [Noonans, lote 285, 15-9-2020](https://www.noonans.co.uk/archive/lot-archive/results/367265/). Ficha leída, colección Culling. Remate de 700 libras antes de comisiones. Grabados del Vertex, calibre, correa actual y nota sobre las de época. No identifica al primer usuario.
+- [Arthur Touchot, Hodinkee, 25-7-2016](https://www.hodinkee.com/articles/dirty-dozen-twelve-military-watches). Artículo leído. Estimaciones de Grana atribuidas a Konrad Knirim, comparación de cajas, ejemplos de sustituciones de esfera y entregas de 1945. El artículo anterior de [Worn & Wound](https://wornandwound.com/military-watches-of-the-world-the-dirty-dozen/) resultó inaccesible en la revisión.
+- [Vertex, Heritage](https://vertex-watches.com/en-us/pages/heritage). Leídas las entradas sobre la fundación y 1943–1945. Su afirmación sobre un suministro anterior al Día D discrepa del catálogo y Touchot. Sin constatación independiente, se mantiene atribuida y no se extrapola.
+- [S.Song, ficha de un IWC](https://www.ssongwatches.com/products/iwc-dirty-dozen-w-w-w-1). Leída. Medida y fondo a presión del ejemplar descrito. La comparación con la camisa es criterio editorial.
+- [Alessandro Squarzi, WatchFID, 19-7-2025](https://www.watchfid.com/watchfid-interviews-alessandro-squarzi/). Leídas las respuestas sobre su elección de relojes y los de mercadillo. Habla de su gusto personal, sin pronunciarse sobre esta serie.

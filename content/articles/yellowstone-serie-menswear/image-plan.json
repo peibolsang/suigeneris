@@ -10,53 +10,53 @@
   "images": [
     {
       "file": "filson.webp",
-      "section": "Rip Wheeler y la autoridad de ir siempre medio enfadado",
+      "section": "__intro__",
       "alt": "Personaje con sombrero marrón, gafas oscuras y chaqueta negra.",
-      "paragraph": 2,
+      "paragraph": 5,
       "referenceKey": "filson",
       "source": "Filson Europe",
       "sha256": "5825246bd180bbddd4daffe57a1987d0cf6d05a565ae81d82ebf384fa7224bf7",
-      "reason": "Permite observar personaje con sombrero marrón, gafas oscuras y chaqueta negra junto al pasaje «Rip Wheeler y la autoridad de ir siempre medio enfadado»."
+      "reason": "El cuello de la cazadora de Rip enmarca la camisa que ocupa el siguiente pasaje."
     },
     {
       "file": "wax.jpg",
-      "section": "Kayce Dutton y la mejor chaqueta de transición de toda la serie",
+      "section": "Limpia, sucia y todavía más sucia",
       "alt": "Personaje con sombrero oscuro y cazadora corta marrón.",
-      "paragraph": 2,
+      "paragraph": 1,
       "referenceKey": "wax",
       "source": "Public domain",
       "sha256": "d52a8b88a65e3f893b9eba373cda927f6f6bcf872f418e7bc6b925cd9eb2e34e",
-      "reason": "Permite observar personaje con sombrero oscuro y cazadora corta marrón junto al pasaje «Kayce Dutton y la mejor chaqueta de transición de toda la serie»."
+      "reason": "La lona marrón de Kayce sitúa la explicación de los pliegues y el desgaste."
     },
     {
       "file": "john.webp",
-      "section": "John Dutton no viste como un ranchero más",
+      "section": "El lujo de llevar un traje que te queda regular",
       "alt": "Personaje con sombrero negro, chaqueta marrón y vaqueros caminando junto a una cerca.",
-      "paragraph": 3,
+      "paragraph": 2,
       "referenceKey": "john",
       "source": "Vogue",
       "sha256": "e0670da225815b3c85ab1350f1ca5f0561aad90ebe5c0b0321e6e447402908fb",
-      "reason": "Permite observar personaje con sombrero negro, chaqueta marrón y vaqueros caminando junto a una cerca junto al pasaje «John Dutton no viste como un ranchero más»."
+      "reason": "La imagen de John permite comparar la holgura del vaquero y el largo de una de sus chaquetas."
     },
     {
       "file": "yellowdenim.webp",
-      "section": "Los iconos que se escapan si solo miras a Rip y Kayce",
+      "section": "Quince centímetros de pantalón",
       "alt": "Personaje con sombrero claro, pañuelo estampado y chaqueta amarilla.",
       "paragraph": 4,
       "referenceKey": "yellowdenim",
       "source": "Public domain",
       "sha256": "1cdad3198784b9cc8b309e1e7795869437a549919c299f3eb7ff044aecca8652",
-      "reason": "Permite observar personaje con sombrero claro, pañuelo estampado y chaqueta amarilla junto al pasaje «Los iconos que se escapan si solo miras a Rip y Kayce»."
+      "reason": "El pañuelo, el bordado del rancho y la cazadora amarilla amplían la gama de colores del barracón."
     },
     {
       "file": "jackets.jpg",
-      "section": "La etiqueta en pantalla y la ropa de la tienda",
+      "section": "Cuatro hombres a la puerta del rancho",
       "alt": "Cuatro personajes con distintos sombreros y chaquetas de tonos oscuros y marrones.",
       "paragraph": 1,
       "referenceKey": "jackets",
       "source": "Iconic Altenatives",
       "sha256": "2b72a3c2cc9d3d58ab4afa09be8d52b32b5ab698d63cd192ab5b7303d198f910",
-      "reason": "Permite observar cuatro personajes con distintos sombreros y chaquetas de tonos oscuros y marrones junto al pasaje «La etiqueta en pantalla y la ropa de la tienda»."
+      "reason": "La foto de grupo reúne los distintos largos, cuellos y colores del vestuario."
     }
   ],
   "excluded": [],

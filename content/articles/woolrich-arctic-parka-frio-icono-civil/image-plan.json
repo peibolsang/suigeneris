@@ -10,23 +10,23 @@
   "images": [
     {
       "file": "woolrich.avif",
-      "section": "Primero una fecha de lanzamiento, después una obra",
+      "section": "112 camas en Sourdough",
       "alt": "Persona con parka clara y gorro de pelo ante estructuras cubiertas de nieve.",
-      "paragraph": 3,
+      "paragraph": 2,
       "referenceKey": "woolrich",
       "source": "woolrich.com",
       "sha256": "ade7f20d7c00618ebeac0f2551c949cb22784a913dc12ac25a72a575f9a47f27",
-      "reason": "Permite observar persona con parka clara y gorro de pelo ante estructuras cubiertas de nieve junto al pasaje «Primero una fecha de lanzamiento, después una obra»."
+      "reason": "La imagen introduce el entorno de trabajo invernal sin identificar al retratado como empleado de Alyeska."
     },
     {
       "file": "parka.jpg",
-      "section": "La capucha organiza la parte superior",
+      "section": "A cubierto en Bolonia",
       "alt": "Parka azul oscura con capucha de ribete claro, tapeta y bolsillos con tapeta.",
-      "paragraph": 1,
+      "paragraph": 3,
       "referenceKey": "parka",
       "source": "fashiontechnews.zozo.com",
       "sha256": "83a820e81a1f967127fd93edcb4e773c3d2ce5fd03bb3ce22167143685635878",
-      "reason": "Permite observar parka azul oscura con capucha de ribete claro, tapeta y bolsillos con tapeta junto al pasaje «La capucha organiza la parte superior»."
+      "reason": "El frontal oscuro permite comparar el abrigo liso con un plumífero de pespuntes exteriores."
     }
   ],
   "excluded": [],

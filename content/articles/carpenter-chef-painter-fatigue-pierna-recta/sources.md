@@ -31,3 +31,7 @@ La consulta directa del PDF histórico oficial del U.S. Army Center of Military 
 No se encontró una discusión pertinente accesible en **r/malefashion**, pese a búsquedas dirigidas y un intento de búsqueda interna. **r/goodyearwelt** no aportó evidencia útil para estas familias de pantalones. Esas consultas sustantivas no se declaran completadas. Los registros detallan los accesos fallidos y separan testimonios de hechos.
 
 Se aplicó `human-writing` a la versión final, con lectura de su evaluación: se conserva la prosa útil, se corrige la premisa y se añaden fuentes y contexto donde cambia el argumento. El tiempo de lectura se calcula a 200 palabras por minuto del cuerpo legible, sin atributos MDX.
+
+## Revisión del 13 de diciembre de 2026
+
+[Lecturas y comprobaciones de esta edición](../../../docs/editorial-review/2026-12-13/textiles-sources.md) y [registro de investigación de la pieza](../../../docs/editorial-review/2026-10-18/workwear-denim-sources.md#carpenter-chef-painter-fatigue-pierna-recta). Se mantienen los límites de atribución que constan en ambos registros.

@@ -10,33 +10,33 @@
   "images": [
     {
       "file": "m13mwz.jpg",
-      "section": "Un pantalón dibujado desde la silla de montar",
+      "section": "El espejo del probador queda demasiado alto",
       "alt": "Vistas delantera y trasera de unos vaqueros azules de pierna recta.",
-      "paragraph": 2,
+      "paragraph": 1,
       "referenceKey": "m13mwz",
       "source": "Heddels.com",
       "sha256": "565a4c27c019f959feb6a71cfd01ce6ecad66b76e0fe3af81d20441b0818d215",
-      "reason": "Permite observar vistas delantera y trasera de unos vaqueros azules de pierna recta junto al pasaje «Un pantalón dibujado desde la silla de montar»."
+      "reason": "Las dos vistas permiten seguir la pernera desde la cintura y apreciar la posición de los bolsillos traseros."
     },
     {
       "file": "wrangler.jpeg",
-      "section": "Quiénes lo llevaron de verdad",
+      "section": "De gira con el sastre",
       "alt": "Anuncio ilustrado de Wrangler y Blue Bell con jinetes de rodeo.",
-      "paragraph": 2,
+      "paragraph": 3,
       "referenceKey": "wrangler",
       "source": "Cowboys and Indians Magazine",
       "sha256": "41dd7c3408966f0aeb0e218a62e0f5efacc280f67fd088f52b3acab97a442f2d",
-      "reason": "Permite observar anuncio ilustrado de Wrangler y Blue Bell con jinetes de rodeo junto al pasaje «Quiénes lo llevaron de verdad»."
+      "reason": "El anuncio de Blue Bell y Wrangler muestra cómo se utilizó el rodeo para presentar el pantalón al público."
     },
     {
       "file": "label.jpg",
-      "section": "Por qué sigue siendo un icono",
+      "section": "Z de cremallera",
       "alt": "Etiqueta amarilla Cowboy Cut y Pro Rodeo sobre unos vaqueros Wrangler.",
-      "paragraph": 1,
+      "paragraph": 2,
       "referenceKey": "label",
       "source": "Heddels.com",
       "sha256": "147ab9051343957cc0b42e86c858df8da3802f0f9c08bb37dfbeecf3b6f23e8a",
-      "reason": "Permite observar etiqueta amarilla Cowboy Cut y Pro Rodeo sobre unos vaqueros Wrangler junto al pasaje «Por qué sigue siendo un icono»."
+      "reason": "La etiqueta Cowboy Cut y Pro Rodeo identifica la familia comercial del ejemplar fotografiado."
     }
   ],
   "excluded": [],

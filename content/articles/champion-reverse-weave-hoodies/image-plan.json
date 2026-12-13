@@ -10,33 +10,33 @@
   "images": [
     {
       "file": "history.jpeg",
-      "section": "Girar el punto cambia el encogimiento",
+      "section": "Un cuarto de vuelta",
       "alt": "Lámina de patente con dibujos de una sudadera y sus paneles.",
-      "paragraph": 1,
+      "paragraph": 3,
       "referenceKey": "history",
       "source": "champion-eu.com",
       "sha256": "6902f80c742b9682765da9c2830e903b7bb5670109ca5adca8479995d3ffc62f",
-      "reason": "Permite observar lámina de patente con dibujos de una sudadera y sus paneles junto al pasaje «Girar el punto cambia el encogimiento»."
+      "reason": "La lámina permite seguir la orientación del punto y la disposición de las piezas."
     },
     {
       "file": "1919.jpg",
-      "section": "De la pista al campus y del campus a la calle",
+      "section": "Michigan se lleva en el pecho",
       "alt": "Collage de fotografías en blanco y negro de equipos y prendas deportivas.",
       "paragraph": 1,
       "referenceKey": "1919",
       "source": "champion-eu.com",
       "sha256": "1fd2cac546f6ddbd1b22db1785a82cd59c79f17c9c176049725a9d8c13c96b96",
-      "reason": "Permite observar collage de fotografías en blanco y negro de equipos y prendas deportivas junto al pasaje «De la pista al campus y del campus a la calle»."
+      "reason": "El archivo deportivo contextualiza la circulación de emblemas y prendas de equipo."
     },
     {
       "file": "closeup.webp",
-      "section": "La misma etiqueta admite prendas distintas",
+      "section": "Michigan se lleva en el pecho",
       "alt": "Detalle del cuello y la etiqueta roja y blanca de una sudadera negra Champion.",
-      "paragraph": 1,
+      "paragraph": 2,
       "referenceKey": "closeup",
       "source": "End Clothing",
       "sha256": "97424f8b55a84bae42be1aff901b40478c0fc7197ffeb93697a23adce3a0c6e9",
-      "reason": "Permite observar detalle del cuello y la etiqueta roja y blanca de una sudadera negra Champion junto al pasaje «La misma etiqueta admite prendas distintas»."
+      "reason": "Detalle de la etiqueta, útil para distinguir la línea de la prenda."
     }
   ],
   "excluded": [],

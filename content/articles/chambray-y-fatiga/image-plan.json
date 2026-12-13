@@ -9,34 +9,34 @@
   },
   "images": [
     {
-      "file": "elvis.jpg",
-      "section": "__intro__",
-      "alt": "Hombre con camisa azul de trabajo y una guitarra.",
-      "paragraph": 2,
-      "referenceKey": "elvis",
-      "source": "The Wall Street Journal",
-      "sha256": "31a60db0cbdc00db464d7e55135c021d590f04fb2acbb157f8df095fe78ced91",
-      "reason": "Permite observar hombre con camisa azul de trabajo y una guitarra junto al pasaje «Introducción»."
-    },
-    {
-      "file": "military.webp",
-      "section": "Por qué funciona tan bien",
-      "alt": "Grupo de personas con uniformes y pantalones verdes.",
-      "paragraph": 3,
-      "referenceKey": "military",
-      "source": "Heddels.com",
-      "sha256": "610f323cf3ec36c63e75d2352c5e71a74268e4819844b38df345589e3ab8aaca",
-      "reason": "Permite observar grupo de personas con uniformes y pantalones verdes junto al pasaje «Por qué funciona tan bien»."
-    },
-    {
       "file": "amekaji.jpg",
-      "section": "Ajustar la pareja al cuerpo",
+      "section": "__intro__",
       "alt": "Americana azul cruzada sobre camisa azul y pantalón verde, con mocasines.",
-      "paragraph": 1,
+      "paragraph": 2,
       "referenceKey": "amekaji",
       "source": "Pinterest via ko_otd",
       "sha256": "f19b97aa50e3711b244be5e699c388943ed985b61253cf3bb6479a772ed080d1",
-      "reason": "Permite observar americana azul cruzada sobre camisa azul y pantalón verde, con mocasines junto al pasaje «Ajustar la pareja al cuerpo»."
+      "reason": "Abre el artículo con la combinación de mocasines, pantalón verde y americana que se analiza a continuación."
+    },
+    {
+      "file": "elvis.jpg",
+      "section": "Dos uniformes a medias",
+      "alt": "Hombre con camisa azul de trabajo y una guitarra.",
+      "paragraph": 1,
+      "referenceKey": "elvis",
+      "source": "The Wall Street Journal",
+      "sha256": "31a60db0cbdc00db464d7e55135c021d590f04fb2acbb157f8df095fe78ced91",
+      "reason": "La guitarra y la camisa de trabajo ofrecen un ejemplo civil de ese azul claro."
+    },
+    {
+      "file": "military.webp",
+      "section": "Verde oliva con la raya bien marcada",
+      "alt": "Grupo de personas con uniformes y pantalones verdes.",
+      "paragraph": 1,
+      "referenceKey": "military",
+      "source": "Heddels.com",
+      "sha256": "610f323cf3ec36c63e75d2352c5e71a74268e4819844b38df345589e3ab8aaca",
+      "reason": "El grupo uniformado permite comparar la continuidad de color del uniforme con la combinación civil de la primera imagen."
     }
   ],
   "excluded": [],

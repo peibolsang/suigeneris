@@ -1,0 +1,7 @@
+# Notas de edición
+
+[Transcripción 3x07](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s03e07&tv-show=yellowstone-2018), diálogo sobre Murdoch’s y Filson. Contrastado con [3x06](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s03e06&tv-show=yellowstone-2018), atribución del texto anterior que se corrige.
+
+Testimonios de Johnetta Boone leídos en [ELLE, Kate Nelson, 19 de diciembre de 2022](https://www.elle.com/culture/movies-tv/a42269402/yellowstone-costume-designer-johnette-boone-interview/) sobre tintes, Rainwater, las prendas de John y las colaboraciones, [Cowboys & Indians, Allie Jones, 7 de febrero de 2022](https://www.cowboysindians.com/2022/02/yellowstone-costume-designer/) sobre relevo y prendas prestadas, y [Vogue, Elise Taylor, 29 de noviembre de 2024](https://www.vogue.com/article/the-cowboy-clothing-of-yellowstone), envejecimiento, sombreros, largos y trajes.
+
+[Evan Malachosky, Gear Patrol, 23 de diciembre de 2023](https://www.gearpatrol.com/style/yellowstone-jackets/), identificaciones periodísticas, declaraciones de Carter y Grimes. El largo modificado de la Filson es una hipótesis. [Freenote Cloth, RJ-1 Oak](https://freenotecloth.com/collections/jackets/products/riders-jacket-waxed-canvas-oak), modelo comercial. [Albert Muzquiz, Heddels, diciembre de 2020](https://www.heddels.com/2020/12/talking-fashion-history-dr-sonya-abrego/), entrevista a Sonya Abrego, pasaje sobre la expansión nacional en la posguerra.

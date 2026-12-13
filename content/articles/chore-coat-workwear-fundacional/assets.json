@@ -40,6 +40,26 @@
       "width": 2000,
       "height": 2500,
       "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/chore-coat-workwear-fundacional/be523f3112f0d93d263f513b0ee879d9ef3cbd53bfa8c1c06b16671428935682.jpg"
+    },
+    {
+      "originalName": "cover.jpg",
+      "sha256": "f6e1dce3be42ea7be5a1a1aca25e3d767393a9570d12f0897ab33226433fe2b7",
+      "pathname": "suigeneris/articles/chore-coat-workwear-fundacional/f6e1dce3be42ea7be5a1a1aca25e3d767393a9570d12f0897ab33226433fe2b7.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 249032,
+      "width": 2048,
+      "height": 1360,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/chore-coat-workwear-fundacional/f6e1dce3be42ea7be5a1a1aca25e3d767393a9570d12f0897ab33226433fe2b7.jpg"
+    },
+    {
+      "originalName": "bill-cunningham-shelby-rodriguez.jpg",
+      "sha256": "e50389136af9868378f63e1e3961f397db408ada81c2aec20d016ba4ea822f19",
+      "pathname": "suigeneris/articles/chore-coat-workwear-fundacional/e50389136af9868378f63e1e3961f397db408ada81c2aec20d016ba4ea822f19.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 118113,
+      "width": 700,
+      "height": 1050,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/chore-coat-workwear-fundacional/e50389136af9868378f63e1e3961f397db408ada81c2aec20d016ba4ea822f19.jpg"
     }
   ]
 }

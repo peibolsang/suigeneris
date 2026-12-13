@@ -10,13 +10,13 @@
   "images": [
     {
       "file": "dirty.webp",
-      "section": "Los doce nombres y una cronología menos cómoda",
+      "section": "Con permiso de Lee Marvin",
       "alt": "Doce relojes de esfera negra y pequeño segundero alineados en una cuadrícula.",
-      "paragraph": 1,
+      "paragraph": 3,
       "referenceKey": "dirty",
       "source": "Grana Watch co.",
       "sha256": "187dda600a638418744776a3d28e862b7b8ecb8566379234546db7d87ee554ae",
-      "reason": "Permite observar doce relojes de esfera negra y pequeño segundero alineados en una cuadrícula junto al pasaje «Los doce nombres y una cronología menos cómoda»."
+      "reason": "Las doce esferas juntas permiten comparar el tamaño aparente de las cifras y los segunderos."
     }
   ],
   "excluded": [],

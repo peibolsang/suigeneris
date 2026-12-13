@@ -1,0 +1,6 @@
+# Notas de edición y fuentes
+
+- [ronearc y respuestas en r/malefashionadvice, diciembre de 2019](https://www.reddit.com/r/malefashionadvice/comments/edalm8/revisiting_fallwinter_favorites_n1_deck_jackets/). Opiniones sobre el sello USN en una reproducción, incluida la analogía deportiva. La pertenencia a la Marina es declaración del participante.
+- [John Bobey, Heddels, 16 de noviembre de 2017](https://www.heddels.com/2017/11/behind-the-n-1-deck-coat-the-peacoats-rugged-successor/). Apartados sobre chaquetas de 1942 y 1943, ganchos, cinturilla y puños. No se usa la identificación incierta de prendas individuales durante el desembarco.
+- [Buzz Rickson’s, BR15345](https://www.buzzricksons.com/jackets/715-type-n-1-deck-khaki-demotex.html) y [RRL, 538590](https://www.ralphlauren.com/men-clothing-jackets-coats-vests/corduroy-collar-cotton-deck-jacket/0043559210.html). Fichas leídas de ambas prendas, forro y detalles de cierre. La relación con la N-1 es comparación editorial. RRL habla de inspiración náutica.
+- [r/rawdenim, Fit Check, 2023](https://www.reddit.com/r/rawdenim/comments/185fa1t/fit_check_real_mccoys_n1_deck_jacket/). Testimonios contradictorios sobre la conveniencia de reducir talla. No se infiere decisión final.

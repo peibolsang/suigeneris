@@ -1,0 +1,215 @@
+{
+  "version": 1,
+  "images": [
+    {
+      "originalName": "fly.jpg",
+      "sha256": "43cbd0ab2d33c6973cd0c19cc761b1731cf42895813d09a9b8b71e1c1f461b06",
+      "pathname": "suigeneris/articles/guia-cazadoras-militares/43cbd0ab2d33c6973cd0c19cc761b1731cf42895813d09a9b8b71e1c1f461b06.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 415517,
+      "width": 1800,
+      "height": 1298,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/guia-cazadoras-militares/43cbd0ab2d33c6973cd0c19cc761b1731cf42895813d09a9b8b71e1c1f461b06.jpg"
+    },
+    {
+      "originalName": "pilot.jpg",
+      "sha256": "6db0fa284fcc350d40a9fb0a2f1e90837ec9ad3787641ef227afb36ed34fb52b",
+      "pathname": "suigeneris/articles/guia-cazadoras-militares/6db0fa284fcc350d40a9fb0a2f1e90837ec9ad3787641ef227afb36ed34fb52b.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 2227749,
+      "width": 1576,
+      "height": 1966,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/guia-cazadoras-militares/6db0fa284fcc350d40a9fb0a2f1e90837ec9ad3787641ef227afb36ed34fb52b.jpg"
+    },
+    {
+      "originalName": "a2.jpg",
+      "sha256": "cb0c318f200f2aba92bdfe48e7754b8c29e1e29fb652e624969fcce289099898",
+      "pathname": "suigeneris/articles/guia-cazadoras-militares/cb0c318f200f2aba92bdfe48e7754b8c29e1e29fb652e624969fcce289099898.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 8982046,
+      "width": 3222,
+      "height": 4792,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/guia-cazadoras-militares/cb0c318f200f2aba92bdfe48e7754b8c29e1e29fb652e624969fcce289099898.jpg"
+    },
+    {
+      "originalName": "ma1.jpg",
+      "sha256": "0f65cd4bc59e3806ba908f81b3fb0d663dc92d41db73d72994126c2339a64fda",
+      "pathname": "suigeneris/articles/guia-cazadoras-militares/0f65cd4bc59e3806ba908f81b3fb0d663dc92d41db73d72994126c2339a64fda.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 53809,
+      "width": 600,
+      "height": 450,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/guia-cazadoras-militares/0f65cd4bc59e3806ba908f81b3fb0d663dc92d41db73d72994126c2339a64fda.jpg"
+    },
+    {
+      "originalName": "hurston.jpg",
+      "sha256": "6c2bda7499a90db472a65505ca4e562357c3d15a123f397ff3a775f68475c412",
+      "pathname": "suigeneris/articles/guia-cazadoras-militares/6c2bda7499a90db472a65505ca4e562357c3d15a123f397ff3a775f68475c412.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 1078864,
+      "width": 2000,
+      "height": 1500,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/guia-cazadoras-militares/6c2bda7499a90db472a65505ca4e562357c3d15a123f397ff3a775f68475c412.jpg"
+    },
+    {
+      "originalName": "deck.jpg",
+      "sha256": "119a51bf43d4379fbc20fa78462cfc4d3c7be09459a6b324bfc441b7f57fa187",
+      "pathname": "suigeneris/articles/guia-cazadoras-militares/119a51bf43d4379fbc20fa78462cfc4d3c7be09459a6b324bfc441b7f57fa187.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 131125,
+      "width": 1000,
+      "height": 562,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/guia-cazadoras-militares/119a51bf43d4379fbc20fa78462cfc4d3c7be09459a6b324bfc441b7f57fa187.jpg"
+    },
+    {
+      "originalName": "m41.jpg",
+      "sha256": "86920bfb79a0190923daa2ffd6ef982dbb52b8f31ee42726fa2935d73c59dbaf",
+      "pathname": "suigeneris/articles/guia-cazadoras-militares/86920bfb79a0190923daa2ffd6ef982dbb52b8f31ee42726fa2935d73c59dbaf.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 1715689,
+      "width": 4550,
+      "height": 4550,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/guia-cazadoras-militares/86920bfb79a0190923daa2ffd6ef982dbb52b8f31ee42726fa2935d73c59dbaf.jpg"
+    },
+    {
+      "originalName": "m43.jpg",
+      "sha256": "cbeec64015e15449d8207c6257bb413afb382d42d509082f672778d32ae79d88",
+      "pathname": "suigeneris/articles/guia-cazadoras-militares/cbeec64015e15449d8207c6257bb413afb382d42d509082f672778d32ae79d88.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 4296353,
+      "width": 5185,
+      "height": 6926,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/guia-cazadoras-militares/cbeec64015e15449d8207c6257bb413afb382d42d509082f672778d32ae79d88.jpg"
+    },
+    {
+      "originalName": "ike3.jpg",
+      "sha256": "f3bd32eed48d4589345049066764b326ea0f30fe87a2085cc20db8da9cf3a1e5",
+      "pathname": "suigeneris/articles/guia-cazadoras-militares/f3bd32eed48d4589345049066764b326ea0f30fe87a2085cc20db8da9cf3a1e5.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 46317,
+      "width": 500,
+      "height": 500,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/guia-cazadoras-militares/f3bd32eed48d4589345049066764b326ea0f30fe87a2085cc20db8da9cf3a1e5.jpg"
+    },
+    {
+      "originalName": "m65.jpg",
+      "sha256": "578d3e146013362df53dc62a39a1066b412983a2cf87ca47bd8175bc946636b8",
+      "pathname": "suigeneris/articles/guia-cazadoras-militares/578d3e146013362df53dc62a39a1066b412983a2cf87ca47bd8175bc946636b8.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 2435923,
+      "width": 3000,
+      "height": 4000,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/guia-cazadoras-militares/578d3e146013362df53dc62a39a1066b412983a2cf87ca47bd8175bc946636b8.jpg"
+    },
+    {
+      "originalName": "roughwear.jpg",
+      "sha256": "3883fc0185a9c49e077b8f36cee660725d01dfec27498271096fff9fa94a7786",
+      "pathname": "suigeneris/articles/guia-cazadoras-militares/3883fc0185a9c49e077b8f36cee660725d01dfec27498271096fff9fa94a7786.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 70586,
+      "width": 600,
+      "height": 600,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/guia-cazadoras-militares/3883fc0185a9c49e077b8f36cee660725d01dfec27498271096fff9fa94a7786.jpg"
+    },
+    {
+      "originalName": "label.jpg",
+      "sha256": "da227b73b40b725ef72809566a22e573644141af39a01b3da378d3d65a3a5300",
+      "pathname": "suigeneris/articles/guia-cazadoras-militares/da227b73b40b725ef72809566a22e573644141af39a01b3da378d3d65a3a5300.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 145583,
+      "width": 600,
+      "height": 246,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/guia-cazadoras-militares/da227b73b40b725ef72809566a22e573644141af39a01b3da378d3d65a3a5300.jpg"
+    },
+    {
+      "originalName": "m422.jpg",
+      "sha256": "2f14c9380d5990f67da0e1425f0c97328d3c2754f313a4c4a4b0d9270aa13a78",
+      "pathname": "suigeneris/articles/guia-cazadoras-militares/2f14c9380d5990f67da0e1425f0c97328d3c2754f313a4c4a4b0d9270aa13a78.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 141410,
+      "width": 600,
+      "height": 667,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/guia-cazadoras-militares/2f14c9380d5990f67da0e1425f0c97328d3c2754f313a4c4a4b0d9270aa13a78.jpg"
+    },
+    {
+      "originalName": "buzz.png",
+      "sha256": "39a0cfbeef44f47e445cbf4253ecfd32bd9e287bde8072a13f4c271c5fb6fb87",
+      "pathname": "suigeneris/articles/guia-cazadoras-militares/39a0cfbeef44f47e445cbf4253ecfd32bd9e287bde8072a13f4c271c5fb6fb87.png",
+      "contentType": "image/png",
+      "bytes": 1082024,
+      "width": 1080,
+      "height": 1080,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/guia-cazadoras-militares/39a0cfbeef44f47e445cbf4253ecfd32bd9e287bde8072a13f4c271c5fb6fb87.png"
+    },
+    {
+      "originalName": "m65b.png",
+      "sha256": "cf575d4791ae4dd00af603929515fc573269826c393e1443557113ca95536361",
+      "pathname": "suigeneris/articles/guia-cazadoras-militares/cf575d4791ae4dd00af603929515fc573269826c393e1443557113ca95536361.png",
+      "contentType": "image/png",
+      "bytes": 1222904,
+      "width": 1080,
+      "height": 1080,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/guia-cazadoras-militares/cf575d4791ae4dd00af603929515fc573269826c393e1443557113ca95536361.png"
+    },
+    {
+      "originalName": "p4948.png",
+      "sha256": "8efb05489613195cf710dd793339660ad5fe63095adee730915b23c4a63b54f4",
+      "pathname": "suigeneris/articles/guia-cazadoras-militares/8efb05489613195cf710dd793339660ad5fe63095adee730915b23c4a63b54f4.png",
+      "contentType": "image/png",
+      "bytes": 648449,
+      "width": 1080,
+      "height": 1080,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/guia-cazadoras-militares/8efb05489613195cf710dd793339660ad5fe63095adee730915b23c4a63b54f4.png"
+    },
+    {
+      "originalName": "jungle.jpg",
+      "sha256": "ddf05a3fe574c0955fb936f78247f131bd945bde836c503dcc65074f0632972a",
+      "pathname": "suigeneris/articles/guia-cazadoras-militares/ddf05a3fe574c0955fb936f78247f131bd945bde836c503dcc65074f0632972a.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 843042,
+      "width": 3680,
+      "height": 3681,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/guia-cazadoras-militares/ddf05a3fe574c0955fb936f78247f131bd945bde836c503dcc65074f0632972a.jpg"
+    },
+    {
+      "originalName": "g1-pritzker.jpg",
+      "sha256": "4fa3378178fbe7901537aa3d83f97af8cdc323ecdd26b12a2c2133035169df33",
+      "pathname": "suigeneris/articles/guia-cazadoras-militares/4fa3378178fbe7901537aa3d83f97af8cdc323ecdd26b12a2c2133035169df33.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 151447,
+      "width": 1083,
+      "height": 1263,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/guia-cazadoras-militares/4fa3378178fbe7901537aa3d83f97af8cdc323ecdd26b12a2c2133035169df33.jpg"
+    },
+    {
+      "originalName": "g1-talla.jpg",
+      "sha256": "b14a19d3b2b8241ffe1acc98d15dfd1e5dbe53e633e9fb71c8548ecde30d3314",
+      "pathname": "suigeneris/articles/guia-cazadoras-militares/b14a19d3b2b8241ffe1acc98d15dfd1e5dbe53e633e9fb71c8548ecde30d3314.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 185113,
+      "width": 600,
+      "height": 700,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/guia-cazadoras-militares/b14a19d3b2b8241ffe1acc98d15dfd1e5dbe53e633e9fb71c8548ecde30d3314.jpg"
+    },
+    {
+      "originalName": "toys-b10.jpg",
+      "sha256": "faf70a36f591a6e26bf0ddb26c8c029ff8fbb9b0b950c04f21d9e7695f3d91c9",
+      "pathname": "suigeneris/articles/guia-cazadoras-militares/faf70a36f591a6e26bf0ddb26c8c029ff8fbb9b0b950c04f21d9e7695f3d91c9.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 203403,
+      "width": 1500,
+      "height": 1500,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/guia-cazadoras-militares/faf70a36f591a6e26bf0ddb26c8c029ff8fbb9b0b950c04f21d9e7695f3d91c9.jpg"
+    },
+    {
+      "originalName": "toys-b15.jpg",
+      "sha256": "5c2db3bb95481de65dcd9fd9b007d561e4af5c0d454cb2e01a6d7c9d2cc85c21",
+      "pathname": "suigeneris/articles/guia-cazadoras-militares/5c2db3bb95481de65dcd9fd9b007d561e4af5c0d454cb2e01a6d7c9d2cc85c21.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 384126,
+      "width": 2000,
+      "height": 2000,
+      "src": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/guia-cazadoras-militares/5c2db3bb95481de65dcd9fd9b007d561e4af5c0d454cb2e01a6d7c9d2cc85c21.jpg"
+    }
+  ]
+}

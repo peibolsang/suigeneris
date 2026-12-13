@@ -1,10 +1,10 @@
 {
-  "title": "Una chaqueta con sitio para trabajar",
+  "title": "La chaqueta azul de Bill Cunningham",
   "slug": "chore-coat-workwear-fundacional",
   "popularityId": "chore-coat-workwear-fundacional",
-  "excerpt": "Los bolsillos, la holgura y el tejido explican cómo una chaqueta de faena encontró sitio junto al vaquero, el chino y la camisa de todos los días.",
+  "excerpt": "En el Carnegie Hall bastaron una bicicleta y una chaqueta de faena para que todo Nueva York supiera a quién echaba de menos. ¿Qué tenía de particular aquella prenda tan corriente?",
   "publishedAt": "2026-03-10",
-  "readTime": "4 min",
+  "readTime": "5 min",
   "category": "workwear",
   "storyType": "Iconos",
   "tags": [
@@ -12,8 +12,8 @@
     "Chore Coat",
     "Denim"
   ],
-  "heroImage": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/chore-coat-workwear-fundacional/3469db7886c1d980f8ff773c7c427eac60f035ef95d93a92f9a74e1290be05b6.png",
-  "heroAlt": "Ilustración generada con IA de un hombre con chaqueta azul de trabajo junto a un banco de taller.",
+  "heroImage": "https://l5qvlhf8sdqpfoxu.public.blob.vercel-storage.com/suigeneris/articles/chore-coat-workwear-fundacional/f6e1dce3be42ea7be5a1a1aca25e3d767393a9570d12f0897ab33226433fe2b7.jpg",
+  "heroAlt": "Bill Cunningham sonríe con la cámara al cuello y la chaqueta azul de faena ante una mujer que lleva a un niño en brazos.",
   "relatedSlugs": [
     "chambray-y-fatiga",
     "m65-legado-civil"

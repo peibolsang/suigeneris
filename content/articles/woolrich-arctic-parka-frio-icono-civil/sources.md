@@ -1,0 +1,7 @@
+# Notas de edición y fuentes
+
+- [Paola Montanaro, GQ Italia, 14 de junio de 2022](https://www.gqitalia.it/moda/article/pitti-immagine-uomo-40-anni-di-wp-lavori-in-corso). Leída la crónica de los viajes de los Calori, la maleta como recurso narrativo y los catálogos dibujados. [WP, cronología](https://wpstore.com/pages/about), entradas de 1982 a 1986 y 1998-99 sobre la tienda y la licencia.
+- [Alyeska, construcción](https://alyeska-pipe.com/pipeline_facts/taps-construction/) y [The Facts, historia de TAPS, p. 82](https://alyeska-pipe.com/wp-content/uploads/2025/01/24-APSC-0352-FACTBOOK-UPDATE-FOR-WEB-FINAL1_AA.pdf#page=83). Leídos los datos de plazas, longitud y calendario. No certifican la ropa usada.
+- [Woolrich EE. UU.](https://woolrich.us/pages/woolrich-heritage) y [Woolrich Italia](https://www.woolrich.com/it/it/woolrich-parka.html). La segunda versión añade intención original al uso posterior descrito por la primera. No hay contrato verificado.
+- [Evolution, CFWOOU0866MRUT0001](https://www.woolrich.com/it/it/arctic-parka-evolution-in-ramar-cloth-CFWOOU0866MRUT0001_BLK.html). Descripción, materiales y lluvia ligera. [LocoDownInAcapulco, r/malefashionadvice](https://www.reddit.com/r/malefashionadvice/comments/1pjghsx/mens_parkas_winter_coats/), comentario personal sobre el pecho en una de las variantes.
+- [Simon Crompton, Permanent Style, enero de 2022](https://www.permanentstyle.com/2022/01/down-parka-from-nigel-cabourn-how-great-things-age.html). Acceso bloqueado al artículo sobre Nigel Cabourn. No se han incorporado afirmaciones suyas.

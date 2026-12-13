@@ -10,23 +10,23 @@
   "images": [
     {
       "file": "germanarmy.webp",
-      "section": "El origen exige separar diseño y suministro",
+      "section": "Zapatillas de pabellón",
       "alt": "Grupo de soldados con uniformes verdes en el exterior.",
       "paragraph": 3,
       "referenceKey": "germanarmy",
       "source": "The Modest Man",
       "sha256": "021452cb2424031b6d02547c3859f73b486d1f3406405bbfdf80028c5d854ccb",
-      "reason": "Permite observar grupo de soldados con uniformes verdes en el exterior junto al pasaje «El origen exige separar diseño y suministro»."
+      "reason": "El grupo de soldados sitúa el origen institucional del calzado sin pretender identificar el modelo que llevan."
     },
     {
       "file": "gat.webp",
-      "section": "Los materiales cambian la escala aparente",
+      "section": "Cuánto blanco asoma bajo el pantalón",
       "alt": "Par de zapatillas de perfil bajo con refuerzos grises y suelas color miel.",
       "paragraph": 1,
       "referenceKey": "gat",
       "source": "Heddels.com",
       "sha256": "308d34efc27b9786f5dce81aa20735aa823f69a81913c9514dab0cfb31e7918a",
-      "reason": "Permite observar par de zapatillas de perfil bajo con refuerzos grises y suelas color miel junto al pasaje «Los materiales cambian la escala aparente»."
+      "reason": "El perfil de la zapatilla permite distinguir la altura de la goma y las dos superficies del empeine."
     }
   ],
   "excluded": [],

@@ -12,31 +12,31 @@
       "file": "building.jpg",
       "section": "__intro__",
       "alt": "Fachada de ladrillo con los rótulos Cone Mills Corporation y White Oak Plant.",
-      "paragraph": 1,
+      "paragraph": 3,
       "referenceKey": "building",
       "source": "Heddels.com",
       "sha256": "a3a3d5cf340980baafd851f10682bdad90fe587aa419f257790720af6655b027",
-      "reason": "Permite observar fachada de ladrillo con los rótulos Cone Mills Corporation y White Oak Plant junto al pasaje «Introducción»."
+      "reason": "El rótulo sitúa el regreso de Lindsey en la planta de Cone en Greensboro."
     },
     {
       "file": "machines.webp",
-      "section": "__intro__",
+      "section": "Todo el mundo tiene el último rollo",
       "alt": "Pasillo de una nave con filas de telares.",
-      "paragraph": 2,
+      "paragraph": 3,
       "referenceKey": "machines",
       "source": "A Continuous Lean",
       "sha256": "cb2bd5237fbbd056083a22579dd15190730c8647902487cf0e91d3672845d173",
-      "reason": "Permite observar pasillo de una nave con filas de telares junto al pasaje «Introducción»."
+      "reason": "La vista de la nave permite apreciar la escala industrial del tejido antes del cierre."
     },
     {
       "file": "plant.jpg",
-      "section": "__intro__",
+      "section": "Índigo recién llegado de Georgia",
       "alt": "Ilustración panorámica del complejo White Oak Mills en Greensboro.",
-      "paragraph": 5,
+      "paragraph": 1,
       "referenceKey": "plant",
       "source": "Wikipedia",
       "sha256": "d2cf8d1eed26ee53291e39289aaf403270e40f6f787e79734e2bc089b8ef5bf5",
-      "reason": "Permite observar ilustración panorámica del complejo White Oak Mills en Greensboro junto al pasaje «Introducción»."
+      "reason": "La panorámica del complejo ayuda a dimensionar la pequeña operación de Proximity."
     }
   ],
   "excluded": [],

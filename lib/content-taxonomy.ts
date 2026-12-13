@@ -29,7 +29,7 @@ export const categories = [
     navLabel: "Elevated Casual",
     kicker: "Casual afinado",
     description:
-      "El terreno donde conviven Aaron Levine, el sportswear civilizado y una noción más madura de la ropa cotidiana.",
+      "Una americana sobre una camiseta, unos mocasines con vaqueros. La soltura del sportswear con el cuidado de la sastrería.",
   },
   {
     slug: "ivy",
@@ -58,28 +58,16 @@ export const storyTypes = [
       "Piezas donde el arco principal pasa por el origen, la evolución y la vida cultural de una prenda, marca o material.",
   },
   {
-    slug: "variantes",
-    label: "Variantes",
-    description:
-      "Artículos que ordenan familias cercanas y enseñan a distinguir versiones, ramas y diferencias que suelen mezclarse.",
-  },
-  {
     slug: "iconos",
     label: "Iconos",
     description:
-      "Perfiles de prendas, modelos, tejidos y objetos que siguen importando por su forma, su lógica y su peso cultural.",
+      "Prendas, tejidos y personajes que han dejado huella en la forma de vestir.",
   },
   {
     slug: "como-llevarlo",
     label: "Cómo llevarlo",
     description:
       "Lecturas orientadas al uso real: combinaciones, equilibrio visual y criterios para integrar una pieza en el armario.",
-  },
-  {
-    slug: "opinion",
-    label: "Opinión",
-    description:
-      "Textos donde manda una tesis editorial clara sobre gusto, método o cultura material dentro del menswear.",
   },
 ] as const;
 

@@ -10,33 +10,33 @@
   "images": [
     {
       "file": "type1.jpg",
-      "section": "Type I, la chaqueta de trabajo todavía marcada por el ajuste",
+      "section": "La hebilla de Patricia",
       "alt": "Chaqueta corta de denim con un bolsillo de pecho y pliegues delanteros.",
       "paragraph": 2,
       "referenceKey": "type1",
       "source": "Reddit",
       "sha256": "525b4706702f6c36c7a76edd28e7169dcff1944775eea8a04062570dfaf32df5",
-      "reason": "Permite observar chaqueta corta de denim con un bolsillo de pecho y pliegues delanteros junto al pasaje «Type I, la chaqueta de trabajo todavía marcada por el ajuste»."
+      "reason": "El bolsillo único y los pliegues de esta Type I permiten la comparación con la descripción de la pieza de archivo."
     },
     {
       "file": "type2.webp",
-      "section": "Type II, la transición hacia una chaqueta más equilibrada",
+      "section": "Poco duró la 507",
       "alt": "Chaqueta de denim con dos bolsillos de pecho con tapeta y pliegues junto al cierre.",
-      "paragraph": 2,
+      "paragraph": 1,
       "referenceKey": "type2",
       "source": "Son of a Stag",
       "sha256": "f219500a43ca9b5517bef3a3d23a313f8fb81fa4abf3e4867fd740cd05891d01",
-      "reason": "Permite observar chaqueta de denim con dos bolsillos de pecho con tapeta y pliegues junto al cierre junto al pasaje «Type II, la transición hacia una chaqueta más equilibrada»."
+      "reason": "La vista frontal muestra los dos bolsillos con tapeta y los pliegues que conserva la 507."
     },
     {
       "file": "type3.jpg",
-      "section": "Type III, la línea que sí fija la Trucker moderna",
+      "section": "Jack Lucier coge el lápiz",
       "alt": "Chaqueta de denim oscuro con costuras oblicuas desde los bolsillos hacia la cintura.",
-      "paragraph": 1,
+      "paragraph": 2,
       "referenceKey": "type3",
       "source": "3sixteen",
       "sha256": "8eb1112d6ff10e5bdded20b5620f20255e43ffaf288ecaa787f62d09a832e64d",
-      "reason": "Permite observar chaqueta de denim oscuro con costuras oblicuas desde los bolsillos hacia la cintura junto al pasaje «Type III, la línea que sí fija la Trucker moderna»."
+      "reason": "Las costuras oblicuas de la Type III llevan la mirada desde los bolsillos hasta la cintura."
     }
   ],
   "excluded": [],
