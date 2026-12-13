@@ -8,7 +8,7 @@ export const dynamic = "force-static";
 export const metadata: Metadata = createPageMetadata({
   title: "Explorar",
   description:
-    "Un mapa del archivo por tipo de historia: lo básico, historia, variantes, iconos, cómo llevarlo y opinión.",
+    "Explora el archivo de Sui géneris por tipo de lectura, desde guías para reconocer tejidos hasta historias de prendas y marcas.",
   path: "/explorar",
 });
 
@@ -21,9 +21,8 @@ export default async function ExplorePage() {
         <div className="max-w-4xl">
           <p className="container-label">Explorar</p>
           <p className="mt-3 max-w-3xl text-lg leading-[1.65] tracking-[-0.01em] text-[var(--muted)]">
-            Una entrada al archivo por tipo editorial. Aquí las historias se
-            ordenan por la clase de lectura que proponen: puertas de entrada,
-            genealogías, variantes, iconos, criterios de uso y tesis.
+            Aprende a distinguir tejidos, descubre de dónde viene una prenda,
+            conoce a quienes la hicieron famosa o busca ideas para llevarla.
           </p>
         </div>
 

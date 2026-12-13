@@ -18,10 +18,6 @@ type NavigationMenuTriggerProps = React.ComponentPropsWithoutRef<
   typeof NavigationMenuPrimitive.Trigger
 >;
 
-type NavigationMenuItemProps = React.ComponentPropsWithoutRef<
-  typeof NavigationMenuPrimitive.Item
->;
-
 type NavigationMenuContentProps = React.ComponentPropsWithoutRef<
   typeof NavigationMenuPrimitive.Content
 >;
@@ -56,7 +52,7 @@ const NavigationMenuList = React.forwardRef<
   <NavigationMenuPrimitive.List
     ref={ref}
     className={joinClasses(
-      "flex list-none items-center justify-center gap-2",
+      "flex list-none items-center justify-center gap-1 sm:gap-2",
       className,
     )}
     {...props}
@@ -64,17 +60,7 @@ const NavigationMenuList = React.forwardRef<
 ));
 NavigationMenuList.displayName = NavigationMenuPrimitive.List.displayName;
 
-const NavigationMenuItem = React.forwardRef<
-  React.ElementRef<typeof NavigationMenuPrimitive.Item>,
-  NavigationMenuItemProps
->(({ className, ...props }, ref) => (
-  <NavigationMenuPrimitive.Item
-    ref={ref}
-    className={joinClasses("relative", className)}
-    {...props}
-  />
-));
-NavigationMenuItem.displayName = NavigationMenuPrimitive.Item.displayName;
+const NavigationMenuItem = NavigationMenuPrimitive.Item;
 
 const NavigationMenuTrigger = React.forwardRef<
   React.ElementRef<typeof NavigationMenuPrimitive.Trigger>,
@@ -83,14 +69,14 @@ const NavigationMenuTrigger = React.forwardRef<
   <NavigationMenuPrimitive.Trigger
     ref={ref}
     className={joinClasses(
-      "group inline-flex h-10 items-center justify-center gap-1.5 rounded-full px-4 font-sans text-[0.74rem] font-semibold uppercase tracking-[0.22em] text-[var(--muted)] transition-colors hover:text-[var(--foreground)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent)] data-[state=open]:bg-white data-[state=open]:text-[var(--foreground)]",
+      "group inline-flex h-11 cursor-pointer items-center justify-center gap-1 rounded-full px-2 font-sans text-sm font-medium text-[var(--muted)] sm:gap-1.5 sm:px-4 sm:text-[0.9375rem] transition-colors hover:text-[var(--foreground)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent)] data-[state=open]:text-[var(--foreground)] motion-reduce:transition-none",
       className,
     )}
     {...props}
   >
     {children}
     <ChevronDownIcon
-      className="relative top-px h-3.5 w-3.5 shrink-0 transition-transform duration-200 group-data-[state=open]:rotate-180"
+      className="relative top-px h-3.5 w-3.5 shrink-0 transition-transform duration-200 group-data-[state=open]:rotate-180 motion-reduce:transition-none"
       aria-hidden="true"
     />
   </NavigationMenuPrimitive.Trigger>
@@ -128,7 +114,7 @@ const NavigationMenuViewport = React.forwardRef<
     <NavigationMenuPrimitive.Viewport
       ref={ref}
       className={joinClasses(
-        "relative mt-3 h-[var(--radix-navigation-menu-viewport-height)] w-full origin-top overflow-hidden border border-[var(--line)] bg-[var(--panel)] shadow-[var(--shadow)] backdrop-blur-md transition-[width,height] duration-300 data-[state=closed]:animate-out data-[state=closed]:fade-out data-[state=open]:animate-in data-[state=open]:fade-in md:w-[var(--radix-navigation-menu-viewport-width)]",
+        "relative mt-3 h-[var(--radix-navigation-menu-viewport-height)] w-full origin-top overflow-hidden border border-[var(--line)] bg-[var(--panel)] shadow-[var(--shadow)] backdrop-blur-md transition-[width,height] duration-300 motion-reduce:transition-none data-[state=closed]:animate-out data-[state=closed]:fade-out data-[state=open]:animate-in data-[state=open]:fade-in md:w-[var(--radix-navigation-menu-viewport-width)]",
         className,
       )}
       {...props}

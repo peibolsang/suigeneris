@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { ArchiveHeader } from "@/components/archive-header";
 import { ArchiveStoryRow } from "@/components/archive-story-row";
 import {
   getArticlesByStoryType,
@@ -56,18 +57,12 @@ export default async function StoryTypePage({ params }: StoryTypePageProps) {
   return (
     <main className="pb-12 pt-8">
       <section className="panel p-6 md:p-8">
-        <div className="max-w-4xl">
-          <p className="container-label whitespace-nowrap text-[0.86rem] tracking-[0.18em] sm:text-[0.92rem] sm:tracking-[0.22em] md:text-[0.96rem] md:tracking-[0.28em]">
-            {storyType.label}
-          </p>
-          <p className="mt-3 max-w-none whitespace-nowrap text-lg leading-[1.65] tracking-[-0.01em] text-[var(--muted)]">
-            {storyType.description}
-          </p>
-        </div>
-
-        <div className="mt-8 border-t border-[var(--line)]" />
-
-        <div className="mt-5">
+        <ArchiveHeader
+          kicker="Explorar"
+          title={storyType.label}
+          description={storyType.description}
+        />
+        <div className="[&>article:first-child]:pt-0">
           {articles.map((article, index) => (
             <ArchiveStoryRow
               key={article.slug}
