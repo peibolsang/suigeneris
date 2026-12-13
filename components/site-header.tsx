@@ -50,31 +50,22 @@ export async function SiteHeader() {
   ];
 
   return (
-    <header className="relative z-10 px-2 pb-4 pt-6">
-      <div className="flex justify-center">
-        <Link
-          href="/"
-          aria-label="Sui géneris"
-          className="inline-flex flex-col items-center gap-2 text-[var(--foreground)]"
-        >
-          <Image
-            src="/logo.png"
-            alt="Sui géneris"
-            width={1030}
-            height={601}
-            priority
-            className="h-auto w-[min(220px,48vw)] translate-x-[-0.6%]"
-          />
-
-          <p className="text-center font-sans text-[0.72rem] font-semibold uppercase tracking-[0.18em] text-[var(--muted)]">
-            Menswear con Biografía
-          </p>
-        </Link>
-      </div>
-      <div className="mt-6">
-        <SiteNavigation groups={navigationGroups} />
-      </div>
-      <div className="mt-5 border-b border-[var(--line)]" />
+    <header className="relative flex flex-col items-center gap-1 pt-4 md:gap-2">
+      <Link
+        href="/"
+        className="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent)]"
+      >
+        <Image
+          src="/logo-golondrina.png"
+          alt="Sui géneris"
+          width={1536}
+          height={1024}
+          sizes="(min-width: 768px) 196px, 180px"
+          preload
+          className="aspect-2/1 w-45 object-cover mix-blend-multiply contrast-110 md:w-49"
+        />
+      </Link>
+      <SiteNavigation groups={navigationGroups} />
     </header>
   );
 }
