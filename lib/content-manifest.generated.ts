@@ -281,7 +281,7 @@ export const contentManifest = {
       "slug": "yellowstone-serie-menswear",
       "popularityId": "yellowstone-viste-autoridad",
       "title": "Yellowstone es, en el fondo, una serie sobre menswear",
-      "excerpt": "Con Beth lleva un negro distinto del que usa con los vaqueros. Y para averiguar quién paga las nóminas del rancho basta con ver a quién le queda peor el traje.",
+      "excerpt": "Uno empieza buscando la chaqueta de Rip Wheeler y acaba preguntándose por qué a John Dutton, con el dinero que tiene, le sienta tan regular el traje.",
       "publishedAt": "2026-03-22",
       "publishedLabel": "22 mar 2026",
       "readTime": "13 min",
